@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-11-28T16:54:15.782Z",
+  "collectedAt": "2026-11-28T23:41:28.272Z",
   "topics": {
     "时事": [
       "百度热搜"
@@ -38,7 +38,7 @@
       "name": "百度热搜 · 时事",
       "url": "https://top.baidu.com/board?tab=realtime",
       "status": "error",
-      "lastAttempt": "2026-11-28T16:54:15.782Z",
+      "lastAttempt": "2026-11-28T23:41:28.272Z",
       "lastSuccess": "2026-11-26T00:22:36.390Z",
       "items": [
         {
@@ -120,8 +120,8 @@
       "name": "网易体育（署名媒体）",
       "url": "https://sports.163.com/",
       "status": "ok",
-      "lastAttempt": "2026-11-28T16:54:15.782Z",
-      "lastSuccess": "2026-11-28T16:54:15.782Z",
+      "lastAttempt": "2026-11-28T23:41:28.272Z",
+      "lastSuccess": "2026-11-28T23:41:28.272Z",
       "items": [
         {
           "title": "东契奇解释赛后冲突：听到球迷说不要腕带 去拿结果被推了一把",
@@ -157,136 +157,169 @@
           "number": 3
         },
         {
-          "title": "2平8负，莫耶斯各项赛事对利物浦连续10场不胜",
-          "url": "https://www.163.com/dy/article/LCS3HUA70549BAP0.html",
+          "title": "波切蒂诺：执教曼联比预想中更困难；不能仅靠队徽和历史赢球",
+          "url": "https://www.163.com/dy/article/LCSSE15U0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-28T16:17:45.000Z",
+          "publishedAt": "2026-11-28T23:32:31.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "北京时间11月29日20:00，英超第12轮比赛，埃弗顿将主场迎战同城死敌利物浦，太妃糖主帅莫耶斯对阵红军的过往战绩比…",
+          "summary": "据RMC报道，在英超联赛中0-4惨败给布伦特福德、遭遇联赛连续第二场0-4失利后，波切蒂诺承认，将曼联带出泥潭的任务比…",
           "number": 4
         },
         {
-          "title": "法媒：阿森纳有意多特后卫加杜，多特要价不低于8000万欧",
-          "url": "https://www.163.com/dy/article/LCS3HU9S0549BAP0.html",
+          "title": "孔萨堪称哈兰德克星，此前5次英超交手哈兰德仅进1球",
+          "url": "https://www.163.com/dy/article/LCSQJMTN0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-28T16:17:45.000Z",
+          "publishedAt": "2026-11-28T23:00:40.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "据Footmercato报道，2016年夏天，多特蒙德曾以3500万欧元的价格将胡梅尔斯出售给拜仁慕尼黑。这笔交易至今…",
+          "summary": "据《太阳报》报道，孔萨对哈兰德有着“氪石”般的克制效果。",
           "number": 5
         },
         {
-          "title": "能否全取三分？自14-15赛季以来阿森纳从未单赛季两胜曼城",
-          "url": "https://www.163.com/dy/article/LCS3HUQE0549BAP0.html",
+          "title": "热刺18岁巴尼特首次首发传射，成英超历史第二年轻球员",
+          "url": "https://www.163.com/dy/article/LCSL4RRP0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-28T16:17:46.000Z",
+          "publishedAt": "2026-11-28T21:25:11.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "北京时间11月30日凌晨0:30，英超第12轮比赛，阿森纳将在酋长球场迎战曼城。",
+          "summary": "据Footmercato报道，在经历开局慢热后，托特纳姆热刺近几周状态有所回升。热刺在近五场比赛中赢下四场，其中包括本…",
           "number": 6
         },
         {
-          "title": "每体：拉科鲁尼亚主场迎战巴萨，奥巴梅扬渴望弑旧主",
-          "url": "https://www.163.com/dy/article/LCS3HU3M0549BAP0.html",
+          "title": "皇马不敌阿拉维斯无缘11连胜，穆里尼奥主动揽责",
+          "url": "https://www.163.com/dy/article/LCSSE1210549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-28T16:17:45.000Z",
+          "publishedAt": "2026-11-28T23:32:31.000Z",
           "category": "体育",
           "topic": "西甲",
           "sourceId": "sports",
-          "summary": "据《每日体育报》报道，里亚索球场等待了八年，才得以重返属于自己的舞台，再次与西班牙足坛的豪门球队同场竞技。球迷们的渴望…",
+          "summary": "据《阿斯报》报道，穆里尼奥承认，这一次球队受挫的责任在自己身上。他以这种方式替队内多名表现不佳的球员揽下了责任。",
           "number": 7
         },
         {
-          "title": "每体：巴萨18岁前锋哈姆扎旧伤复发，或缺阵数周",
-          "url": "https://www.163.com/dy/article/LCS13S180549BAP0.html",
+          "title": "贝林厄姆在英国已入账近1400万镑，在皇马周薪据悉将翻倍",
+          "url": "https://www.163.com/dy/article/LCSQJMTO0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-28T15:35:07.000Z",
+          "publishedAt": "2026-11-28T23:00:40.000Z",
           "category": "体育",
           "topic": "西甲",
           "sourceId": "sports",
-          "summary": "据《每日体育报》报道，哈姆扎-阿卜杜勒卡里姆上周末未能获得出场时间，无论是青年队还是一线队都是如此。内收肌的不适迫使这…",
+          "summary": "据《太阳报》报道，账目显示，英格兰球星贝林厄姆仅在英国就已入账近1400万镑。",
           "number": 8
         },
         {
-          "title": "拉科主帅：弗里克将巴萨逼抢发挥到极致，他们的侵略性太强大",
-          "url": "https://www.163.com/dy/article/LCRSQQ540549BAP0.html",
+          "title": "弗洛雷斯：击败皇马需要踢出伟大的表现，也需要一点运气",
+          "url": "https://www.163.com/dy/article/LCSQJMQ50549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-28T14:20:16.000Z",
+          "publishedAt": "2026-11-28T23:00:40.000Z",
           "category": "体育",
           "topic": "西甲",
           "sourceId": "sports",
-          "summary": "据《每日体育报》报道，拉科鲁尼亚将于本周日主场迎战巴塞罗那，赛前主帅伊达尔戈出席了新闻发布会。",
+          "summary": "西甲第14轮，阿拉维斯客场2-1击败皇家马德里，赛后，阿拉维斯主帅弗洛雷斯出席新闻发布会，在本次发布会的第一部分，弗洛…",
           "number": 9
         },
         {
-          "title": "德媒：拜仁18岁小将伦纳特-卡尔对阵汉堡时意外被换下，疑受伤",
-          "url": "https://www.163.com/dy/article/LCS3HUA50549BAP0.html",
+          "title": "马特乌斯：拜仁目前走错了路，基米希染红说明内部出了问题",
+          "url": "https://www.163.com/dy/article/LCSF1SVR0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-28T16:17:45.000Z",
+          "publishedAt": "2026-11-28T19:38:42.000Z",
           "category": "体育",
           "topic": "德甲",
           "sourceId": "sports",
-          "summary": "据Sport1报道，拜仁球星伦纳特-卡尔在下半场开场不久后被意外换下。他是否受伤目前尚不清楚。",
+          "summary": "据《图片报》报道，在拜仁客场0-0战平汉堡的令人失望的比赛后，马特乌斯言辞犀利地批评了慕尼黑方面。他在接受天空体育采访…",
           "number": 10
         },
         {
-          "title": "哈曼：拜仁应让乌尔比希继续担任主力，没必要让诺伊尔回首发",
-          "url": "https://www.163.com/dy/article/LCRVS0960549BAP0.html",
+          "title": "迪马济奥：拜仁客平汉堡再折两将，球队目前伤停人数已升至9人",
+          "url": "https://www.163.com/dy/article/LCSAQ0EM0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-28T15:13:20.000Z",
+          "publishedAt": "2026-11-28T18:24:29.000Z",
           "category": "体育",
           "topic": "德甲",
           "sourceId": "sports",
-          "summary": "据Sport1报道，围绕诺伊尔的激烈争论仍未平息。",
+          "summary": "据迪马济奥官网报道，拜仁客场战平汉堡，孔帕尼又因伤损失两名球员，球队目前的伤停人数已升至9人。",
           "number": 11
         },
         {
-          "title": "拜仁对汉堡两队共5名未满20岁球员首发，德甲近12年首次",
-          "url": "https://www.163.com/dy/article/LCRULJNL0549BAP0.html",
+          "title": "基米希：染红完全不可原谅，我必须向拜仁道歉",
+          "url": "https://www.163.com/dy/article/LCS8E0R70549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-28T14:52:22.000Z",
+          "publishedAt": "2026-11-28T17:42:59.000Z",
           "category": "体育",
           "topic": "德甲",
           "sourceId": "sports",
-          "summary": "随着罗辛-莱莱西特（19岁、汉堡）、路易斯-莱姆克（17岁汉堡）、卡尔（18岁、拜仁）、巴拉-恩迪亚耶（18岁、拜仁）…",
+          "summary": "据Sport1报道，这名核心球员在球队极其困难的阶段吃到了一张不必要的红牌。主帅孔帕尼则没有对他提出批评。",
           "number": 12
         },
         {
-          "title": "阿莫林率米兰前12场意甲场均2.25分，仅次于贝尔托利尼",
-          "url": "https://www.163.com/dy/article/LCRVS2GQ0549BAP0.html",
+          "title": "国际米兰vs热那亚：马丁内斯、图拉姆首发，梅西亚斯、巴斯克斯出战",
+          "url": "https://www.163.com/dy/article/LCSCJG3L0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-28T15:13:23.000Z",
+          "publishedAt": "2026-11-28T18:55:53.000Z",
           "category": "体育",
           "topic": "意甲",
           "sourceId": "sports",
-          "summary": "据米兰新闻网报道，AC米兰在联赛中高歌猛进，但在欧联杯中却步履维艰。尽管如此，阿莫林和他麾下弟子们在意甲的表现依然令人…",
+          "summary": "北京时间11月29日，意甲联赛第13轮，国际米兰对阵热那亚，赛前首发公布。",
           "number": 13
         },
         {
-          "title": "斯特拉马乔尼：国米防守仅排第九，意甲从未有球队凭此夺冠",
-          "url": "https://www.163.com/dy/article/LCRSQQ7V0549BAP0.html",
+          "title": "曼奇尼：踢意甲的只有三成是意大利人，我得冒险征召年轻球员",
+          "url": "https://www.163.com/dy/article/LCS8E0SE0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-28T14:20:16.000Z",
+          "publishedAt": "2026-11-28T17:42:59.000Z",
           "category": "体育",
           "topic": "意甲",
           "sourceId": "sports",
-          "summary": "前国际米兰主帅、现任DAZN评论员斯特拉马乔尼在接受采访时谈到了意甲联赛。",
+          "summary": "意大利队主帅罗伯托-曼奇尼做客《罗马体育报》的Tutto In Piazza节目，接受主编伊万-扎扎罗尼专访。曼奇尼回…",
           "number": 14
         },
         {
-          "title": "迪比亚吉奥：拉齐奥难以夺得意甲冠军，国米实力更胜一筹",
-          "url": "https://www.163.com/dy/article/LCRQVD2O0549BAP0.html",
+          "title": "米体：科莫有意冬窗租借齐尔克泽，后者对回意甲持开放态度",
+          "url": "https://www.163.com/dy/article/LCS6IAAK0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-28T13:47:49.000Z",
+          "publishedAt": "2026-11-28T17:10:23.000Z",
           "category": "体育",
           "topic": "意甲",
           "sourceId": "sports",
-          "summary": "据迪马济奥官网报道，迪比亚吉奥在迪拜举行的世界传奇板式网球巡回赛总决赛期间接受了天空体育的采访。",
+          "summary": "据《米兰体育报》报道，这位前博洛尼亚球员在曼联已处于边缘位置，他可能会对重返意甲持开放态度：租借并共同承担薪资的方案让…",
           "number": 15
+        },
+        {
+          "title": "西马五子登科助朗斯5-2胜昂热，法甲12年来首人",
+          "url": "https://www.163.com/dy/article/LCSQJMRG0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-11-28T23:00:40.000Z",
+          "category": "体育",
+          "topic": "法甲",
+          "sourceId": "sports",
+          "summary": "据RMC报道，在本周六进行的法甲第12轮比赛中，朗斯客场击败昂热，西马当选本场最佳球员。这位朗斯前锋独中五元，载入了法…",
+          "number": 16
+        },
+        {
+          "title": "半场：巴黎圣日耳曼1-0洛里昂，马尤卢建功",
+          "url": "https://www.163.com/dy/article/LCSIMQL00549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-11-28T20:42:34.000Z",
+          "category": "体育",
+          "topic": "法甲",
+          "sourceId": "sports",
+          "summary": "北京时间11月29日法国足球顶级联赛第12轮，巴黎圣日耳曼主场对阵洛里昂。巴黎圣日耳曼马尤卢破门。半场战罢，场上比分巴…",
+          "number": 17
+        },
+        {
+          "title": "巴黎圣日耳曼vs洛里昂：登贝莱、阿什拉夫首发，法耶、姆沃戈出战",
+          "url": "https://www.163.com/dy/article/LCSD7SH20549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-11-28T19:07:01.000Z",
+          "category": "体育",
+          "topic": "法甲",
+          "sourceId": "sports",
+          "summary": "北京时间11月29日，法甲联赛第12轮，巴黎圣日耳曼对阵洛里昂，赛前首发公布。",
+          "number": 18
         },
         {
           "title": "施晗获澳网外卡网友感慨苦尽甘来，法主持人称紫薇26年不如21年",
@@ -297,7 +330,7 @@
           "topic": "网球",
           "sourceId": "sports",
           "summary": "澳网外卡赛，头号种子施晗以6-3 4-6 6-1击败同胞马烨欣赢得内战，捧起冠军奖杯！与此同时，施晗也锁定了2027年…",
-          "number": 16
+          "number": 19
         },
         {
           "title": "一场膝伤亏千万！辛纳因伤巨额损失，连澳网也无缘",
@@ -308,7 +341,7 @@
           "topic": "网球",
           "sourceId": "sports",
           "summary": "辛纳在温网夺冠后遭遇膝伤，仅ATP奖金池这一项，他就预计损失 450 万美元。受伤之前，辛纳在 47 场比赛里拿下 4…",
-          "number": 17
+          "number": 20
         },
         {
           "title": "一针又一针！兹维列夫怒怼ATP主席，揭开网坛忍痛参赛真相",
@@ -319,7 +352,7 @@
           "topic": "网球",
           "sourceId": "sports",
           "summary": "兹维列夫并不是动不动就申请医疗暂停的选手。但在今年一月澳网第二轮比赛里，小腿剧痛让他担心跟腱受伤，只能请求医疗处理。止…",
-          "number": 18
+          "number": 21
         }
       ]
     },
@@ -328,9 +361,31 @@
       "name": "东方财富 · 美股",
       "url": "https://stock.eastmoney.com/america.html",
       "status": "ok",
-      "lastAttempt": "2026-11-28T16:54:15.782Z",
-      "lastSuccess": "2026-11-28T16:54:15.782Z",
+      "lastAttempt": "2026-11-28T23:41:28.272Z",
+      "lastSuccess": "2026-11-28T23:41:28.272Z",
       "items": [
+        {
+          "category": "金融",
+          "topic": "美股",
+          "title": "环球下周看点：非农数据牵动加息预期 英伟达再迎关键考验",
+          "summary": "在经历前一周的剧烈抛售后，美股本周迎来强劲反弹，但人工智能（AI）投资前景的不确定性及美联储进一步加息的预期，仍令投资…",
+          "url": "https://finance.eastmoney.com/a/202611293942415930.html",
+          "publishedAt": "2026-11-28T21:06:00.000Z",
+          "source": "东方财富 · 财联社",
+          "kind": "报道",
+          "sourceId": "eastmoney-us-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "美股",
+          "title": "美股强劲反弹后何去何从？华尔街多维度研判后市",
+          "summary": "在经历上周的剧烈抛售后，美股本周迎来强劲反弹。不过，对于这轮反弹能否持续、此前的回调是否会进一步演变为熊市，华尔街分析…",
+          "url": "https://finance.eastmoney.com/a/202611293942414881.html",
+          "publishedAt": "2026-11-28T18:10:00.000Z",
+          "source": "东方财富 · 财联社",
+          "kind": "观点",
+          "sourceId": "eastmoney-us-stock"
+        },
         {
           "category": "金融",
           "topic": "美股",
@@ -350,17 +405,6 @@
           "url": "https://finance.eastmoney.com/a/202611283942356348.html",
           "publishedAt": "2026-11-28T05:10:00.000Z",
           "source": "东方财富 · 中国新闻网",
-          "kind": "报道",
-          "sourceId": "eastmoney-us-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "美股",
-          "title": "特斯拉AI5芯片难在明年量产？台积电产能争夺战中输给谷歌和微软",
-          "summary": "据供应链消息称，特斯拉的下一代人工智能芯片AI不太可能在2027年实现量产，因为特斯拉AI5芯片的设计合作伙伴——台湾…",
-          "url": "https://finance.eastmoney.com/a/202611283942335051.html",
-          "publishedAt": "2026-11-28T01:40:00.000Z",
-          "source": "东方财富 · 财联社",
           "kind": "报道",
           "sourceId": "eastmoney-us-stock"
         },
@@ -393,17 +437,39 @@
       "name": "东方财富 · A股",
       "url": "https://stock.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-11-28T16:54:15.782Z",
-      "lastSuccess": "2026-11-28T16:54:15.782Z",
+      "lastAttempt": "2026-11-28T23:41:28.272Z",
+      "lastSuccess": "2026-11-28T23:41:28.272Z",
       "items": [
         {
           "category": "金融",
           "topic": "A股",
-          "title": "园区配套滞后拖累投产节奏，杭州热电湖北小池热电联产一期延期十个月，首发募资已用完",
-          "summary": "11月27日，杭州热电集团股份有限公司（证券代码：605011；证券简称：杭州热电）披露《关于募投项目延期的公告》。公…",
-          "url": "https://finance.eastmoney.com/a/202611293942413826.html",
-          "publishedAt": "2026-11-28T16:04:00.000Z",
-          "source": "东方财富 · 深圳商报·读创",
+          "title": "A股忽悠式增持再现！证监局出手 要求完成增持",
+          "summary": "随着A股增持变多，忽悠式增持的现象也开始受到关注。",
+          "url": "https://finance.eastmoney.com/a/202611293942422655.html",
+          "publishedAt": "2026-11-28T23:34:00.000Z",
+          "source": "东方财富 · 券商中国",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "伊朗军事目标是将美逐出西亚；中长期资金净买入A股近8500亿元｜21早新闻",
+          "summary": "今天（29日），中央机关及其直属机构2027年度考试录用公务员将进行公共科目笔试。",
+          "url": "https://finance.eastmoney.com/a/202611293942422413.html",
+          "publishedAt": "2026-11-28T23:24:00.000Z",
+          "source": "东方财富 · 21世纪经济报道",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "创新机制 整合资源 长沙深耕重点产业链",
+          "summary": "本报长沙11月28日讯（记者谢瑶）今年以来，湖南省长沙市围绕重点产业链持续完善机制，优化布局，以机制迭代升级激活链式发…",
+          "url": "https://finance.eastmoney.com/a/202611293942417397.html",
+          "publishedAt": "2026-11-28T21:49:00.000Z",
+          "source": "东方财富 · 经济日报",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
         },
@@ -437,28 +503,6 @@
           "url": "https://finance.eastmoney.com/a/202611283942384274.html",
           "publishedAt": "2026-11-28T10:50:00.000Z",
           "source": "东方财富 · 数据宝",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "今年以来沪深两市新增披露近千单回购计划 预计回购金额上限超3000亿元",
-          "summary": "记者11月28日从接近监管人士处获悉，今年以来，沪深两市新增披露近千单回购计划，预计回购金额上限超3000亿元，已近去…",
-          "url": "https://finance.eastmoney.com/a/202611283942410662.html",
-          "publishedAt": "2026-11-28T14:47:00.000Z",
-          "source": "东方财富 · 每日经济新闻",
-          "kind": "观点",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "宁德时代120度电池配800V平台，2027款岚图泰山预售",
-          "summary": "11月28日讯，在第二十四届广州国际汽车展览会期间，岚图旗下中式旗舰纯电大六座SUV——2027款岚图泰山正式开启全球…",
-          "url": "https://finance.eastmoney.com/a/202611283942410114.html",
-          "publishedAt": "2026-11-28T14:45:00.000Z",
-          "source": "东方财富 · 广州日报",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
         },
@@ -520,22 +564,22 @@
         {
           "category": "金融",
           "topic": "A股",
-          "title": "A股一大批回购计划来了！最高10亿元 用于注销",
-          "summary": "11月27日晚间，十余家A股公司披露提议回购计划或回购方案，单家公司计划最高回购金额达到10亿元。",
-          "url": "https://finance.eastmoney.com/a/202611283942322792.html",
-          "publishedAt": "2026-11-28T00:13:00.000Z",
-          "source": "东方财富 · 证券时报",
+          "title": "中长期资金净买入A股近8500亿元；OpenAI反诉苹果；上海定额报销药品增至约100种；马斯克抛“SpaceX百万倍市值”设想丨每经早参",
+          "summary": "1 公募基金、券商自营等中长期资金年内合计净买入A股近8500亿元",
+          "url": "https://finance.eastmoney.com/a/202611293942420991.html",
+          "publishedAt": "2026-11-28T23:01:00.000Z",
+          "source": "东方财富 · 每日经济新闻",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
         },
         {
           "category": "金融",
           "topic": "A股",
-          "title": "华源证券孙苏雨：A股市场或逐步由前期调整转向震荡修复",
-          "summary": "11月28日，华源证券研究所宏观首席分析师孙苏雨在接受中国证券报·中证金牛座记者采访时表示，国务院常务会议研究持续深化…",
-          "url": "https://finance.eastmoney.com/a/202611283942393885.html",
-          "publishedAt": "2026-11-28T11:47:00.000Z",
-          "source": "东方财富 · 中国证券报·中证金牛座",
+          "title": "A股一大批回购计划来了！最高10亿元 用于注销",
+          "summary": "11月27日晚间，十余家A股公司披露提议回购计划或回购方案，单家公司计划最高回购金额达到10亿元。",
+          "url": "https://finance.eastmoney.com/a/202611283942322792.html",
+          "publishedAt": "2026-11-28T00:13:00.000Z",
+          "source": "东方财富 · 证券时报",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
         },
@@ -553,22 +597,22 @@
         {
           "category": "金融",
           "topic": "A股",
-          "title": "险资最新调仓曝光：现身长鑫科技、华海清科前十大股东，增持紫金矿业、宏桥控股、杰瑞股份",
-          "summary": "近期，多家上市公司披露前十大股东情况，四季度以来险资调仓路线随之浮现。",
-          "url": "https://finance.eastmoney.com/a/202611283942377524.html",
-          "publishedAt": "2026-11-28T09:13:00.000Z",
-          "source": "东方财富 · 中新经纬",
+          "title": "河南电子玻纤龙头上市新进展！前9月扣非净利润超15亿元",
+          "summary": "河南电子玻纤龙头企业上市进程迎来新进展。11月27日，河南光远新材料股份有限公司（以下简称光远新材）在深交所更新招股说…",
+          "url": "https://finance.eastmoney.com/a/202611283942348877.html",
+          "publishedAt": "2026-11-28T04:02:00.000Z",
+          "source": "东方财富 · 大河财立方",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
         },
         {
           "category": "金融",
           "topic": "A股",
-          "title": "河南电子玻纤龙头上市新进展！前9月扣非净利润超15亿元",
-          "summary": "河南电子玻纤龙头企业上市进程迎来新进展。11月27日，河南光远新材料股份有限公司（以下简称光远新材）在深交所更新招股说…",
-          "url": "https://finance.eastmoney.com/a/202611283942348877.html",
-          "publishedAt": "2026-11-28T04:02:00.000Z",
-          "source": "东方财富 · 大河财立方",
+          "title": "清华博士创业，冲刺创业板IPO",
+          "summary": "北京泽石科技股份有限公司（下称\"泽石科技\"）已于11月25日在北京证监局完成辅导备案登记，拟登陆深交所创业板，辅导机构…",
+          "url": "https://finance.eastmoney.com/a/202611283942336279.html",
+          "publishedAt": "2026-11-28T01:17:00.000Z",
+          "source": "东方财富 · IPO日报",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
         }
@@ -579,8 +623,8 @@
       "name": "东方财富 · 中国期货",
       "url": "https://futures.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-11-28T16:54:15.782Z",
-      "lastSuccess": "2026-11-28T16:54:15.782Z",
+      "lastAttempt": "2026-11-28T23:41:28.272Z",
+      "lastSuccess": "2026-11-28T23:41:28.272Z",
       "items": [
         {
           "category": "金融",
@@ -600,9 +644,20 @@
       "name": "东方财富 · 宏观财经",
       "url": "https://finance.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-11-28T16:54:15.782Z",
-      "lastSuccess": "2026-11-28T16:54:15.782Z",
+      "lastAttempt": "2026-11-28T23:41:28.272Z",
+      "lastSuccess": "2026-11-28T23:41:28.272Z",
       "items": [
+        {
+          "category": "金融",
+          "topic": "宏观财经",
+          "title": "环球下周看点：非农数据牵动加息预期 英伟达再迎关键考验",
+          "summary": "在经历前一周的剧烈抛售后，美股本周迎来强劲反弹，但人工智能（AI）投资前景的不确定性及美联储进一步加息的预期，仍令投资…",
+          "url": "https://finance.eastmoney.com/a/202611293942415930.html",
+          "publishedAt": "2026-11-28T21:06:00.000Z",
+          "source": "东方财富 · 财联社",
+          "kind": "报道",
+          "sourceId": "eastmoney-macro"
+        },
         {
           "category": "金融",
           "topic": "宏观财经",
@@ -611,17 +666,6 @@
           "url": "https://finance.eastmoney.com/a/202611283942368160.html",
           "publishedAt": "2026-11-28T07:18:00.000Z",
           "source": "东方财富 · 证券时报网",
-          "kind": "报道",
-          "sourceId": "eastmoney-macro"
-        },
-        {
-          "category": "金融",
-          "topic": "宏观财经",
-          "title": "央行连发两文！大额存单门槛下调 贷款罚息规则生变",
-          "summary": "11月27日，人民银行（下称“央行”）正式发布《大额存单管理办法》（下称《办法》）和《人民币存贷款利率管理规定》（下称…",
-          "url": "https://finance.eastmoney.com/a/202611283942152316.html",
-          "publishedAt": "2026-11-27T23:23:00.000Z",
-          "source": "东方财富 · 券商中国",
           "kind": "报道",
           "sourceId": "eastmoney-macro"
         },
@@ -654,8 +698,8 @@
       "name": "新浪财经 · 美股",
       "url": "https://finance.sina.com.cn/stock/usstock/",
       "status": "ok",
-      "lastAttempt": "2026-11-28T16:54:15.782Z",
-      "lastSuccess": "2026-11-28T16:54:15.782Z",
+      "lastAttempt": "2026-11-28T23:41:28.272Z",
+      "lastSuccess": "2026-11-28T23:41:28.272Z",
       "items": [
         {
           "title": "美国就业报告公布前，市场对美联储加息的预期依然高涨",
@@ -796,9 +840,53 @@
       "name": "新浪财经 · A股",
       "url": "https://finance.sina.com.cn/stock/",
       "status": "ok",
-      "lastAttempt": "2026-11-28T16:54:15.782Z",
-      "lastSuccess": "2026-11-28T16:54:15.782Z",
+      "lastAttempt": "2026-11-28T23:41:28.272Z",
+      "lastSuccess": "2026-11-28T23:41:28.272Z",
       "items": [
+        {
+          "title": "大涨特涨！A股大反攻，如何在投资中“抢占先机”？",
+          "url": "https://finance.sina.com.cn/stock/zqgd/2026-11-29/doc-inkakcek6801853.shtml",
+          "summary": "本周，沪指一度失守3500点，但周五受利好消息带动，上证指数大涨，再度收上3600点，创业板指更是大涨超11%，科创5…",
+          "source": "券商中国 · 新浪财经",
+          "publishedAt": "2026-11-28T23:22:01.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "A股忽悠式增持再现！证监局出手，要求完成增持",
+          "url": "https://finance.sina.com.cn/stock/zqgd/2026-11-29/doc-inkakcek6801809.shtml",
+          "summary": "随着A股增持变多，忽悠式增持的现象也开始受到关注。 上市公司华达科技公告称，股东将增持公司股票，金额位于1.5亿元到3…",
+          "source": "券商中国 · 新浪财经",
+          "publishedAt": "2026-11-28T23:22:01.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "603616，重大资产重组终止",
+          "url": "https://finance.sina.com.cn/wm/2026-11-28/doc-inkaifyy9137543.shtml",
+          "summary": "韩建河山（603616）筹划近一年的重大资产重组终止。 11月26日晚间，韩建河山发布公告称，公司董事会审议通过终止发…",
+          "source": "中国证券网 · 新浪财经",
+          "publishedAt": "2026-11-28T15:13:17.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "国常会定调后，资本市场持续回暖有望获支撑",
+          "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-28/doc-inkaiwws8902878.shtml",
+          "summary": "11月27日召开的国务院常务会议研究持续深化资本市场投融资综合改革工作。证监会同日传达学习国常会精神，从完善稳市机制、…",
+          "source": "中国证券报 · 新浪财经",
+          "publishedAt": "2026-11-28T14:16:07.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "观点"
+        },
         {
           "title": "印度考虑设立一个针对IPO前股票的交易平台，以遏制“灰市交易”",
           "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkahzsw7178422.shtml",
@@ -853,61 +941,6 @@
           "topic": "A股",
           "sourceId": "cn-stock",
           "kind": "报道"
-        },
-        {
-          "title": "超191亿元，抢筹“易中天”",
-          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-11-28/doc-inkaheph7409830.shtml",
-          "summary": "本周（11月23日至27日），“易中天”成为A股资金关注焦点。Wind数据显示，中际旭创、新易盛、天孚通信包揽个股主力…",
-          "source": "中国证券报 · 新浪财经",
-          "publishedAt": "2026-11-28T03:05:00.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "公私募顶流密集解除“限购令”，陈光明专户解封、董承非重启募集，顶流大佬相继“开门迎客”",
-          "url": "https://finance.sina.com.cn/money/fund/2026-11-28/doc-inkaheph7383826.shtml",
-          "summary": "来源：时代财经 A股市场震荡之际，基金圈频频传来积极信号。近日，陈光明、杨东、董承非等此前“封盘”已久的投资大佬，相继…",
-          "source": "市场资讯 · 新浪财经",
-          "publishedAt": "2026-11-28T02:43:00.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "A股一周熊股出炉：最熊股跌超38%，百隆东方上榜",
-          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-11-28/doc-inkafyfi0661881.shtml",
-          "summary": "据21财经雷达，本周（11月23日—27日），A股三大指数先抑后扬，集体收涨。上证指数周涨2.06%，收报3606.4…",
-          "source": "21世纪经济报道 · 新浪财经",
-          "publishedAt": "2026-11-28T01:00:00.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "编造传播证券市场误导性信息，证监会出手",
-          "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkaftxn7532222.shtml",
-          "summary": "【导读】证监会严肃查处两起编造传播证券市场误导性信息案件 中国基金报记者 天心 11月27日晚，据中国证监会官网消息，…",
-          "source": "市场资讯 · 新浪财经",
-          "publishedAt": "2026-11-28T00:10:35.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "王兴罕见表态，回应美团与微信合作进展",
-          "url": "https://finance.sina.com.cn/stock/s/2026-11-28/doc-inkafyfi0680561.shtml",
-          "summary": "记者丨周慧 编辑丨李新江 黎雨桐 魏雯静 11月27日，美团发布2026年第三季度业绩报告。三季度，美团实现收入115…",
-          "source": "21世纪经济报道 · 新浪财经",
-          "publishedAt": "2026-11-27T23:37:46.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
         }
       ]
     },
@@ -916,8 +949,8 @@
       "name": "新浪财经 · 期货订阅 1",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-11-28T16:54:15.782Z",
-      "lastSuccess": "2026-11-28T16:54:15.782Z",
+      "lastAttempt": "2026-11-28T23:41:28.272Z",
+      "lastSuccess": "2026-11-28T23:41:28.272Z",
       "items": []
     },
     {
@@ -925,8 +958,8 @@
       "name": "新浪财经 · 期货订阅 2",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-11-28T16:54:15.782Z",
-      "lastSuccess": "2026-11-28T16:54:15.782Z",
+      "lastAttempt": "2026-11-28T23:41:28.272Z",
+      "lastSuccess": "2026-11-28T23:41:28.272Z",
       "items": []
     },
     {
@@ -934,8 +967,8 @@
       "name": "新浪财经 · 期货订阅 3",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-11-28T16:54:15.782Z",
-      "lastSuccess": "2026-11-28T16:54:15.782Z",
+      "lastAttempt": "2026-11-28T23:41:28.272Z",
+      "lastSuccess": "2026-11-28T23:41:28.272Z",
       "items": [
         {
           "title": "中天期货:焦煤继续走强 螺纹继续反弹",
@@ -955,8 +988,8 @@
       "name": "中新网 · 国际",
       "url": "https://www.chinanews.com.cn/rss/world.xml",
       "status": "ok",
-      "lastAttempt": "2026-11-28T16:54:15.782Z",
-      "lastSuccess": "2026-11-28T16:54:15.782Z",
+      "lastAttempt": "2026-11-28T23:41:28.272Z",
+      "lastSuccess": "2026-11-28T23:41:28.272Z",
       "items": [
         {
           "title": "美方被曝正施压以色列落实加沙停火协议",
@@ -1005,8 +1038,8 @@
       "name": "中新网 · 国内",
       "url": "https://www.chinanews.com.cn/rss/china.xml",
       "status": "ok",
-      "lastAttempt": "2026-11-28T16:54:15.782Z",
-      "lastSuccess": "2026-11-28T16:54:15.782Z",
+      "lastAttempt": "2026-11-28T23:41:28.272Z",
+      "lastSuccess": "2026-11-28T23:41:28.272Z",
       "items": [
         {
           "title": "中央文献翻译与研究研讨会专家谈：以“译”为桥，融通中外",
@@ -1035,8 +1068,8 @@
       "name": "AI HOT",
       "url": "https://aihot.news/",
       "status": "ok",
-      "lastAttempt": "2026-11-28T16:54:15.782Z",
-      "lastSuccess": "2026-11-28T16:54:15.782Z",
+      "lastAttempt": "2026-11-28T23:41:28.272Z",
+      "lastSuccess": "2026-11-28T23:41:28.272Z",
       "items": [
         {
           "category": "AI",
@@ -1112,136 +1145,169 @@
       "number": 3
     },
     {
-      "title": "能否全取三分？自14-15赛季以来阿森纳从未单赛季两胜曼城",
-      "url": "https://www.163.com/dy/article/LCS3HUQE0549BAP0.html",
+      "title": "波切蒂诺：执教曼联比预想中更困难；不能仅靠队徽和历史赢球",
+      "url": "https://www.163.com/dy/article/LCSSE15U0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-28T16:17:46.000Z",
+      "publishedAt": "2026-11-28T23:32:31.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "北京时间11月30日凌晨0:30，英超第12轮比赛，阿森纳将在酋长球场迎战曼城。",
+      "summary": "据RMC报道，在英超联赛中0-4惨败给布伦特福德、遭遇联赛连续第二场0-4失利后，波切蒂诺承认，将曼联带出泥潭的任务比…",
       "number": 4
     },
     {
-      "title": "2平8负，莫耶斯各项赛事对利物浦连续10场不胜",
-      "url": "https://www.163.com/dy/article/LCS3HUA70549BAP0.html",
+      "title": "孔萨堪称哈兰德克星，此前5次英超交手哈兰德仅进1球",
+      "url": "https://www.163.com/dy/article/LCSQJMTN0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-28T16:17:45.000Z",
+      "publishedAt": "2026-11-28T23:00:40.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "北京时间11月29日20:00，英超第12轮比赛，埃弗顿将主场迎战同城死敌利物浦，太妃糖主帅莫耶斯对阵红军的过往战绩比…",
+      "summary": "据《太阳报》报道，孔萨对哈兰德有着“氪石”般的克制效果。",
       "number": 5
     },
     {
-      "title": "法媒：阿森纳有意多特后卫加杜，多特要价不低于8000万欧",
-      "url": "https://www.163.com/dy/article/LCS3HU9S0549BAP0.html",
+      "title": "热刺18岁巴尼特首次首发传射，成英超历史第二年轻球员",
+      "url": "https://www.163.com/dy/article/LCSL4RRP0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-28T16:17:45.000Z",
+      "publishedAt": "2026-11-28T21:25:11.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "据Footmercato报道，2016年夏天，多特蒙德曾以3500万欧元的价格将胡梅尔斯出售给拜仁慕尼黑。这笔交易至今…",
+      "summary": "据Footmercato报道，在经历开局慢热后，托特纳姆热刺近几周状态有所回升。热刺在近五场比赛中赢下四场，其中包括本…",
       "number": 6
     },
     {
-      "title": "每体：拉科鲁尼亚主场迎战巴萨，奥巴梅扬渴望弑旧主",
-      "url": "https://www.163.com/dy/article/LCS3HU3M0549BAP0.html",
+      "title": "皇马不敌阿拉维斯无缘11连胜，穆里尼奥主动揽责",
+      "url": "https://www.163.com/dy/article/LCSSE1210549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-28T16:17:45.000Z",
+      "publishedAt": "2026-11-28T23:32:31.000Z",
       "category": "体育",
       "topic": "西甲",
       "sourceId": "sports",
-      "summary": "据《每日体育报》报道，里亚索球场等待了八年，才得以重返属于自己的舞台，再次与西班牙足坛的豪门球队同场竞技。球迷们的渴望…",
+      "summary": "据《阿斯报》报道，穆里尼奥承认，这一次球队受挫的责任在自己身上。他以这种方式替队内多名表现不佳的球员揽下了责任。",
       "number": 7
     },
     {
-      "title": "每体：巴萨18岁前锋哈姆扎旧伤复发，或缺阵数周",
-      "url": "https://www.163.com/dy/article/LCS13S180549BAP0.html",
+      "title": "贝林厄姆在英国已入账近1400万镑，在皇马周薪据悉将翻倍",
+      "url": "https://www.163.com/dy/article/LCSQJMTO0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-28T15:35:07.000Z",
+      "publishedAt": "2026-11-28T23:00:40.000Z",
       "category": "体育",
       "topic": "西甲",
       "sourceId": "sports",
-      "summary": "据《每日体育报》报道，哈姆扎-阿卜杜勒卡里姆上周末未能获得出场时间，无论是青年队还是一线队都是如此。内收肌的不适迫使这…",
+      "summary": "据《太阳报》报道，账目显示，英格兰球星贝林厄姆仅在英国就已入账近1400万镑。",
       "number": 8
     },
     {
-      "title": "拉科主帅：弗里克将巴萨逼抢发挥到极致，他们的侵略性太强大",
-      "url": "https://www.163.com/dy/article/LCRSQQ540549BAP0.html",
+      "title": "弗洛雷斯：击败皇马需要踢出伟大的表现，也需要一点运气",
+      "url": "https://www.163.com/dy/article/LCSQJMQ50549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-28T14:20:16.000Z",
+      "publishedAt": "2026-11-28T23:00:40.000Z",
       "category": "体育",
       "topic": "西甲",
       "sourceId": "sports",
-      "summary": "据《每日体育报》报道，拉科鲁尼亚将于本周日主场迎战巴塞罗那，赛前主帅伊达尔戈出席了新闻发布会。",
+      "summary": "西甲第14轮，阿拉维斯客场2-1击败皇家马德里，赛后，阿拉维斯主帅弗洛雷斯出席新闻发布会，在本次发布会的第一部分，弗洛…",
       "number": 9
     },
     {
-      "title": "德媒：拜仁18岁小将伦纳特-卡尔对阵汉堡时意外被换下，疑受伤",
-      "url": "https://www.163.com/dy/article/LCS3HUA50549BAP0.html",
+      "title": "马特乌斯：拜仁目前走错了路，基米希染红说明内部出了问题",
+      "url": "https://www.163.com/dy/article/LCSF1SVR0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-28T16:17:45.000Z",
+      "publishedAt": "2026-11-28T19:38:42.000Z",
       "category": "体育",
       "topic": "德甲",
       "sourceId": "sports",
-      "summary": "据Sport1报道，拜仁球星伦纳特-卡尔在下半场开场不久后被意外换下。他是否受伤目前尚不清楚。",
+      "summary": "据《图片报》报道，在拜仁客场0-0战平汉堡的令人失望的比赛后，马特乌斯言辞犀利地批评了慕尼黑方面。他在接受天空体育采访…",
       "number": 10
     },
     {
-      "title": "哈曼：拜仁应让乌尔比希继续担任主力，没必要让诺伊尔回首发",
-      "url": "https://www.163.com/dy/article/LCRVS0960549BAP0.html",
+      "title": "迪马济奥：拜仁客平汉堡再折两将，球队目前伤停人数已升至9人",
+      "url": "https://www.163.com/dy/article/LCSAQ0EM0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-28T15:13:20.000Z",
+      "publishedAt": "2026-11-28T18:24:29.000Z",
       "category": "体育",
       "topic": "德甲",
       "sourceId": "sports",
-      "summary": "据Sport1报道，围绕诺伊尔的激烈争论仍未平息。",
+      "summary": "据迪马济奥官网报道，拜仁客场战平汉堡，孔帕尼又因伤损失两名球员，球队目前的伤停人数已升至9人。",
       "number": 11
     },
     {
-      "title": "拜仁对汉堡两队共5名未满20岁球员首发，德甲近12年首次",
-      "url": "https://www.163.com/dy/article/LCRULJNL0549BAP0.html",
+      "title": "基米希：染红完全不可原谅，我必须向拜仁道歉",
+      "url": "https://www.163.com/dy/article/LCS8E0R70549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-28T14:52:22.000Z",
+      "publishedAt": "2026-11-28T17:42:59.000Z",
       "category": "体育",
       "topic": "德甲",
       "sourceId": "sports",
-      "summary": "随着罗辛-莱莱西特（19岁、汉堡）、路易斯-莱姆克（17岁汉堡）、卡尔（18岁、拜仁）、巴拉-恩迪亚耶（18岁、拜仁）…",
+      "summary": "据Sport1报道，这名核心球员在球队极其困难的阶段吃到了一张不必要的红牌。主帅孔帕尼则没有对他提出批评。",
       "number": 12
     },
     {
-      "title": "阿莫林率米兰前12场意甲场均2.25分，仅次于贝尔托利尼",
-      "url": "https://www.163.com/dy/article/LCRVS2GQ0549BAP0.html",
+      "title": "国际米兰vs热那亚：马丁内斯、图拉姆首发，梅西亚斯、巴斯克斯出战",
+      "url": "https://www.163.com/dy/article/LCSCJG3L0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-28T15:13:23.000Z",
+      "publishedAt": "2026-11-28T18:55:53.000Z",
       "category": "体育",
       "topic": "意甲",
       "sourceId": "sports",
-      "summary": "据米兰新闻网报道，AC米兰在联赛中高歌猛进，但在欧联杯中却步履维艰。尽管如此，阿莫林和他麾下弟子们在意甲的表现依然令人…",
+      "summary": "北京时间11月29日，意甲联赛第13轮，国际米兰对阵热那亚，赛前首发公布。",
       "number": 13
     },
     {
-      "title": "斯特拉马乔尼：国米防守仅排第九，意甲从未有球队凭此夺冠",
-      "url": "https://www.163.com/dy/article/LCRSQQ7V0549BAP0.html",
+      "title": "曼奇尼：踢意甲的只有三成是意大利人，我得冒险征召年轻球员",
+      "url": "https://www.163.com/dy/article/LCS8E0SE0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-28T14:20:16.000Z",
+      "publishedAt": "2026-11-28T17:42:59.000Z",
       "category": "体育",
       "topic": "意甲",
       "sourceId": "sports",
-      "summary": "前国际米兰主帅、现任DAZN评论员斯特拉马乔尼在接受采访时谈到了意甲联赛。",
+      "summary": "意大利队主帅罗伯托-曼奇尼做客《罗马体育报》的Tutto In Piazza节目，接受主编伊万-扎扎罗尼专访。曼奇尼回…",
       "number": 14
     },
     {
-      "title": "迪比亚吉奥：拉齐奥难以夺得意甲冠军，国米实力更胜一筹",
-      "url": "https://www.163.com/dy/article/LCRQVD2O0549BAP0.html",
+      "title": "米体：科莫有意冬窗租借齐尔克泽，后者对回意甲持开放态度",
+      "url": "https://www.163.com/dy/article/LCS6IAAK0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-28T13:47:49.000Z",
+      "publishedAt": "2026-11-28T17:10:23.000Z",
       "category": "体育",
       "topic": "意甲",
       "sourceId": "sports",
-      "summary": "据迪马济奥官网报道，迪比亚吉奥在迪拜举行的世界传奇板式网球巡回赛总决赛期间接受了天空体育的采访。",
+      "summary": "据《米兰体育报》报道，这位前博洛尼亚球员在曼联已处于边缘位置，他可能会对重返意甲持开放态度：租借并共同承担薪资的方案让…",
       "number": 15
+    },
+    {
+      "title": "西马五子登科助朗斯5-2胜昂热，法甲12年来首人",
+      "url": "https://www.163.com/dy/article/LCSQJMRG0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-11-28T23:00:40.000Z",
+      "category": "体育",
+      "topic": "法甲",
+      "sourceId": "sports",
+      "summary": "据RMC报道，在本周六进行的法甲第12轮比赛中，朗斯客场击败昂热，西马当选本场最佳球员。这位朗斯前锋独中五元，载入了法…",
+      "number": 16
+    },
+    {
+      "title": "半场：巴黎圣日耳曼1-0洛里昂，马尤卢建功",
+      "url": "https://www.163.com/dy/article/LCSIMQL00549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-11-28T20:42:34.000Z",
+      "category": "体育",
+      "topic": "法甲",
+      "sourceId": "sports",
+      "summary": "北京时间11月29日法国足球顶级联赛第12轮，巴黎圣日耳曼主场对阵洛里昂。巴黎圣日耳曼马尤卢破门。半场战罢，场上比分巴…",
+      "number": 17
+    },
+    {
+      "title": "巴黎圣日耳曼vs洛里昂：登贝莱、阿什拉夫首发，法耶、姆沃戈出战",
+      "url": "https://www.163.com/dy/article/LCSD7SH20549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-11-28T19:07:01.000Z",
+      "category": "体育",
+      "topic": "法甲",
+      "sourceId": "sports",
+      "summary": "北京时间11月29日，法甲联赛第12轮，巴黎圣日耳曼对阵洛里昂，赛前首发公布。",
+      "number": 18
     },
     {
       "title": "一场膝伤亏千万！辛纳因伤巨额损失，连澳网也无缘",
@@ -1252,7 +1318,7 @@
       "topic": "网球",
       "sourceId": "sports",
       "summary": "辛纳在温网夺冠后遭遇膝伤，仅ATP奖金池这一项，他就预计损失 450 万美元。受伤之前，辛纳在 47 场比赛里拿下 4…",
-      "number": 16
+      "number": 19
     },
     {
       "title": "一针又一针！兹维列夫怒怼ATP主席，揭开网坛忍痛参赛真相",
@@ -1263,7 +1329,7 @@
       "topic": "网球",
       "sourceId": "sports",
       "summary": "兹维列夫并不是动不动就申请医疗暂停的选手。但在今年一月澳网第二轮比赛里，小腿剧痛让他担心跟腱受伤，只能请求医疗处理。止…",
-      "number": 17
+      "number": 20
     },
     {
       "title": "施晗获澳网外卡网友感慨苦尽甘来，法主持人称紫薇26年不如21年",
@@ -1274,7 +1340,31 @@
       "topic": "网球",
       "sourceId": "sports",
       "summary": "澳网外卡赛，头号种子施晗以6-3 4-6 6-1击败同胞马烨欣赢得内战，捧起冠军奖杯！与此同时，施晗也锁定了2027年…",
-      "number": 18
+      "number": 21
+    },
+    {
+      "category": "金融",
+      "topic": "美股",
+      "title": "环球下周看点：非农数据牵动加息预期 英伟达再迎关键考验",
+      "summary": "在经历前一周的剧烈抛售后，美股本周迎来强劲反弹，但人工智能（AI）投资前景的不确定性及美联储进一步加息的预期，仍令投资…",
+      "url": "https://finance.eastmoney.com/a/202611293942415930.html",
+      "publishedAt": "2026-11-28T21:06:00.000Z",
+      "source": "东方财富 · 财联社",
+      "kind": "报道",
+      "sourceId": "eastmoney-us-stock",
+      "number": 22
+    },
+    {
+      "category": "金融",
+      "topic": "美股",
+      "title": "美股强劲反弹后何去何从？华尔街多维度研判后市",
+      "summary": "在经历上周的剧烈抛售后，美股本周迎来强劲反弹。不过，对于这轮反弹能否持续、此前的回调是否会进一步演变为熊市，华尔街分析…",
+      "url": "https://finance.eastmoney.com/a/202611293942414881.html",
+      "publishedAt": "2026-11-28T18:10:00.000Z",
+      "source": "东方财富 · 财联社",
+      "kind": "观点",
+      "sourceId": "eastmoney-us-stock",
+      "number": 23
     },
     {
       "title": "美国就业报告公布前，市场对美联储加息的预期依然高涨",
@@ -1286,7 +1376,7 @@
       "topic": "美股",
       "sourceId": "us-stock",
       "kind": "报道",
-      "number": 19
+      "number": 24
     },
     {
       "category": "金融",
@@ -1298,7 +1388,7 @@
       "source": "东方财富 · 财闻",
       "kind": "报道",
       "sourceId": "eastmoney-us-stock",
-      "number": 20
+      "number": 25
     },
     {
       "category": "金融",
@@ -1310,7 +1400,7 @@
       "source": "东方财富 · 央视财经",
       "kind": "报道",
       "sourceId": "eastmoney-us-stock",
-      "number": 21
+      "number": 26
     },
     {
       "title": "马斯克称谷歌有意从SpaceX租用更多算力",
@@ -1322,103 +1412,79 @@
       "topic": "美股",
       "sourceId": "us-stock",
       "kind": "报道",
-      "number": 22
-    },
-    {
-      "title": "马斯克：谷歌已表示有兴趣从SpaceX租用更多算力",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkahkvc0621566.shtml",
-      "summary": "马斯克在社交媒体透露，谷歌已表示有兴趣从SpaceX租用更多算力。 马斯克称，用于高带宽训练、大规模连续算力集群的租赁…",
-      "source": "环球市场播报 · 新浪财经",
-      "publishedAt": "2026-11-28T07:11:08.000Z",
-      "category": "金融",
-      "topic": "美股",
-      "sourceId": "us-stock",
-      "kind": "报道",
-      "number": 23
-    },
-    {
-      "category": "金融",
-      "topic": "美股",
-      "title": "地上收订单 天上等2028 特斯拉“飞车”秀给谁看？",
-      "summary": "11月14号，特斯拉Cybercab正式向德州奥斯汀受邀个人用户开放订购，售价29990美元，订阅费299美元/月，首…",
-      "url": "https://finance.eastmoney.com/a/202611283942356348.html",
-      "publishedAt": "2026-11-28T05:10:00.000Z",
-      "source": "东方财富 · 中国新闻网",
-      "kind": "报道",
-      "sourceId": "eastmoney-us-stock",
-      "number": 24
-    },
-    {
-      "category": "金融",
-      "topic": "A股",
-      "title": "园区配套滞后拖累投产节奏，杭州热电湖北小池热电联产一期延期十个月，首发募资已用完",
-      "summary": "11月27日，杭州热电集团股份有限公司（证券代码：605011；证券简称：杭州热电）披露《关于募投项目延期的公告》。公…",
-      "url": "https://finance.eastmoney.com/a/202611293942413826.html",
-      "publishedAt": "2026-11-28T16:04:00.000Z",
-      "source": "东方财富 · 深圳商报·读创",
-      "kind": "报道",
-      "sourceId": "eastmoney-cn-stock",
-      "number": 25
-    },
-    {
-      "category": "金融",
-      "topic": "A股",
-      "title": "今年以来沪深两市新增披露近千单回购计划 预计回购金额上限超3000亿元",
-      "summary": "记者11月28日从接近监管人士处获悉，今年以来，沪深两市新增披露近千单回购计划，预计回购金额上限超3000亿元，已近去…",
-      "url": "https://finance.eastmoney.com/a/202611283942410662.html",
-      "publishedAt": "2026-11-28T14:47:00.000Z",
-      "source": "东方财富 · 每日经济新闻",
-      "kind": "观点",
-      "sourceId": "eastmoney-cn-stock",
-      "number": 26
-    },
-    {
-      "category": "金融",
-      "topic": "A股",
-      "title": "宁德时代120度电池配800V平台，2027款岚图泰山预售",
-      "summary": "11月28日讯，在第二十四届广州国际汽车展览会期间，岚图旗下中式旗舰纯电大六座SUV——2027款岚图泰山正式开启全球…",
-      "url": "https://finance.eastmoney.com/a/202611283942410114.html",
-      "publishedAt": "2026-11-28T14:45:00.000Z",
-      "source": "东方财富 · 广州日报",
-      "kind": "报道",
-      "sourceId": "eastmoney-cn-stock",
       "number": 27
     },
     {
-      "title": "印度考虑设立一个针对IPO前股票的交易平台，以遏制“灰市交易”",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkahzsw7178422.shtml",
-      "summary": "印度市场监管机构正在考虑建立一个专门的交易平台，旨在加强对即将进行首次公开募股（IPO）的公司股票的“灰市交易”的管控。",
-      "source": "环球市场播报 · 新浪财经",
-      "publishedAt": "2026-11-28T12:37:23.000Z",
       "category": "金融",
       "topic": "A股",
-      "sourceId": "cn-stock",
+      "title": "A股忽悠式增持再现！证监局出手 要求完成增持",
+      "summary": "随着A股增持变多，忽悠式增持的现象也开始受到关注。",
+      "url": "https://finance.eastmoney.com/a/202611293942422655.html",
+      "publishedAt": "2026-11-28T23:34:00.000Z",
+      "source": "东方财富 · 券商中国",
       "kind": "报道",
+      "sourceId": "eastmoney-cn-stock",
       "number": 28
     },
     {
       "category": "金融",
       "topic": "A股",
-      "title": "重罚合计1330万元！连续造假，被“ST”后股价深跌，启迪设计称新业务正常推进",
-      "summary": "2025年底被立案调查的启迪设计集团股份有限公司（下称“启迪设计”，股票简称“ST启设”，300500.SZ），迎来监…",
-      "url": "https://finance.eastmoney.com/a/202611283942395346.html",
-      "publishedAt": "2026-11-28T12:33:00.000Z",
-      "source": "东方财富 · 华夏时报",
+      "title": "伊朗军事目标是将美逐出西亚；中长期资金净买入A股近8500亿元｜21早新闻",
+      "summary": "今天（29日），中央机关及其直属机构2027年度考试录用公务员将进行公共科目笔试。",
+      "url": "https://finance.eastmoney.com/a/202611293942422413.html",
+      "publishedAt": "2026-11-28T23:24:00.000Z",
+      "source": "东方财富 · 21世纪经济报道",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
       "number": 29
     },
     {
+      "title": "大涨特涨！A股大反攻，如何在投资中“抢占先机”？",
+      "url": "https://finance.sina.com.cn/stock/zqgd/2026-11-29/doc-inkakcek6801853.shtml",
+      "summary": "本周，沪指一度失守3500点，但周五受利好消息带动，上证指数大涨，再度收上3600点，创业板指更是大涨超11%，科创5…",
+      "source": "券商中国 · 新浪财经",
+      "publishedAt": "2026-11-28T23:22:01.000Z",
       "category": "金融",
       "topic": "A股",
-      "title": "华源证券孙苏雨：A股市场或逐步由前期调整转向震荡修复",
-      "summary": "11月28日，华源证券研究所宏观首席分析师孙苏雨在接受中国证券报·中证金牛座记者采访时表示，国务院常务会议研究持续深化…",
-      "url": "https://finance.eastmoney.com/a/202611283942393885.html",
-      "publishedAt": "2026-11-28T11:47:00.000Z",
-      "source": "东方财富 · 中国证券报·中证金牛座",
+      "sourceId": "cn-stock",
+      "kind": "报道",
+      "number": 30
+    },
+    {
+      "category": "金融",
+      "topic": "A股",
+      "title": "中长期资金净买入A股近8500亿元；OpenAI反诉苹果；上海定额报销药品增至约100种；马斯克抛“SpaceX百万倍市值”设想丨每经早参",
+      "summary": "1 公募基金、券商自营等中长期资金年内合计净买入A股近8500亿元",
+      "url": "https://finance.eastmoney.com/a/202611293942420991.html",
+      "publishedAt": "2026-11-28T23:01:00.000Z",
+      "source": "东方财富 · 每日经济新闻",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
-      "number": 30
+      "number": 31
+    },
+    {
+      "category": "金融",
+      "topic": "A股",
+      "title": "创新机制 整合资源 长沙深耕重点产业链",
+      "summary": "本报长沙11月28日讯（记者谢瑶）今年以来，湖南省长沙市围绕重点产业链持续完善机制，优化布局，以机制迭代升级激活链式发…",
+      "url": "https://finance.eastmoney.com/a/202611293942417397.html",
+      "publishedAt": "2026-11-28T21:49:00.000Z",
+      "source": "东方财富 · 经济日报",
+      "kind": "报道",
+      "sourceId": "eastmoney-cn-stock",
+      "number": 32
+    },
+    {
+      "title": "603616，重大资产重组终止",
+      "url": "https://finance.sina.com.cn/wm/2026-11-28/doc-inkaifyy9137543.shtml",
+      "summary": "韩建河山（603616）筹划近一年的重大资产重组终止。 11月26日晚间，韩建河山发布公告称，公司董事会审议通过终止发…",
+      "source": "中国证券网 · 新浪财经",
+      "publishedAt": "2026-11-28T15:13:17.000Z",
+      "category": "金融",
+      "topic": "A股",
+      "sourceId": "cn-stock",
+      "kind": "报道",
+      "number": 33
     },
     {
       "category": "金融",
@@ -1430,7 +1496,7 @@
       "source": "东方财富 · 上海证券报·中国证券网",
       "kind": "报道",
       "sourceId": "eastmoney-futures",
-      "number": 31
+      "number": 34
     },
     {
       "title": "中天期货:焦煤继续走强 螺纹继续反弹",
@@ -1442,7 +1508,7 @@
       "topic": "中国期货",
       "sourceId": "futures-3",
       "kind": "报道",
-      "number": 32
+      "number": 35
     },
     {
       "category": "金融",
@@ -1454,7 +1520,7 @@
       "source": "东方财富 · 证券时报网",
       "kind": "报道",
       "sourceId": "eastmoney-macro",
-      "number": 33
+      "number": 36
     },
     {
       "category": "金融",
@@ -1466,7 +1532,7 @@
       "source": "东方财富 · 财联社",
       "kind": "报道",
       "sourceId": "eastmoney-macro",
-      "number": 34
+      "number": 37
     },
     {
       "category": "金融",
@@ -1478,19 +1544,7 @@
       "source": "东方财富 · 财闻",
       "kind": "报道",
       "sourceId": "eastmoney-macro",
-      "number": 35
-    },
-    {
-      "category": "金融",
-      "topic": "宏观财经",
-      "title": "央行连发两文！大额存单门槛下调 贷款罚息规则生变",
-      "summary": "11月27日，人民银行（下称“央行”）正式发布《大额存单管理办法》（下称《办法》）和《人民币存贷款利率管理规定》（下称…",
-      "url": "https://finance.eastmoney.com/a/202611283942152316.html",
-      "publishedAt": "2026-11-27T23:23:00.000Z",
-      "source": "东方财富 · 券商中国",
-      "kind": "报道",
-      "sourceId": "eastmoney-macro",
-      "number": 36
+      "number": 38
     },
     {
       "title": "美方被曝正施压以色列落实加沙停火协议",
@@ -1501,7 +1555,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 37
+      "number": 39
     },
     {
       "title": "墨西哥抗议美国在墨开通举报热线",
@@ -1512,7 +1566,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 38
+      "number": 40
     },
     {
       "title": "美官员称美国空军云计算平台遭黑客入侵",
@@ -1523,7 +1577,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 39
+      "number": 41
     },
     {
       "title": "加拿大近30万民众联名请愿要求驱逐美国大使",
@@ -1534,7 +1588,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 40
+      "number": 42
     },
     {
       "title": "中央文献翻译与研究研讨会专家谈：以“译”为桥，融通中外",
@@ -1545,7 +1599,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 41
+      "number": 43
     },
     {
       "title": "甘肃人大推进全过程人民民主实践 代表履职接地气惠民生",
@@ -1556,7 +1610,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 42
+      "number": 44
     },
     {
       "category": "AI",
@@ -1569,7 +1623,7 @@
       "reportDate": "2026-11-28",
       "timeLabel": "日报生成",
       "sourceId": "aihot",
-      "number": 43
+      "number": 45
     },
     {
       "category": "AI",
@@ -1582,7 +1636,7 @@
       "reportDate": "2026-11-28",
       "timeLabel": "日报生成",
       "sourceId": "aihot",
-      "number": 44
+      "number": 46
     },
     {
       "category": "AI",
@@ -1595,7 +1649,7 @@
       "reportDate": "2026-11-28",
       "timeLabel": "日报生成",
       "sourceId": "aihot",
-      "number": 45
+      "number": 47
     }
   ]
 }
