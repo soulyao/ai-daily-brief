@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-11-30T09:51:59.023Z",
+  "collectedAt": "2026-11-30T11:37:34.464Z",
   "topics": {
     "时事": [
       "百度热搜"
@@ -38,7 +38,7 @@
       "name": "百度热搜 · 时事",
       "url": "https://top.baidu.com/board?tab=realtime",
       "status": "error",
-      "lastAttempt": "2026-11-30T09:51:59.023Z",
+      "lastAttempt": "2026-11-30T11:37:34.464Z",
       "lastSuccess": "2026-11-26T00:22:36.390Z",
       "items": [
         {
@@ -120,8 +120,8 @@
       "name": "网易体育（署名媒体）",
       "url": "https://sports.163.com/",
       "status": "ok",
-      "lastAttempt": "2026-11-30T09:51:59.023Z",
-      "lastSuccess": "2026-11-30T09:51:59.023Z",
+      "lastAttempt": "2026-11-30T11:37:34.464Z",
+      "lastSuccess": "2026-11-30T11:37:34.464Z",
       "items": [
         {
           "title": "官方：深圳男篮签下前NBA榜眼秀贾巴里-帕克",
@@ -157,70 +157,92 @@
           "number": 3
         },
         {
-          "title": "TA：曼城与阿森纳的争议只是插曲，财务案判决才真正决定球队命运",
-          "url": "https://www.163.com/dy/article/LD0HFRR10549BAP0.html",
+          "title": "前曼联门将福斯特：曼联要想走出降级区，就得改变现在的踢法",
+          "url": "https://www.163.com/dy/article/LD0NJGE90549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-30T09:38:15.000Z",
+          "publishedAt": "2026-11-30T11:25:06.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "据The Athletic报道，阿森纳与曼城在酋长球场2-2战平，比赛中格瓦迪奥尔头球击中哲凯赖什手臂，主裁判约翰-布…",
+          "summary": "主场0-4负于布伦特福德后，曼联成为英超首支连续7个半场都至少丢2球的球队。谈到这项纪录，曼联前门将本-福斯特在tal…",
           "number": 4
         },
         {
-          "title": "每体：利物浦等多队有意特温特中卫奈斯塔德，球员倾向加盟巴萨",
-          "url": "https://www.163.com/dy/article/LD0HFRSK0549BAP0.html",
+          "title": "阿森纳稳了？英超12轮后领先至少6分的球队最终均夺冠",
+          "url": "https://www.163.com/dy/article/LD0MVDUP0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-30T09:38:15.000Z",
+          "publishedAt": "2026-11-30T11:14:08.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "据《每日体育报》报道，对奈斯塔德的争夺正开始升温。这位特温特年轻中卫是巴塞罗那体育管理层最心仪的后防补强目标之一，如今…",
+          "summary": "英超历史上，联赛前12轮结束后领先第二名至少6分的球队，此前共有7次，且全部最终赢得联赛冠军。本赛季阿森纳再次达到这一…",
           "number": 5
         },
         {
-          "title": "记者：维拉考虑冬窗退租加纳乔，切尔西暂无意主动提前召回",
-          "url": "https://www.163.com/dy/article/LD0GSGPP0549BAP0.html",
+          "title": "非洲媒体：多特和那不勒斯询问曼联边锋阿马德转会条件",
+          "url": "https://www.163.com/dy/article/LD0MB6U10549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-30T09:27:41.000Z",
+          "publishedAt": "2026-11-30T11:03:05.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "北京时间11月30日，据GIVEMESPORT记者本-雅各布斯报道，阿斯顿维拉对在明年1月提前终止切尔西边锋加纳乔的租…",
+          "summary": "据非洲媒体Africafoot报道，阿马德-迪亚洛在曼联的未来持续引发转会市场的讨论。这名科特迪瓦国脚有意离开红魔，希…",
           "number": 6
         },
         {
-          "title": "西甲综合：拉菲尼亚“戴帽” 巴萨大胜拉科鲁尼亚",
-          "url": "https://www.163.com/dy/article/LD0C2A2E05346RC6.html",
-          "source": "新华社 · 网易体育",
-          "publishedAt": "2026-11-30T08:03:28.000Z",
+          "title": "皇家社会14轮丢27球，西甲失球第三多",
+          "url": "https://www.163.com/dy/article/LD0MVDUQ0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-11-30T11:14:08.000Z",
           "category": "体育",
           "topic": "西甲",
           "sourceId": "sports",
-          "summary": "新华社马德里11月29日电（谢宇智）2026-2027赛季西班牙足球甲级联赛29日继续第14轮的角逐。凭借拉菲尼亚的“…",
+          "summary": "皇家社会是西甲失球第三多的球队，14轮已丢27球，几乎场均两球，仅少于失33球的桑坦德竞技和垫底的马拉加（28球）之外…",
           "number": 7
         },
         {
-          "title": "世体：残暴！巴萨19场轰74球，有望逼近单季200球神迹",
-          "url": "https://www.163.com/dy/article/LD0A5B690549BAP0.html",
+          "title": "巴萨跟队：巴尔德、克里斯滕森回归合练，德容等待检查结果",
+          "url": "https://www.163.com/dy/article/LD0MVEGN0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-30T07:30:10.000Z",
+          "publishedAt": "2026-11-30T11:14:08.000Z",
           "category": "体育",
           "topic": "西甲",
           "sourceId": "sports",
-          "summary": "据世界体育报报道，巴萨本赛季进球如麻，在仅仅19场正式比赛中已打入74球（西甲56球、欧冠18球），场均接近4球（3.…",
+          "summary": "据跟队记者Guillem Borràs Pérez消息，阿莱士-巴尔德在里亚索尔因轻微扭伤缺阵后，现已回归球队合练。克…",
           "number": 8
         },
         {
-          "title": "阿斯：穆帅获皇马信任，维尼修斯不应成失望的靶子",
-          "url": "https://www.163.com/dy/article/LD08AIFD0549BAP0.html",
+          "title": "拉菲尼亚18球追平个人单赛季西甲纪录，各项赛事22球超上赛季",
+          "url": "https://www.163.com/dy/article/LD0MB6SJ0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-30T06:58:04.000Z",
+          "publishedAt": "2026-11-30T11:03:05.000Z",
           "category": "体育",
           "topic": "西甲",
           "sourceId": "sports",
-          "summary": "《阿斯报》发表评论，认为对维尼修斯要求更多是合理的，但人们如此轻易地把他变成所有失望情绪的靶子，这一点开始令人担忧。",
+          "summary": "在客场对阵拉科鲁尼亚的比赛中，拉菲尼亚上演完美帽子戏法，将自己的巴萨生涯进球数提升至97球，并跻身俱乐部历史射手榜前2…",
           "number": 9
+        },
+        {
+          "title": "希克成首位德甲百球捷克球员，效率仅次于凯恩、莱万和老穆勒",
+          "url": "https://www.163.com/dy/article/LD0MVDOU0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-11-30T11:14:08.000Z",
+          "category": "体育",
+          "topic": "德甲",
+          "sourceId": "sports",
+          "summary": "据Opta统计，勒沃库森前锋-希克在德甲第11轮客场对阵多特蒙德的比赛中打入个人德甲第100球，成为德甲历史上首位达成…",
+          "number": 10
+        },
+        {
+          "title": "法媒：拜仁考虑引进马赛前锋古伊里，填补凯恩缺阵的空缺",
+          "url": "https://www.163.com/dy/article/LD0IM6R30549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-11-30T09:59:11.000Z",
+          "category": "体育",
+          "topic": "德甲",
+          "sourceId": "sports",
+          "summary": "据法媒Getfootballnewsfrance报道，拜仁慕尼黑正考虑引进马赛前锋古伊里，以填补因伤缺阵的哈里-凯恩留…",
+          "number": 11
         },
         {
           "title": "德甲综合：多特蒙德遭逆转联赛首败",
@@ -231,29 +253,18 @@
           "topic": "德甲",
           "sourceId": "sports",
           "summary": "新华社柏林11月29日电（记者赵建通）在29日进行的德国足球甲级联赛第11轮比赛中，勒沃库森队在客场以2:1逆转“领头…",
-          "number": 10
-        },
-        {
-          "title": "多特德甲主场面对药厂已三连败，上一次联赛主场获胜还是22年",
-          "url": "https://www.163.com/dy/article/LD0DQGOF0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-30T08:34:10.000Z",
-          "category": "体育",
-          "topic": "德甲",
-          "sourceId": "sports",
-          "summary": "北京时间11月30日凌晨，德甲第11轮，多特蒙德坐镇主场迎战勒沃库森，最终1-2遭对手逆转，这场失利让大黄蜂的联赛主场…",
-          "number": 11
-        },
-        {
-          "title": "多特德甲首败后，本赛季五大联赛仅剩意甲两队+拜仁联赛不败",
-          "url": "https://www.163.com/dy/article/LD0CKBP50549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-30T08:13:19.000Z",
-          "category": "体育",
-          "topic": "德甲",
-          "sourceId": "sports",
-          "summary": "北京时间11月30日凌晨，德甲第11轮，多特蒙德坐镇主场1-2不敌勒沃库森，大黄蜂遭遇本赛季联赛首败。",
           "number": 12
+        },
+        {
+          "title": "001技战术：意甲最会头球的莱切，今晚踢亚特兰大依旧往里砸",
+          "url": "https://www.163.com/dy/article/LD0JACFJ0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-11-30T10:10:12.000Z",
+          "category": "体育",
+          "topic": "意甲",
+          "sourceId": "sports",
+          "summary": "北京时间12月1日凌晨1点半，意甲第13轮，莱切主场迎战亚特兰大。客队上轮跟国米踢了个4比4，莱切这边却是三个正印中锋…",
+          "number": 13
         },
         {
           "title": "意甲综合：科莫三球完胜尤文",
@@ -264,7 +275,7 @@
           "topic": "意甲",
           "sourceId": "sports",
           "summary": "新华社罗马11月29日电 2026-2027赛季意大利足球甲级联赛第13轮29日继续进行。在一场强强对话中，科莫队主场…",
-          "number": 13
+          "number": 14
         },
         {
           "title": "001赛前观察：12轮狂丢49球！意甲两大“进攻偏执狂”今夜不设防？",
@@ -275,17 +286,6 @@
           "topic": "意甲",
           "sourceId": "sports",
           "summary": "今儿深夜这场意甲，亚特兰大客场踢莱切，纸面实力强弱分明。一般遇到这种局，弱队肯定得老老实实“摆大巴”死守，生怕被强队打…",
-          "number": 14
-        },
-        {
-          "title": "人物志：卡利亚里门将卡普里莱，为踢上球主动离开那不勒斯",
-          "url": "https://www.163.com/dy/article/LD0D6R3D0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-11-30T08:23:25.000Z",
-          "category": "体育",
-          "topic": "意甲",
-          "sourceId": "sports",
-          "summary": "北京时间12月1日3点45分，意甲第13轮，卡利亚里坐镇阿里纳斯体育场迎战AC米兰。",
           "number": 15
         },
         {
@@ -328,9 +328,53 @@
       "name": "东方财富 · 美股",
       "url": "https://stock.eastmoney.com/america.html",
       "status": "ok",
-      "lastAttempt": "2026-11-30T09:51:59.023Z",
-      "lastSuccess": "2026-11-30T09:51:59.023Z",
+      "lastAttempt": "2026-11-30T11:37:34.464Z",
+      "lastSuccess": "2026-11-30T11:37:34.464Z",
       "items": [
+        {
+          "category": "金融",
+          "topic": "美股",
+          "title": "期权智投播报 | 英伟达GTC大会今日开幕 AI板块迎观察窗口；美光盘前延续涨势 存储供需偏紧提振市场情绪",
+          "summary": "纳指100ETF-Invesco QQQ Trust盘前上涨0.92%，标普500ETF-SPDR上涨0.49%，科技…",
+          "url": "https://finance.eastmoney.com/a/202611303943008183.html",
+          "publishedAt": "2026-11-30T11:08:00.000Z",
+          "source": "东方财富 · 哈富证券",
+          "kind": "报道",
+          "sourceId": "eastmoney-us-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "美股",
+          "title": "晚报丨GTC大会今日召开，黄仁勋或因国会听证会缺席；多空激辩“AI见底”：美银称本轮调整或成买入信号，“超级大空头”警告标普或跌60%；生物制造产业发展“十五五”规划发布",
+          "summary": "港股市场：11月30日，港股三大指数继续上周五反弹行情，盘面呈现“半导体领涨、科网分化、消费走弱”的结构性特征。截止收…",
+          "url": "https://finance.eastmoney.com/a/202611303942981150.html",
+          "publishedAt": "2026-11-30T10:40:00.000Z",
+          "source": "东方财富 · 哈富证券",
+          "kind": "报道",
+          "sourceId": "eastmoney-us-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "美股",
+          "title": "正面挑战微软Office！亚马逊推出Quick系列办公套件 更适配AI协同场景",
+          "summary": "长期以来，微软的“Office三件套”——Word、Excel与PowerPoint一直在全球办公应用领域占据霸主级地…",
+          "url": "https://finance.eastmoney.com/a/202611303942981495.html",
+          "publishedAt": "2026-11-30T10:13:00.000Z",
+          "source": "东方财富 · 财联社",
+          "kind": "报道",
+          "sourceId": "eastmoney-us-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "美股",
+          "title": "黄仁勋首次缺席的GTC 英伟达要在华盛顿打一场“政治首秀”",
+          "summary": "美东时间11月30日至12月3日，英伟达（NVDA.US）2026年收官重磅活动GTC开发者大会（GTC DC）将在美…",
+          "url": "https://finance.eastmoney.com/a/202611303942966583.html",
+          "publishedAt": "2026-11-30T10:05:00.000Z",
+          "source": "东方财富 · 财闻",
+          "kind": "报道",
+          "sourceId": "eastmoney-us-stock"
+        },
         {
           "category": "金融",
           "topic": "美股",
@@ -356,77 +400,44 @@
         {
           "category": "金融",
           "topic": "美股",
-          "title": "点出英伟达芯片瓶颈 李开复曝黄仁勋曾登门请教DeepSeek",
-          "summary": "近日，创新工场董事长、零一万物创始人李开复在一场播客对谈中透露，英伟达CEO黄仁勋曾亲自拜访DeepSeek团队，向年…",
-          "url": "https://finance.eastmoney.com/a/202611303942726350.html",
-          "publishedAt": "2026-11-30T06:13:00.000Z",
-          "source": "东方财富 · 界面新闻",
+          "title": "美股盘前：半导体、存储芯片股走高，闪迪、美光科技等集体走强",
+          "summary": "北京时间11月30日下午，美股三大期指集体上涨。",
+          "url": "https://finance.eastmoney.com/a/202611303942982141.html",
+          "publishedAt": "2026-11-30T10:17:00.000Z",
+          "source": "东方财富 · 21世纪经济报道",
           "kind": "报道",
           "sourceId": "eastmoney-us-stock"
         },
         {
           "category": "金融",
           "topic": "美股",
-          "title": "台积电美股盘前涨近4%",
-          "summary": "台积电美股盘前涨近4%。台积电预计明年将3纳米晶圆产能扩大40%，今年仍有约60万片3纳米晶圆的订单需求未能消化。",
-          "url": "https://finance.eastmoney.com/a/202611303942918161.html",
-          "publishedAt": "2026-11-30T09:05:00.000Z",
-          "source": "东方财富 · 财联社",
-          "kind": "报道",
-          "sourceId": "eastmoney-us-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "美股",
-          "title": "美股太空概念股盘前普涨，SpaceX涨0.25%",
-          "summary": "11月30日，美股太空概念股盘前普涨，SpaceX涨0.25%，Rocket Lab涨2.35%，Planet Lab…",
-          "url": "https://finance.eastmoney.com/a/202611303942923051.html",
-          "publishedAt": "2026-11-30T09:09:00.000Z",
+          "title": "【美股盘前】特斯拉涨超1%，据称与SpaceX最快年底前达成合并协议；AI芯片、光通信、存储股上涨，闪迪涨超7%，SK海力士涨超5%；Anthropic涨超3%，消息称其11月年度经常性收入有望超预期",
+          "summary": "①【三大期指齐涨】截至发稿，道指期货涨0.19%，标普500指数期货涨0.40%，纳指期货涨0.77%。",
+          "url": "https://finance.eastmoney.com/a/202611303942996624.html",
+          "publishedAt": "2026-11-30T10:40:00.000Z",
           "source": "东方财富 · 每日经济新闻",
+          "kind": "观点",
+          "sourceId": "eastmoney-us-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "美股",
+          "title": "史上最大并购？SpaceX与特斯拉或将合并",
+          "summary": "有知情人士表示，美国太空探索技术公司SpaceX与特斯拉正就一项合并交易进行磋商，双方可能在2026年底或2027年初…",
+          "url": "https://finance.eastmoney.com/a/202611303943000194.html",
+          "publishedAt": "2026-11-30T10:38:00.000Z",
+          "source": "东方财富 · 广州日报",
           "kind": "报道",
           "sourceId": "eastmoney-us-stock"
         },
         {
           "category": "金融",
           "topic": "美股",
-          "title": "美股光通信股盘前普涨，Lumentum涨4.54%，康宁涨3.15%",
-          "summary": "11月30日，美股光通信股盘前普涨，Lumentum涨4.54%，康宁涨3.15%，Coherent涨5.78%，应用…",
-          "url": "https://finance.eastmoney.com/a/202611303942918713.html",
-          "publishedAt": "2026-11-30T09:06:00.000Z",
-          "source": "东方财富 · 每日经济新闻",
-          "kind": "报道",
-          "sourceId": "eastmoney-us-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "美股",
-          "title": "美股算力云相关股票盘前普涨，甲骨文涨1.80%",
-          "summary": "11月30日，美股算力云相关股票盘前普涨，甲骨文涨1.80%，CoreWeave涨2.60%，Nebius涨3.39%…",
-          "url": "https://finance.eastmoney.com/a/202611303942918874.html",
-          "publishedAt": "2026-11-30T09:06:00.000Z",
-          "source": "东方财富 · 每日经济新闻",
-          "kind": "报道",
-          "sourceId": "eastmoney-us-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "美股",
-          "title": "美股盘前AI交易持续回升，存储、光通信板块走强，闪迪涨超7%",
-          "summary": "11月30日，美股盘前AI交易持续回升，存储、光通信板块走强。闪迪涨超7%，美光涨超4%，Coherent涨超6%，C…",
-          "url": "https://finance.eastmoney.com/a/202611303942918023.html",
-          "publishedAt": "2026-11-30T09:05:00.000Z",
-          "source": "东方财富 · 每日经济新闻",
-          "kind": "报道",
-          "sourceId": "eastmoney-us-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "美股",
-          "title": "美股存储板块盘前普涨，闪迪涨6.79%，SK海力士涨6.09%",
-          "summary": "11月30日，美股存储板块盘前普涨，美光涨4.03%，闪迪涨6.79%，SK海力士涨6.09%，西部数据涨3.71%，…",
-          "url": "https://finance.eastmoney.com/a/202611303942917724.html",
-          "publishedAt": "2026-11-30T09:05:00.000Z",
-          "source": "东方财富 · 每日经济新闻",
+          "title": "全线拉升！美股盘前，存储芯片股走高",
+          "summary": "【导读】美股芯片、光通信板块盘前齐涨，闪迪涨超7%，SK海力士涨超5%",
+          "url": "https://finance.eastmoney.com/a/202611303943005939.html",
+          "publishedAt": "2026-11-30T10:20:00.000Z",
+          "source": "东方财富 · 中国基金报",
           "kind": "报道",
           "sourceId": "eastmoney-us-stock"
         }
@@ -437,16 +448,60 @@
       "name": "东方财富 · A股",
       "url": "https://stock.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-11-30T09:51:59.023Z",
-      "lastSuccess": "2026-11-30T09:51:59.023Z",
+      "lastAttempt": "2026-11-30T11:37:34.464Z",
+      "lastSuccess": "2026-11-30T11:37:34.464Z",
       "items": [
         {
           "category": "金融",
           "topic": "A股",
-          "title": "创业板指涨4.02% 科创50指数涨5.63% 超230只股涨停",
-          "summary": "A股今日延续反弹态势，截止收盘，沪指涨1.89%，收报3674.49点；深证成指涨3.14%，收报11153.74点；…",
-          "url": "https://finance.eastmoney.com/a/202611303942804719.html",
-          "publishedAt": "2026-11-30T07:00:00.000Z",
+          "title": "上涨开启！股市“吹哨人”突然发声！A股维稳信号史无前例 指数已见底",
+          "summary": "11月30日，摩根士丹利策略师表示，自6月启动的美股调整行情已经结束，新一轮上涨行情开启，投资者应当提高周期股以及高风…",
+          "url": "https://finance.eastmoney.com/a/202611303942969292.html",
+          "publishedAt": "2026-11-30T10:21:00.000Z",
+          "source": "东方财富 · 券商中国",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "Optimus三代或本周亮相！人形机器人掀涨停潮",
+          "summary": "人形机器人概念11月30日掀起涨停潮，包括斯菱智驱、长盈精密、万向钱潮、埃斯顿、浙江荣泰等在内的46股涨停。",
+          "url": "https://finance.eastmoney.com/a/202611303942970817.html",
+          "publishedAt": "2026-11-30T10:26:00.000Z",
+          "source": "东方财富 · 东方财富研究中心",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "11月收官！A股当月深“V” 9只股翻倍",
+          "summary": "11月30日，A股走完当月最后一个交易日，凭借月内最后两个交易日的暴力反弹，主要股指月内走出深“V”。整个11月，上证…",
+          "url": "https://finance.eastmoney.com/a/202611303942967226.html",
+          "publishedAt": "2026-11-30T10:06:00.000Z",
+          "source": "东方财富 · 东方财富研究中心",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "跌得越狠 往往弹得越高 创业板指史上第二跌幅后反弹能走多久？",
+          "summary": "跌得越狠，反弹越高？这一轮创业板是否能复刻前两轮的规律？",
+          "url": "https://finance.eastmoney.com/a/202611303943007596.html",
+          "publishedAt": "2026-11-30T11:19:00.000Z",
+          "source": "东方财富 · 财联社",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "11月30日晚间沪深上市公司重大事项公告最新快递",
+          "summary": "沪深两市多家上市公司11月30日晚间发布公司公告，以下为重要公告汇总。",
+          "url": "https://finance.eastmoney.com/a/202611303943016031.html",
+          "publishedAt": "2026-11-30T11:32:00.000Z",
           "source": "东方财富 · 东方财富Choice数据",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
@@ -498,45 +553,34 @@
         {
           "category": "金融",
           "topic": "A股",
-          "title": "国产存储芯片龙头跨界卖咖啡？长鑫存储回应了",
-          "summary": "近日，长鑫科技注册“鑫享咖啡”商标的消息受到外界关注，“半导体大厂跨界卖咖啡”一度成为社媒热议话题。",
-          "url": "https://finance.eastmoney.com/a/202611303942937372.html",
-          "publishedAt": "2026-11-30T09:31:00.000Z",
-          "source": "东方财富 · 财闻",
+          "title": "创业板指涨4.02% 科创50指数涨5.63% 超230只股涨停",
+          "summary": "A股今日延续反弹态势，截止收盘，沪指涨1.89%，收报3674.49点；深证成指涨3.14%，收报11153.74点；…",
+          "url": "https://finance.eastmoney.com/a/202611303942804719.html",
+          "publishedAt": "2026-11-30T07:00:00.000Z",
+          "source": "东方财富 · 东方财富Choice数据",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
         },
         {
           "category": "金融",
           "topic": "A股",
-          "title": "PCB板块多股涨停！有头部厂商已排单至2028年",
-          "summary": "11月30日，PCB板块集体走强，多股涨停。截至收盘，兴森科技、华正新材、大族激光、生益科技、深南电路“10cm”涨停…",
-          "url": "https://finance.eastmoney.com/a/202611303942822251.html",
-          "publishedAt": "2026-11-30T07:27:00.000Z",
-          "source": "东方财富 · 上海证券报",
-          "kind": "报道",
+          "title": "大摩：美联储不确定性消退前就应买入股票",
+          "summary": "摩根士丹利策略师认为，投资者现在应买入美国股票，他们预计股市将迎来一轮上涨，因为美联储的加息幅度可能不会达到市场目前预…",
+          "url": "https://finance.eastmoney.com/a/202611303942999359.html",
+          "publishedAt": "2026-11-30T11:01:00.000Z",
+          "source": "东方财富 · 财联社",
+          "kind": "观点",
           "sourceId": "eastmoney-cn-stock"
         },
         {
           "category": "金融",
           "topic": "A股",
-          "title": "宇树科技差0.03元翻绿！股价午后快速回落",
-          "summary": "11月30日午后，宇树科技仅差0.03元翻绿。",
-          "url": "https://finance.eastmoney.com/a/202611303942763992.html",
-          "publishedAt": "2026-11-30T06:01:00.000Z",
-          "source": "东方财富 · 上海证券报",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "收评：A股11月收官 三大指数探底回升月线收阳 科创综指涨近12%",
-          "summary": "新华财经北京11月30日电 （胡晨曦）A股三大指数11月30日继续反弹，创业板指午后涨超4%。盘面上，华为算力概念爆发…",
-          "url": "https://finance.eastmoney.com/a/202611303942838630.html",
-          "publishedAt": "2026-11-30T08:30:00.000Z",
-          "source": "东方财富 · 新华财经",
-          "kind": "报道",
+          "title": "国常委最新定调“引爆”市场，11月主要指数收涨，A股后市怎么走？",
+          "summary": "11月30日，A股市场再续升势，连续第二日大涨。截至收盘，上证指数报3674.49点，上涨1.89%；深证成指报111…",
+          "url": "https://finance.eastmoney.com/a/202611303942977293.html",
+          "publishedAt": "2026-11-30T09:42:00.000Z",
+          "source": "东方财富 · 深圳商报·读创",
+          "kind": "观点",
           "sourceId": "eastmoney-cn-stock"
         },
         {
@@ -553,55 +597,11 @@
         {
           "category": "金融",
           "topic": "A股",
-          "title": "源杰科技：全资子公司拟投资不超12亿元建设光电半导体研发和制造项目",
-          "summary": "源杰科技(688498.SH)公告称，公司全资子公司源杰苏州拟投资新建“源杰科技(苏州)光电半导体研发和制造项目”，投…",
-          "url": "https://finance.eastmoney.com/a/202611303942939625.html",
-          "publishedAt": "2026-11-30T09:39:00.000Z",
-          "source": "东方财富 · 财联社",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "中际旭创：11月30日首次回购公司股份9.92万股",
-          "summary": "中际旭创(300308)11月30日公告，当日，公司首次回购股份9.92万股，最高成交价为534.32元/股，最低成交…",
-          "url": "https://finance.eastmoney.com/a/202611303942942922.html",
-          "publishedAt": "2026-11-30T09:39:00.000Z",
-          "source": "东方财富 · 人民财讯",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "中际旭创：首次回购公司股份99162股",
-          "summary": "中际旭创(300308.SZ)公告称，公司于2026年11月30日首次通过回购专用证券账户以集中竞价方式回购股份99,…",
-          "url": "https://finance.eastmoney.com/a/202611303942950128.html",
-          "publishedAt": "2026-11-30T09:35:00.000Z",
-          "source": "东方财富 · 财联社",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "美股算力云相关股票盘前普涨，甲骨文涨1.80%",
-          "summary": "11月30日，美股算力云相关股票盘前普涨，甲骨文涨1.80%，CoreWeave涨2.60%，Nebius涨3.39%…",
-          "url": "https://finance.eastmoney.com/a/202611303942918874.html",
-          "publishedAt": "2026-11-30T09:06:00.000Z",
+          "title": "德方纳米：拟定增募资不超29亿元投建锂电项目及补充流动资金",
+          "summary": "11月30日，德方纳米公告称，公司拟向特定对象发行A股股票，发行对象不超过35名，发行价格不低于定价基准日前二十个交易…",
+          "url": "https://finance.eastmoney.com/a/202611303943013066.html",
+          "publishedAt": "2026-11-30T11:29:00.000Z",
           "source": "东方财富 · 每日经济新闻",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "【每日收评】创业板指放量涨超4%，全市场近5000股飘红，华为算力等科技赛道持续爆发",
-          "summary": "财联社11月30日讯，今日市场延续反弹，双创指数再度涨超4%。市场量能再度放大，沪深两市成交额2.32万亿，较上个交易…",
-          "url": "https://finance.eastmoney.com/a/202611303942898660.html",
-          "publishedAt": "2026-11-30T08:48:00.000Z",
-          "source": "东方财富 · 财联社",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
         }
@@ -612,7 +612,7 @@
       "name": "东方财富 · 中国期货",
       "url": "https://futures.eastmoney.com/",
       "status": "error",
-      "lastAttempt": "2026-11-30T09:51:59.023Z",
+      "lastAttempt": "2026-11-30T11:37:34.464Z",
       "lastSuccess": "2026-11-29T16:57:00.598Z",
       "items": [
         {
@@ -633,8 +633,8 @@
       "name": "东方财富 · 宏观财经",
       "url": "https://finance.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-11-30T09:51:59.023Z",
-      "lastSuccess": "2026-11-30T09:51:59.023Z",
+      "lastAttempt": "2026-11-30T11:37:34.464Z",
+      "lastSuccess": "2026-11-30T11:37:34.464Z",
       "items": [
         {
           "category": "金融",
@@ -644,6 +644,17 @@
           "url": "https://finance.eastmoney.com/a/202611303942720775.html",
           "publishedAt": "2026-11-30T04:51:00.000Z",
           "source": "东方财富 · 界面新闻",
+          "kind": "报道",
+          "sourceId": "eastmoney-macro"
+        },
+        {
+          "category": "金融",
+          "topic": "宏观财经",
+          "title": "印度7月至9月GDP同比增长7.9%",
+          "summary": "印度7月至9月GDP同比增长7.9%，市场预计增长7.7%。",
+          "url": "https://finance.eastmoney.com/a/202611303942971669.html",
+          "publishedAt": "2026-11-30T10:31:00.000Z",
+          "source": "东方财富 · 财联社",
           "kind": "报道",
           "sourceId": "eastmoney-macro"
         },
@@ -687,9 +698,20 @@
       "name": "新浪财经 · 美股",
       "url": "https://finance.sina.com.cn/stock/usstock/",
       "status": "ok",
-      "lastAttempt": "2026-11-30T09:51:59.023Z",
-      "lastSuccess": "2026-11-30T09:51:59.023Z",
+      "lastAttempt": "2026-11-30T11:37:34.464Z",
+      "lastSuccess": "2026-11-30T11:37:34.464Z",
       "items": [
+        {
+          "title": "盘前：纳指期货上涨，华尔街试图延续上周反弹势头",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapiri0053339.shtml",
+          "summary": "继科技股收复部分失地、推动美股上周强劲上涨后，美国股指期货周一早盘走高。 纳斯达克100指数期货上涨0.8%，标普50…",
+          "source": "环球市场播报 · 新浪财经",
+          "publishedAt": "2026-11-30T11:31:34.000Z",
+          "category": "金融",
+          "topic": "美股",
+          "sourceId": "us-stock",
+          "kind": "报道"
+        },
         {
           "title": "旧金山联储：美国长期通胀预期趋稳，美联储或无需急于收紧货币政策",
           "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapcim0088674.shtml",
@@ -733,28 +755,6 @@
           "topic": "美股",
           "sourceId": "us-stock",
           "kind": "报道"
-        },
-        {
-          "title": "前OpenAI研究员阿申布伦纳：海力士将是强化学习时代的英伟达",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanwzp0090888.shtml",
-          "summary": "因预判人工智能高速发展而被誉为“AI先知”的利奥波德・阿申布伦纳，将SK海力士称作“强化学习时代的英伟达”。这一说法暗…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-11-30T06:37:48.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "SpaceX与特斯拉接近达成全股票合并协议，全球最大并购案或于年底前落地",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanwzh3576411.shtml",
-          "summary": "11月30日，消息人士透露，马斯克旗下SpaceX与特斯拉正接近达成一项全股票合并协议，双方可能于2026年底或202…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-11-30T06:26:17.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
         }
       ]
     },
@@ -763,158 +763,125 @@
       "name": "新浪财经 · A股",
       "url": "https://finance.sina.com.cn/stock/",
       "status": "ok",
-      "lastAttempt": "2026-11-30T09:51:59.023Z",
-      "lastSuccess": "2026-11-30T09:51:59.023Z",
+      "lastAttempt": "2026-11-30T11:37:34.464Z",
+      "lastSuccess": "2026-11-30T11:37:34.464Z",
       "items": [
         {
-          "title": "短剧收入已进了上市公司财报，利润为什么还没跟上？",
-          "url": "https://finance.sina.com.cn/stock/s/2026-11-30/doc-inkapira7906201.shtml",
-          "summary": "来源：翠鸟资本 文|翠鸟资本 每100元收入，约65元要拿去做销售，放在AI短剧上，这比“制作成本降了多少”更值得盯。…",
-          "source": "市场资讯 · 新浪财经",
-          "publishedAt": "2026-11-30T09:46:29.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "突发利空！国货航副总裁王洪岩被立案留置，股价年内已跌超34%",
-          "url": "https://finance.sina.com.cn/roll/2026-11-30/doc-inkapirf3203249.shtml",
-          "summary": "每经记者|黄胜每经编辑|张益铭 11月30日盘后，国货航（001391.SZ，股价3.80元，市值463.94亿元）披…",
-          "source": "每日经济新闻 · 新浪财经",
-          "publishedAt": "2026-11-30T09:42:04.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "瑞芯微平台化经营初显规模效应 前三季度归母净利润同比增长70.90%",
-          "url": "https://finance.sina.com.cn/stock/observe/2026-11-30/doc-inkapira3443202.shtml",
-          "summary": "出品：新浪财经上市公司研究院 作者：杳 11月23日，瑞芯微披露，新一代中阶AIoT处理器RK3572已获得多家终端客…",
-          "source": "新浪证券 · 新浪财经",
-          "publishedAt": "2026-11-30T09:29:29.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "反弹行情买什么？这份超跌科技股名单请收藏",
-          "url": "https://finance.sina.com.cn/stock/roll/2026-11-30/doc-inkapirh9961713.shtml",
-          "summary": "今天，A股延续反弹态势。 截至收盘，上证指数、深证成指分别上涨1.89%、3.14%，创业板指、科创50指数分别上涨4…",
-          "source": "每日经济新闻 · 新浪财经",
-          "publishedAt": "2026-11-30T09:19:18.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "累计亏损超1000亿元！恒大系又一上市公司将退市",
-          "url": "https://finance.sina.com.cn/stock/s/2026-11-30/doc-inkapirf3187117.shtml",
-          "summary": "来源：中国房地产报 曾经的市值最高车企，即将作别资本市场。 中房报记者 曾冬梅丨广州报道 11月27日，联交所宣布拟取…",
-          "source": "市场资讯 · 新浪财经",
-          "publishedAt": "2026-11-30T09:00:00.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "茅台五粮液经销大商跨界“算力”？6个交易日股价涨三成",
-          "url": "https://finance.sina.com.cn/roll/2026-11-30/doc-inkapcie8002793.shtml",
-          "summary": "算力业务还没明确，股价就先动了。 一纸计算机部件的大额采购公告让华致酒行（300755.SZ）的股价迎来连续上涨。11…",
+          "title": "*ST香雪拟迎来广药接盘，但退市警报还未解除",
+          "url": "https://finance.sina.com.cn/roll/2026-11-30/doc-inkapira7970635.shtml",
+          "summary": "若经审计的2026年度期末净资产为负值，公司将被终止上市。 11月30日，*ST香雪（300147.SZ）股价涨幅达到…",
           "source": "一财网 · 新浪财经",
-          "publishedAt": "2026-11-30T08:51:47.000Z",
+          "publishedAt": "2026-11-30T11:28:00.000Z",
           "category": "金融",
           "topic": "A股",
           "sourceId": "cn-stock",
           "kind": "报道"
         },
         {
-          "title": "摩根大通：AI板块2027年有望再度实现丰厚回报",
-          "url": "https://finance.sina.com.cn/world/2026-11-30/doc-inkapcie7991500.shtml",
-          "summary": "摩根大通亚洲主管、全球新兴市场股票策略联席主管拉吉夫·巴特拉在采访中表示，AI需求持续大于供给，行业暂未显现周期见顶迹…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-11-30T08:42:46.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "观点"
-        },
-        {
-          "title": "伦敦证交所高管呼吁英国政府扶持本国股市",
-          "url": "https://finance.sina.com.cn/world/2026-11-30/doc-inkapcie3541246.shtml",
-          "summary": "面对退市浪潮，这家拥有数百年历史的交易所承压，一名交易所高层表示，政府出台实质性举措吸引资金投资英国股票的需求正变得愈…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-11-30T08:40:56.000Z",
+          "title": "11月20大牛熊股出炉",
+          "url": "https://finance.sina.com.cn/stock/roll/2026-11-30/doc-inkapira7968623.shtml",
+          "summary": "作者|林健民 据21财经雷达，11月，A股市场探底回升，沪指月内涨2.1%，月K线收长下影线，深证成指涨2.95%，创…",
+          "source": "21世纪经济报道 · 新浪财经",
+          "publishedAt": "2026-11-30T11:19:24.000Z",
           "category": "金融",
           "topic": "A股",
           "sourceId": "cn-stock",
           "kind": "报道"
         },
         {
-          "title": "优云科技IPO：保荐关联方清仓、老股东套现，应收占营收四成、经营现金流仅千万",
-          "url": "https://finance.sina.com.cn/stock/newstock/2026-11-30/doc-inkapcii3298739.shtml",
-          "summary": "来源：新财渤社 文\\明烁 杭州优云科技股份有限公司（以下简称“优云科技”）于2026年11月27日回复北交所首轮问询。…",
+          "title": "高途首次三季度盈利：获客成本下降背后的用户生命周期逻辑",
+          "url": "https://finance.sina.com.cn/stock/enterprise/2026-11-30/doc-inkapira7962146.shtml",
+          "summary": "近日，高途集团（NYSE： GOTU）发布财年第三季度未经审计财务报告。本季度收入18.7亿元，同比增长18.3%；净…",
+          "source": "新浪财经",
+          "publishedAt": "2026-11-30T11:15:45.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "国常会提振信心，A股11月收红",
+          "url": "https://finance.sina.com.cn/stock/roll/2026-11-30/doc-inkapirf3272192.shtml",
+          "summary": "文|《财经》记者 张欣培 11月最后一个交易日，上周五（11月27日）国常会利好推动下，A股上涨势头延续，主要指数11…",
+          "source": "《财经》杂志 · 新浪财经",
+          "publishedAt": "2026-11-30T11:08:39.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "中新集团聘胡跃峰为董事会秘书",
+          "url": "https://finance.sina.com.cn/stock/zqgd/2026-11-30/doc-inkapira7958777.shtml",
+          "summary": "中新集团（601512）发布公告，公司于2026年11月30日决定聘任胡跃峰为公司董事会秘书。2026年前三季度，中新…",
+          "source": "新浪财经",
+          "publishedAt": "2026-11-30T10:55:38.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "688459，利空突袭！副总经理马宏伟被查，并被实施留置，公司前三季度净利润下滑超90%",
+          "url": "https://finance.sina.com.cn/stock/s/2026-11-30/doc-inkapiri0015339.shtml",
+          "summary": "来源：华夏时报 11月30日，哈铁科技发布公告称，公司于当日收到相关监察委员会对公司副总经理马宏伟出具的《留置通知书》…",
           "source": "市场资讯 · 新浪财经",
-          "publishedAt": "2026-11-30T08:37:55.000Z",
+          "publishedAt": "2026-11-30T10:31:08.000Z",
           "category": "金融",
           "topic": "A股",
           "sourceId": "cn-stock",
           "kind": "报道"
         },
         {
-          "title": "同业活期存款利率降至1.25% 非银资金流向受关注",
-          "url": "https://finance.sina.com.cn/roll/2026-11-30/doc-inkapcie7997518.shtml",
-          "summary": "上证报中国证券网讯（记者 张欣然）11月30日，多位银行从业者向上海证券报记者证实，自12月1日起，将同业活期存款利率…",
-          "source": "上海证券报·中国证券网 · 新浪财经",
-          "publishedAt": "2026-11-30T08:33:00.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "欧股开盘：科技股延续反弹，西班牙大选结果提振市场情绪，银行及矿业股领涨",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapcie3533449.shtml",
-          "summary": "11月30日，欧洲股市延续上周涨势，人工智能相关股票继续反弹，西班牙提前举行的大选结果也提振了当地市场情绪。截至北京时…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-11-30T08:28:05.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "美股实时行情APP有哪些？6款软件横向评测，美股财报哪个APP最快？",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapcie7960442.shtml",
-          "summary": "对于国内美股投资者来说，选择一款好用的美股行情APP并不容易。 与A股不同，美股交易时间与北京时间存在明显时差。除了正…",
+          "title": "政策底明确！年内新一轮反弹行情启动！",
+          "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-30/doc-inkapira7934661.shtml",
+          "summary": "来源：证券市场周刊杂志市场号 文 |尚扬 11月30日，月内最后一个交易日，A股低开高走后全线大涨，延续了上周五（11…",
           "source": "市场资讯 · 新浪财经",
-          "publishedAt": "2026-11-30T07:53:39.000Z",
+          "publishedAt": "2026-11-30T10:27:25.000Z",
           "category": "金融",
           "topic": "A股",
           "sourceId": "cn-stock",
           "kind": "报道"
         },
         {
-          "title": "味之素断供30%，自给率不足5%：国产ABF膜迎来替代窗口期？",
-          "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-30/doc-inkapcim0052178.shtml",
-          "summary": "来源：尺度商业 11月27日，莲花控股（600186.SH）封死涨停，收报9.61元，涨幅9.95%，成交额23.76…",
-          "source": "市场资讯 · 新浪财经",
-          "publishedAt": "2026-11-30T07:53:03.000Z",
+          "title": "*ST尼雅：聘任裴颉为财务负责人",
+          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-11-30/doc-inkapira3482455.shtml",
+          "summary": "11月30日，*ST尼雅（600084）发布公告，公司同意聘任裴颉为财务负责人。2026年前三季度，*ST尼雅实现收入…",
+          "source": "新浪财经",
+          "publishedAt": "2026-11-30T10:15:58.000Z",
           "category": "金融",
           "topic": "A股",
           "sourceId": "cn-stock",
           "kind": "报道"
         },
         {
-          "title": "推荐几个财经快讯APP？6款财经资讯软件对比，7×24小时新闻和市场消息怎么选",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapcie7959039.shtml",
-          "summary": "对于经常关注金融市场的人来说，财经快讯APP几乎是手机里的必备工具。 美联储突然释放政策信号、美国公布重要经济数据、上…",
-          "source": "市场资讯 · 新浪财经",
-          "publishedAt": "2026-11-30T07:51:08.000Z",
+          "title": "上涨开启！股市“吹哨人”，突然发声！",
+          "url": "https://finance.sina.com.cn/stock/zqgd/2026-11-30/doc-inkapiri0003217.shtml",
+          "summary": "市场利好消息慢慢多了起来。 11月30日，摩根士丹利策略师表示，自6月启动的美股调整行情已经结束，新一轮上涨行情开启，…",
+          "source": "券商中国 · 新浪财经",
+          "publishedAt": "2026-11-30T10:12:12.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "众兴菌业：控股股东提议公司5000万元-1亿元回购股份",
+          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-11-30/doc-inkapira7922435.shtml",
+          "summary": "众兴菌业11月30日公告，控股股东、实际控制人陶军提议公司5000万元-1亿元回购股份，用于注销并减少注册资本。",
+          "source": "界面 · 新浪财经",
+          "publishedAt": "2026-11-30T10:08:28.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "天齐锂业77.9亿溢价1300%收购实控人锂矿资产 归母净利润跌至同期净利润15%",
+          "url": "https://finance.sina.com.cn/stock/observe/2026-11-30/doc-inkapirh9990691.shtml",
+          "summary": "出品：新浪财经上市公司研究院 作者：昊 日前，天齐锂业发布公告，拟通过多家全资子公司，以现金收购实控人蒋卫平、董事长蒋…",
+          "source": "新浪证券 · 新浪财经",
+          "publishedAt": "2026-11-30T09:56:14.000Z",
           "category": "金融",
           "topic": "A股",
           "sourceId": "cn-stock",
@@ -927,8 +894,17 @@
       "name": "新浪财经 · 期货订阅 1",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-11-30T09:51:59.023Z",
-      "lastSuccess": "2026-11-30T09:51:59.023Z",
+      "lastAttempt": "2026-11-30T11:37:34.464Z",
+      "lastSuccess": "2026-11-30T11:37:34.464Z",
+      "items": []
+    },
+    {
+      "id": "futures-2",
+      "name": "新浪财经 · 期货订阅 2",
+      "url": "https://finance.sina.com.cn/",
+      "status": "ok",
+      "lastAttempt": "2026-11-30T11:37:34.464Z",
+      "lastSuccess": "2026-11-30T11:37:34.464Z",
       "items": [
         {
           "title": "午后，直线拉升！摩根大通、美银看多！",
@@ -938,19 +914,9 @@
           "publishedAt": "2026-11-30T07:26:25.000Z",
           "category": "金融",
           "topic": "中国期货",
-          "sourceId": "futures-1",
+          "sourceId": "futures-2",
           "kind": "报道"
-        }
-      ]
-    },
-    {
-      "id": "futures-2",
-      "name": "新浪财经 · 期货订阅 2",
-      "url": "https://finance.sina.com.cn/",
-      "status": "ok",
-      "lastAttempt": "2026-11-30T09:51:59.023Z",
-      "lastSuccess": "2026-11-30T09:51:59.023Z",
-      "items": [
+        },
         {
           "title": "收评|国内期货主力合约涨多跌少 沪锡、沪银涨近6%",
           "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-30/doc-inkanwzm3333633.shtml",
@@ -969,62 +935,17 @@
       "name": "新浪财经 · 期货订阅 3",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-11-30T09:51:59.023Z",
-      "lastSuccess": "2026-11-30T09:51:59.023Z",
-      "items": [
-        {
-          "title": "华泰期货：美豆出口表现良好，豆粕价格偏强震荡",
-          "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-30/doc-inkannmn8102818.shtml",
-          "summary": "来源：华泰期货 作者： 薛钧元 粕类市场要闻与重要数据 期货方面，上周末收盘豆粕2701合约3183元/吨，环比上涨1…",
-          "source": "市场资讯 · 新浪财经",
-          "publishedAt": "2026-11-30T02:05:25.000Z",
-          "category": "金融",
-          "topic": "中国期货",
-          "sourceId": "futures-3",
-          "kind": "报道"
-        },
-        {
-          "title": "光大期货：11月30日软商品日报",
-          "url": "https://finance.sina.com.cn/money/future/2026-11-30/doc-inkannmr3317885.shtml",
-          "summary": "白糖：原糖聚焦印度估产 国内成本支撑暂获验证 （张笑金，从业资格号：F0306200；交易咨询资格号：Z0000082…",
-          "source": "市场资讯 · 新浪财经",
-          "publishedAt": "2026-11-30T01:48:56.000Z",
-          "category": "金融",
-          "topic": "中国期货",
-          "sourceId": "futures-3",
-          "kind": "报道"
-        },
-        {
-          "title": "光大期货：11月30日农产品日报",
-          "url": "https://finance.sina.com.cn/money/future/2026-11-30/doc-inkannmn8086129.shtml",
-          "summary": "油脂油料：关注天气、政策对油粕库存预期影响 （侯雪玲，从业资格号：F3048706；交易咨询资格号：Z0013637）…",
-          "source": "市场资讯 · 新浪财经",
-          "publishedAt": "2026-11-30T01:48:10.000Z",
-          "category": "金融",
-          "topic": "中国期货",
-          "sourceId": "futures-3",
-          "kind": "报道"
-        },
-        {
-          "title": "中信建投期货：11月30日能化早报",
-          "url": "https://finance.sina.com.cn/money/future/2026-11-30/doc-inkannmt0070980.shtml",
-          "summary": "PX： 供需面供需双增。中国行业负荷环比增加0.6pct至80.2%，仍处五年同期偏低水平，亚洲PX行业负荷环比增加0…",
-          "source": "市场资讯 · 新浪财经",
-          "publishedAt": "2026-11-30T01:29:38.000Z",
-          "category": "金融",
-          "topic": "中国期货",
-          "sourceId": "futures-3",
-          "kind": "报道"
-        }
-      ]
+      "lastAttempt": "2026-11-30T11:37:34.464Z",
+      "lastSuccess": "2026-11-30T11:37:34.464Z",
+      "items": []
     },
     {
       "id": "us-politics",
       "name": "中新网 · 国际",
       "url": "https://www.chinanews.com.cn/rss/world.xml",
       "status": "ok",
-      "lastAttempt": "2026-11-30T09:51:59.023Z",
-      "lastSuccess": "2026-11-30T09:51:59.023Z",
+      "lastAttempt": "2026-11-30T11:37:34.464Z",
+      "lastSuccess": "2026-11-30T11:37:34.464Z",
       "items": [
         {
           "title": "24小时发90条动态，马斯克集中发文批美国国际开发署：“洗钱”、搞政权更迭",
@@ -1093,9 +1014,49 @@
       "name": "中新网 · 国内",
       "url": "https://www.chinanews.com.cn/rss/china.xml",
       "status": "ok",
-      "lastAttempt": "2026-11-30T09:51:59.023Z",
-      "lastSuccess": "2026-11-30T09:51:59.023Z",
+      "lastAttempt": "2026-11-30T11:37:34.464Z",
+      "lastSuccess": "2026-11-30T11:37:34.464Z",
       "items": [
+        {
+          "title": "受权发布丨中华人民共和国国务院令 第852号",
+          "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740229.shtml",
+          "summary": "新华社北京11月30日电",
+          "publishedAt": "2026-11-30T11:33:45.000Z",
+          "category": "政治",
+          "topic": "中国",
+          "source": "中国新闻网",
+          "sourceId": "cn-politics"
+        },
+        {
+          "title": "李强签署国务院令 公布《跨境赌博防治条例》",
+          "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740228.shtml",
+          "summary": "新华社北京11月30日电 国务院总理李强日前签署国务院令，公布《跨境赌博防治条例》(以下简称《条例》)，自2027年1…",
+          "publishedAt": "2026-11-30T11:23:34.000Z",
+          "category": "政治",
+          "topic": "中国",
+          "source": "中国新闻网",
+          "sourceId": "cn-politics"
+        },
+        {
+          "title": "王伟中当选中共内蒙古自治区委员会书记",
+          "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740210.shtml",
+          "summary": "中共内蒙古自治区第十二届委员会第一次全体会议11月30日选举王伟中为自治区党委书记，包钢(蒙古族)、时光辉为自治区党委…",
+          "publishedAt": "2026-11-30T11:02:21.000Z",
+          "category": "政治",
+          "topic": "中国",
+          "source": "中国新闻网",
+          "sourceId": "cn-politics"
+        },
+        {
+          "title": "习近平对法治宣传教育工作作出重要指示",
+          "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740176.shtml",
+          "summary": "原标题：习近平对法治宣传教育工作作出重要指示强调",
+          "publishedAt": "2026-11-30T09:46:43.000Z",
+          "category": "政治",
+          "topic": "中国",
+          "source": "中国新闻网",
+          "sourceId": "cn-politics"
+        },
         {
           "title": "《习近平法治思想学习纲要（2025年版）》英文版出版发行",
           "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740154.shtml",
@@ -1185,36 +1146,6 @@
           "topic": "中国",
           "source": "中国新闻网",
           "sourceId": "cn-politics"
-        },
-        {
-          "title": "陈刚当选中共广西壮族自治区党委书记",
-          "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740004.shtml",
-          "summary": "中共广西壮族自治区第十三届委员会第一次全体会议11月30日选举陈刚为自治区党委书记，韦韬(壮族)、王心富为自治区党委副…",
-          "publishedAt": "2026-11-30T04:56:39.000Z",
-          "category": "政治",
-          "topic": "中国",
-          "source": "中国新闻网",
-          "sourceId": "cn-politics"
-        },
-        {
-          "title": "联合国教科文组织第21届非遗大会在厦门举办 李书磊宣读习近平主席贺信并发表主旨演讲",
-          "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739998.shtml",
-          "summary": "新华社厦门11月30日电 11月30日，联合国教科文组织第21届非遗大会在福建厦门开幕。中共中央政治局委员、中宣部部长…",
-          "publishedAt": "2026-11-30T04:21:11.000Z",
-          "category": "政治",
-          "topic": "中国",
-          "source": "中国新闻网",
-          "sourceId": "cn-politics"
-        },
-        {
-          "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
-          "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739924.shtml",
-          "summary": "新华社北京11月30日电 11月30日，国家主席习近平向联合国教科文组织第21届非遗大会致贺信。",
-          "publishedAt": "2026-11-30T02:34:02.000Z",
-          "category": "政治",
-          "topic": "中国",
-          "source": "中国新闻网",
-          "sourceId": "cn-politics"
         }
       ]
     },
@@ -1223,7 +1154,7 @@
       "name": "AI HOT",
       "url": "https://aihot.news/",
       "status": "error",
-      "lastAttempt": "2026-11-30T09:51:59.023Z",
+      "lastAttempt": "2026-11-30T11:37:34.464Z",
       "lastSuccess": "2026-11-29T16:57:00.598Z",
       "items": [
         {
@@ -1276,70 +1207,92 @@
       "number": 3
     },
     {
-      "title": "TA：曼城与阿森纳的争议只是插曲，财务案判决才真正决定球队命运",
-      "url": "https://www.163.com/dy/article/LD0HFRR10549BAP0.html",
+      "title": "前曼联门将福斯特：曼联要想走出降级区，就得改变现在的踢法",
+      "url": "https://www.163.com/dy/article/LD0NJGE90549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-30T09:38:15.000Z",
+      "publishedAt": "2026-11-30T11:25:06.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "据The Athletic报道，阿森纳与曼城在酋长球场2-2战平，比赛中格瓦迪奥尔头球击中哲凯赖什手臂，主裁判约翰-布…",
+      "summary": "主场0-4负于布伦特福德后，曼联成为英超首支连续7个半场都至少丢2球的球队。谈到这项纪录，曼联前门将本-福斯特在tal…",
       "number": 4
     },
     {
-      "title": "每体：利物浦等多队有意特温特中卫奈斯塔德，球员倾向加盟巴萨",
-      "url": "https://www.163.com/dy/article/LD0HFRSK0549BAP0.html",
+      "title": "阿森纳稳了？英超12轮后领先至少6分的球队最终均夺冠",
+      "url": "https://www.163.com/dy/article/LD0MVDUP0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-30T09:38:15.000Z",
+      "publishedAt": "2026-11-30T11:14:08.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "据《每日体育报》报道，对奈斯塔德的争夺正开始升温。这位特温特年轻中卫是巴塞罗那体育管理层最心仪的后防补强目标之一，如今…",
+      "summary": "英超历史上，联赛前12轮结束后领先第二名至少6分的球队，此前共有7次，且全部最终赢得联赛冠军。本赛季阿森纳再次达到这一…",
       "number": 5
     },
     {
-      "title": "记者：维拉考虑冬窗退租加纳乔，切尔西暂无意主动提前召回",
-      "url": "https://www.163.com/dy/article/LD0GSGPP0549BAP0.html",
+      "title": "非洲媒体：多特和那不勒斯询问曼联边锋阿马德转会条件",
+      "url": "https://www.163.com/dy/article/LD0MB6U10549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-30T09:27:41.000Z",
+      "publishedAt": "2026-11-30T11:03:05.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "北京时间11月30日，据GIVEMESPORT记者本-雅各布斯报道，阿斯顿维拉对在明年1月提前终止切尔西边锋加纳乔的租…",
+      "summary": "据非洲媒体Africafoot报道，阿马德-迪亚洛在曼联的未来持续引发转会市场的讨论。这名科特迪瓦国脚有意离开红魔，希…",
       "number": 6
     },
     {
-      "title": "西甲综合：拉菲尼亚“戴帽” 巴萨大胜拉科鲁尼亚",
-      "url": "https://www.163.com/dy/article/LD0C2A2E05346RC6.html",
-      "source": "新华社 · 网易体育",
-      "publishedAt": "2026-11-30T08:03:28.000Z",
+      "title": "皇家社会14轮丢27球，西甲失球第三多",
+      "url": "https://www.163.com/dy/article/LD0MVDUQ0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-11-30T11:14:08.000Z",
       "category": "体育",
       "topic": "西甲",
       "sourceId": "sports",
-      "summary": "新华社马德里11月29日电（谢宇智）2026-2027赛季西班牙足球甲级联赛29日继续第14轮的角逐。凭借拉菲尼亚的“…",
+      "summary": "皇家社会是西甲失球第三多的球队，14轮已丢27球，几乎场均两球，仅少于失33球的桑坦德竞技和垫底的马拉加（28球）之外…",
       "number": 7
     },
     {
-      "title": "世体：残暴！巴萨19场轰74球，有望逼近单季200球神迹",
-      "url": "https://www.163.com/dy/article/LD0A5B690549BAP0.html",
+      "title": "巴萨跟队：巴尔德、克里斯滕森回归合练，德容等待检查结果",
+      "url": "https://www.163.com/dy/article/LD0MVEGN0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-30T07:30:10.000Z",
+      "publishedAt": "2026-11-30T11:14:08.000Z",
       "category": "体育",
       "topic": "西甲",
       "sourceId": "sports",
-      "summary": "据世界体育报报道，巴萨本赛季进球如麻，在仅仅19场正式比赛中已打入74球（西甲56球、欧冠18球），场均接近4球（3.…",
+      "summary": "据跟队记者Guillem Borràs Pérez消息，阿莱士-巴尔德在里亚索尔因轻微扭伤缺阵后，现已回归球队合练。克…",
       "number": 8
     },
     {
-      "title": "阿斯：穆帅获皇马信任，维尼修斯不应成失望的靶子",
-      "url": "https://www.163.com/dy/article/LD08AIFD0549BAP0.html",
+      "title": "拉菲尼亚18球追平个人单赛季西甲纪录，各项赛事22球超上赛季",
+      "url": "https://www.163.com/dy/article/LD0MB6SJ0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-30T06:58:04.000Z",
+      "publishedAt": "2026-11-30T11:03:05.000Z",
       "category": "体育",
       "topic": "西甲",
       "sourceId": "sports",
-      "summary": "《阿斯报》发表评论，认为对维尼修斯要求更多是合理的，但人们如此轻易地把他变成所有失望情绪的靶子，这一点开始令人担忧。",
+      "summary": "在客场对阵拉科鲁尼亚的比赛中，拉菲尼亚上演完美帽子戏法，将自己的巴萨生涯进球数提升至97球，并跻身俱乐部历史射手榜前2…",
       "number": 9
+    },
+    {
+      "title": "希克成首位德甲百球捷克球员，效率仅次于凯恩、莱万和老穆勒",
+      "url": "https://www.163.com/dy/article/LD0MVDOU0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-11-30T11:14:08.000Z",
+      "category": "体育",
+      "topic": "德甲",
+      "sourceId": "sports",
+      "summary": "据Opta统计，勒沃库森前锋-希克在德甲第11轮客场对阵多特蒙德的比赛中打入个人德甲第100球，成为德甲历史上首位达成…",
+      "number": 10
+    },
+    {
+      "title": "法媒：拜仁考虑引进马赛前锋古伊里，填补凯恩缺阵的空缺",
+      "url": "https://www.163.com/dy/article/LD0IM6R30549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-11-30T09:59:11.000Z",
+      "category": "体育",
+      "topic": "德甲",
+      "sourceId": "sports",
+      "summary": "据法媒Getfootballnewsfrance报道，拜仁慕尼黑正考虑引进马赛前锋古伊里，以填补因伤缺阵的哈里-凯恩留…",
+      "number": 11
     },
     {
       "title": "德甲综合：多特蒙德遭逆转联赛首败",
@@ -1350,29 +1303,18 @@
       "topic": "德甲",
       "sourceId": "sports",
       "summary": "新华社柏林11月29日电（记者赵建通）在29日进行的德国足球甲级联赛第11轮比赛中，勒沃库森队在客场以2:1逆转“领头…",
-      "number": 10
-    },
-    {
-      "title": "多特德甲主场面对药厂已三连败，上一次联赛主场获胜还是22年",
-      "url": "https://www.163.com/dy/article/LD0DQGOF0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-30T08:34:10.000Z",
-      "category": "体育",
-      "topic": "德甲",
-      "sourceId": "sports",
-      "summary": "北京时间11月30日凌晨，德甲第11轮，多特蒙德坐镇主场迎战勒沃库森，最终1-2遭对手逆转，这场失利让大黄蜂的联赛主场…",
-      "number": 11
-    },
-    {
-      "title": "多特德甲首败后，本赛季五大联赛仅剩意甲两队+拜仁联赛不败",
-      "url": "https://www.163.com/dy/article/LD0CKBP50549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-30T08:13:19.000Z",
-      "category": "体育",
-      "topic": "德甲",
-      "sourceId": "sports",
-      "summary": "北京时间11月30日凌晨，德甲第11轮，多特蒙德坐镇主场1-2不敌勒沃库森，大黄蜂遭遇本赛季联赛首败。",
       "number": 12
+    },
+    {
+      "title": "001技战术：意甲最会头球的莱切，今晚踢亚特兰大依旧往里砸",
+      "url": "https://www.163.com/dy/article/LD0JACFJ0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-11-30T10:10:12.000Z",
+      "category": "体育",
+      "topic": "意甲",
+      "sourceId": "sports",
+      "summary": "北京时间12月1日凌晨1点半，意甲第13轮，莱切主场迎战亚特兰大。客队上轮跟国米踢了个4比4，莱切这边却是三个正印中锋…",
+      "number": 13
     },
     {
       "title": "意甲综合：科莫三球完胜尤文",
@@ -1383,7 +1325,7 @@
       "topic": "意甲",
       "sourceId": "sports",
       "summary": "新华社罗马11月29日电 2026-2027赛季意大利足球甲级联赛第13轮29日继续进行。在一场强强对话中，科莫队主场…",
-      "number": 13
+      "number": 14
     },
     {
       "title": "001赛前观察：12轮狂丢49球！意甲两大“进攻偏执狂”今夜不设防？",
@@ -1394,17 +1336,6 @@
       "topic": "意甲",
       "sourceId": "sports",
       "summary": "今儿深夜这场意甲，亚特兰大客场踢莱切，纸面实力强弱分明。一般遇到这种局，弱队肯定得老老实实“摆大巴”死守，生怕被强队打…",
-      "number": 14
-    },
-    {
-      "title": "人物志：卡利亚里门将卡普里莱，为踢上球主动离开那不勒斯",
-      "url": "https://www.163.com/dy/article/LD0D6R3D0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-11-30T08:23:25.000Z",
-      "category": "体育",
-      "topic": "意甲",
-      "sourceId": "sports",
-      "summary": "北京时间12月1日3点45分，意甲第13轮，卡利亚里坐镇阿里纳斯体育场迎战AC米兰。",
       "number": 15
     },
     {
@@ -1441,11 +1372,11 @@
       "number": 18
     },
     {
-      "title": "旧金山联储：美国长期通胀预期趋稳，美联储或无需急于收紧货币政策",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapcim0088674.shtml",
-      "summary": "旧金山联储发布研究报告指出，2022年以来，美国金融市场的长期通胀预期对意外货币政策变化的敏感度持续下降，表明投资者对…",
+      "title": "盘前：纳指期货上涨，华尔街试图延续上周反弹势头",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapiri0053339.shtml",
+      "summary": "继科技股收复部分失地、推动美股上周强劲上涨后，美国股指期货周一早盘走高。 纳斯达克100指数期货上涨0.8%，标普50…",
       "source": "环球市场播报 · 新浪财经",
-      "publishedAt": "2026-11-30T09:15:30.000Z",
+      "publishedAt": "2026-11-30T11:31:34.000Z",
       "category": "金融",
       "topic": "美股",
       "sourceId": "us-stock",
@@ -1453,25 +1384,25 @@
       "number": 19
     },
     {
-      "title": "英伟达入股的AI芯片设计企业联发科拟申请14亿美元银团贷款",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapcie8011742.shtml",
-      "summary": "知情人士透露，联发科正与多家银行磋商，计划筹集约450亿新台币（折合14亿美元）的银团贷款，加码布局面向数据中心的定制…",
-      "source": "环球市场播报 · 新浪财经",
-      "publishedAt": "2026-11-30T09:09:19.000Z",
       "category": "金融",
       "topic": "美股",
-      "sourceId": "us-stock",
+      "title": "期权智投播报 | 英伟达GTC大会今日开幕 AI板块迎观察窗口；美光盘前延续涨势 存储供需偏紧提振市场情绪",
+      "summary": "纳指100ETF-Invesco QQQ Trust盘前上涨0.92%，标普500ETF-SPDR上涨0.49%，科技…",
+      "url": "https://finance.eastmoney.com/a/202611303943008183.html",
+      "publishedAt": "2026-11-30T11:08:00.000Z",
+      "source": "东方财富 · 哈富证券",
       "kind": "报道",
+      "sourceId": "eastmoney-us-stock",
       "number": 20
     },
     {
       "category": "金融",
       "topic": "美股",
-      "title": "美股太空概念股盘前普涨，SpaceX涨0.25%",
-      "summary": "11月30日，美股太空概念股盘前普涨，SpaceX涨0.25%，Rocket Lab涨2.35%，Planet Lab…",
-      "url": "https://finance.eastmoney.com/a/202611303942923051.html",
-      "publishedAt": "2026-11-30T09:09:00.000Z",
-      "source": "东方财富 · 每日经济新闻",
+      "title": "晚报丨GTC大会今日召开，黄仁勋或因国会听证会缺席；多空激辩“AI见底”：美银称本轮调整或成买入信号，“超级大空头”警告标普或跌60%；生物制造产业发展“十五五”规划发布",
+      "summary": "港股市场：11月30日，港股三大指数继续上周五反弹行情，盘面呈现“半导体领涨、科网分化、消费走弱”的结构性特征。截止收…",
+      "url": "https://finance.eastmoney.com/a/202611303942981150.html",
+      "publishedAt": "2026-11-30T10:40:00.000Z",
+      "source": "东方财富 · 哈富证券",
       "kind": "报道",
       "sourceId": "eastmoney-us-stock",
       "number": 21
@@ -1479,23 +1410,23 @@
     {
       "category": "金融",
       "topic": "美股",
-      "title": "美股光通信股盘前普涨，Lumentum涨4.54%，康宁涨3.15%",
-      "summary": "11月30日，美股光通信股盘前普涨，Lumentum涨4.54%，康宁涨3.15%，Coherent涨5.78%，应用…",
-      "url": "https://finance.eastmoney.com/a/202611303942918713.html",
-      "publishedAt": "2026-11-30T09:06:00.000Z",
+      "title": "【美股盘前】特斯拉涨超1%，据称与SpaceX最快年底前达成合并协议；AI芯片、光通信、存储股上涨，闪迪涨超7%，SK海力士涨超5%；Anthropic涨超3%，消息称其11月年度经常性收入有望超预期",
+      "summary": "①【三大期指齐涨】截至发稿，道指期货涨0.19%，标普500指数期货涨0.40%，纳指期货涨0.77%。",
+      "url": "https://finance.eastmoney.com/a/202611303942996624.html",
+      "publishedAt": "2026-11-30T10:40:00.000Z",
       "source": "东方财富 · 每日经济新闻",
-      "kind": "报道",
+      "kind": "观点",
       "sourceId": "eastmoney-us-stock",
       "number": 22
     },
     {
       "category": "金融",
       "topic": "美股",
-      "title": "美股算力云相关股票盘前普涨，甲骨文涨1.80%",
-      "summary": "11月30日，美股算力云相关股票盘前普涨，甲骨文涨1.80%，CoreWeave涨2.60%，Nebius涨3.39%…",
-      "url": "https://finance.eastmoney.com/a/202611303942918874.html",
-      "publishedAt": "2026-11-30T09:06:00.000Z",
-      "source": "东方财富 · 每日经济新闻",
+      "title": "史上最大并购？SpaceX与特斯拉或将合并",
+      "summary": "有知情人士表示，美国太空探索技术公司SpaceX与特斯拉正就一项合并交易进行磋商，双方可能在2026年底或2027年初…",
+      "url": "https://finance.eastmoney.com/a/202611303943000194.html",
+      "publishedAt": "2026-11-30T10:38:00.000Z",
+      "source": "东方财富 · 广州日报",
       "kind": "报道",
       "sourceId": "eastmoney-us-stock",
       "number": 23
@@ -1503,85 +1434,85 @@
     {
       "category": "金融",
       "topic": "美股",
-      "title": "台积电美股盘前涨近4%",
-      "summary": "台积电美股盘前涨近4%。台积电预计明年将3纳米晶圆产能扩大40%，今年仍有约60万片3纳米晶圆的订单需求未能消化。",
-      "url": "https://finance.eastmoney.com/a/202611303942918161.html",
-      "publishedAt": "2026-11-30T09:05:00.000Z",
-      "source": "东方财富 · 财联社",
+      "title": "全线拉升！美股盘前，存储芯片股走高",
+      "summary": "【导读】美股芯片、光通信板块盘前齐涨，闪迪涨超7%，SK海力士涨超5%",
+      "url": "https://finance.eastmoney.com/a/202611303943005939.html",
+      "publishedAt": "2026-11-30T10:20:00.000Z",
+      "source": "东方财富 · 中国基金报",
       "kind": "报道",
       "sourceId": "eastmoney-us-stock",
       "number": 24
     },
     {
-      "title": "短剧收入已进了上市公司财报，利润为什么还没跟上？",
-      "url": "https://finance.sina.com.cn/stock/s/2026-11-30/doc-inkapira7906201.shtml",
-      "summary": "来源：翠鸟资本 文|翠鸟资本 每100元收入，约65元要拿去做销售，放在AI短剧上，这比“制作成本降了多少”更值得盯。…",
-      "source": "市场资讯 · 新浪财经",
-      "publishedAt": "2026-11-30T09:46:29.000Z",
       "category": "金融",
       "topic": "A股",
-      "sourceId": "cn-stock",
+      "title": "11月30日晚间沪深上市公司重大事项公告最新快递",
+      "summary": "沪深两市多家上市公司11月30日晚间发布公司公告，以下为重要公告汇总。",
+      "url": "https://finance.eastmoney.com/a/202611303943016031.html",
+      "publishedAt": "2026-11-30T11:32:00.000Z",
+      "source": "东方财富 · 东方财富Choice数据",
       "kind": "报道",
+      "sourceId": "eastmoney-cn-stock",
       "number": 25
     },
     {
-      "title": "突发利空！国货航副总裁王洪岩被立案留置，股价年内已跌超34%",
-      "url": "https://finance.sina.com.cn/roll/2026-11-30/doc-inkapirf3203249.shtml",
-      "summary": "每经记者|黄胜每经编辑|张益铭 11月30日盘后，国货航（001391.SZ，股价3.80元，市值463.94亿元）披…",
-      "source": "每日经济新闻 · 新浪财经",
-      "publishedAt": "2026-11-30T09:42:04.000Z",
+      "category": "金融",
+      "topic": "A股",
+      "title": "德方纳米：拟定增募资不超29亿元投建锂电项目及补充流动资金",
+      "summary": "11月30日，德方纳米公告称，公司拟向特定对象发行A股股票，发行对象不超过35名，发行价格不低于定价基准日前二十个交易…",
+      "url": "https://finance.eastmoney.com/a/202611303943013066.html",
+      "publishedAt": "2026-11-30T11:29:00.000Z",
+      "source": "东方财富 · 每日经济新闻",
+      "kind": "报道",
+      "sourceId": "eastmoney-cn-stock",
+      "number": 26
+    },
+    {
+      "title": "*ST香雪拟迎来广药接盘，但退市警报还未解除",
+      "url": "https://finance.sina.com.cn/roll/2026-11-30/doc-inkapira7970635.shtml",
+      "summary": "若经审计的2026年度期末净资产为负值，公司将被终止上市。 11月30日，*ST香雪（300147.SZ）股价涨幅达到…",
+      "source": "一财网 · 新浪财经",
+      "publishedAt": "2026-11-30T11:28:00.000Z",
       "category": "金融",
       "topic": "A股",
       "sourceId": "cn-stock",
       "kind": "报道",
-      "number": 26
-    },
-    {
-      "category": "金融",
-      "topic": "A股",
-      "title": "源杰科技：全资子公司拟投资不超12亿元建设光电半导体研发和制造项目",
-      "summary": "源杰科技(688498.SH)公告称，公司全资子公司源杰苏州拟投资新建“源杰科技(苏州)光电半导体研发和制造项目”，投…",
-      "url": "https://finance.eastmoney.com/a/202611303942939625.html",
-      "publishedAt": "2026-11-30T09:39:00.000Z",
-      "source": "东方财富 · 财联社",
-      "kind": "报道",
-      "sourceId": "eastmoney-cn-stock",
       "number": 27
     },
     {
+      "title": "11月20大牛熊股出炉",
+      "url": "https://finance.sina.com.cn/stock/roll/2026-11-30/doc-inkapira7968623.shtml",
+      "summary": "作者|林健民 据21财经雷达，11月，A股市场探底回升，沪指月内涨2.1%，月K线收长下影线，深证成指涨2.95%，创…",
+      "source": "21世纪经济报道 · 新浪财经",
+      "publishedAt": "2026-11-30T11:19:24.000Z",
       "category": "金融",
       "topic": "A股",
-      "title": "中际旭创：11月30日首次回购公司股份9.92万股",
-      "summary": "中际旭创(300308)11月30日公告，当日，公司首次回购股份9.92万股，最高成交价为534.32元/股，最低成交…",
-      "url": "https://finance.eastmoney.com/a/202611303942942922.html",
-      "publishedAt": "2026-11-30T09:39:00.000Z",
-      "source": "东方财富 · 人民财讯",
+      "sourceId": "cn-stock",
       "kind": "报道",
-      "sourceId": "eastmoney-cn-stock",
       "number": 28
     },
     {
       "category": "金融",
       "topic": "A股",
-      "title": "中际旭创：首次回购公司股份99162股",
-      "summary": "中际旭创(300308.SZ)公告称，公司于2026年11月30日首次通过回购专用证券账户以集中竞价方式回购股份99,…",
-      "url": "https://finance.eastmoney.com/a/202611303942950128.html",
-      "publishedAt": "2026-11-30T09:35:00.000Z",
+      "title": "跌得越狠 往往弹得越高 创业板指史上第二跌幅后反弹能走多久？",
+      "summary": "跌得越狠，反弹越高？这一轮创业板是否能复刻前两轮的规律？",
+      "url": "https://finance.eastmoney.com/a/202611303943007596.html",
+      "publishedAt": "2026-11-30T11:19:00.000Z",
       "source": "东方财富 · 财联社",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
       "number": 29
     },
     {
+      "title": "高途首次三季度盈利：获客成本下降背后的用户生命周期逻辑",
+      "url": "https://finance.sina.com.cn/stock/enterprise/2026-11-30/doc-inkapira7962146.shtml",
+      "summary": "近日，高途集团（NYSE： GOTU）发布财年第三季度未经审计财务报告。本季度收入18.7亿元，同比增长18.3%；净…",
+      "source": "新浪财经",
+      "publishedAt": "2026-11-30T11:15:45.000Z",
       "category": "金融",
       "topic": "A股",
-      "title": "国产存储芯片龙头跨界卖咖啡？长鑫存储回应了",
-      "summary": "近日，长鑫科技注册“鑫享咖啡”商标的消息受到外界关注，“半导体大厂跨界卖咖啡”一度成为社媒热议话题。",
-      "url": "https://finance.eastmoney.com/a/202611303942937372.html",
-      "publishedAt": "2026-11-30T09:31:00.000Z",
-      "source": "东方财富 · 财闻",
+      "sourceId": "cn-stock",
       "kind": "报道",
-      "sourceId": "eastmoney-cn-stock",
       "number": 30
     },
     {
@@ -1592,7 +1523,7 @@
       "publishedAt": "2026-11-30T07:26:25.000Z",
       "category": "金融",
       "topic": "中国期货",
-      "sourceId": "futures-1",
+      "sourceId": "futures-2",
       "kind": "报道",
       "number": 31
     },
@@ -1609,42 +1540,6 @@
       "number": 32
     },
     {
-      "title": "华泰期货：美豆出口表现良好，豆粕价格偏强震荡",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-30/doc-inkannmn8102818.shtml",
-      "summary": "来源：华泰期货 作者： 薛钧元 粕类市场要闻与重要数据 期货方面，上周末收盘豆粕2701合约3183元/吨，环比上涨1…",
-      "source": "市场资讯 · 新浪财经",
-      "publishedAt": "2026-11-30T02:05:25.000Z",
-      "category": "金融",
-      "topic": "中国期货",
-      "sourceId": "futures-3",
-      "kind": "报道",
-      "number": 33
-    },
-    {
-      "title": "光大期货：11月30日软商品日报",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-30/doc-inkannmr3317885.shtml",
-      "summary": "白糖：原糖聚焦印度估产 国内成本支撑暂获验证 （张笑金，从业资格号：F0306200；交易咨询资格号：Z0000082…",
-      "source": "市场资讯 · 新浪财经",
-      "publishedAt": "2026-11-30T01:48:56.000Z",
-      "category": "金融",
-      "topic": "中国期货",
-      "sourceId": "futures-3",
-      "kind": "报道",
-      "number": 34
-    },
-    {
-      "title": "光大期货：11月30日农产品日报",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-30/doc-inkannmn8086129.shtml",
-      "summary": "油脂油料：关注天气、政策对油粕库存预期影响 （侯雪玲，从业资格号：F3048706；交易咨询资格号：Z0013637）…",
-      "source": "市场资讯 · 新浪财经",
-      "publishedAt": "2026-11-30T01:48:10.000Z",
-      "category": "金融",
-      "topic": "中国期货",
-      "sourceId": "futures-3",
-      "kind": "报道",
-      "number": 35
-    },
-    {
       "category": "金融",
       "topic": "中国期货",
       "title": "期市再添丁！瓦楞纸期货和期权 定档12月18日",
@@ -1654,7 +1549,19 @@
       "source": "东方财富 · 券商中国",
       "kind": "报道",
       "sourceId": "eastmoney-futures",
-      "number": 36
+      "number": 33
+    },
+    {
+      "category": "金融",
+      "topic": "宏观财经",
+      "title": "印度7月至9月GDP同比增长7.9%",
+      "summary": "印度7月至9月GDP同比增长7.9%，市场预计增长7.7%。",
+      "url": "https://finance.eastmoney.com/a/202611303942971669.html",
+      "publishedAt": "2026-11-30T10:31:00.000Z",
+      "source": "东方财富 · 财联社",
+      "kind": "报道",
+      "sourceId": "eastmoney-macro",
+      "number": 34
     },
     {
       "category": "金融",
@@ -1666,7 +1573,7 @@
       "source": "东方财富 · 界面新闻",
       "kind": "报道",
       "sourceId": "eastmoney-macro",
-      "number": 37
+      "number": 35
     },
     {
       "category": "金融",
@@ -1678,7 +1585,7 @@
       "source": "东方财富 · 财联社",
       "kind": "观点",
       "sourceId": "eastmoney-macro",
-      "number": 38
+      "number": 36
     },
     {
       "category": "金融",
@@ -1690,7 +1597,7 @@
       "source": "东方财富 · 界面新闻",
       "kind": "报道",
       "sourceId": "eastmoney-macro",
-      "number": 39
+      "number": 37
     },
     {
       "category": "金融",
@@ -1702,7 +1609,7 @@
       "source": "东方财富 · 国家统计局",
       "kind": "报道",
       "sourceId": "eastmoney-macro",
-      "number": 40
+      "number": 38
     },
     {
       "title": "24小时发90条动态，马斯克集中发文批美国国际开发署：“洗钱”、搞政权更迭",
@@ -1713,7 +1620,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 41
+      "number": 39
     },
     {
       "title": "马斯克现身海湖庄园与特朗普同框合照：两人面带微笑，竖起大拇指",
@@ -1724,7 +1631,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 42
+      "number": 40
     },
     {
       "title": "美国阿拉斯加附近海域发生7.4级地震 美方发布海啸预警",
@@ -1735,7 +1642,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 43
+      "number": 41
     },
     {
       "title": "美国阿拉斯加附近海域发生7.4级地震",
@@ -1746,7 +1653,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 44
+      "number": 42
     },
     {
       "title": "西班牙首相桑切斯承认败选 特朗普、马克龙、梅洛尼发声",
@@ -1757,7 +1664,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 45
+      "number": 43
     },
     {
       "title": "美国杜立特突袭者协会董事：冀以“杜立特情谊”为纽带促美中友谊",
@@ -1768,7 +1675,51 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
+      "number": 44
+    },
+    {
+      "title": "受权发布丨中华人民共和国国务院令 第852号",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740229.shtml",
+      "summary": "新华社北京11月30日电",
+      "publishedAt": "2026-11-30T11:33:45.000Z",
+      "category": "政治",
+      "topic": "中国",
+      "source": "中国新闻网",
+      "sourceId": "cn-politics",
+      "number": 45
+    },
+    {
+      "title": "李强签署国务院令 公布《跨境赌博防治条例》",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740228.shtml",
+      "summary": "新华社北京11月30日电 国务院总理李强日前签署国务院令，公布《跨境赌博防治条例》(以下简称《条例》)，自2027年1…",
+      "publishedAt": "2026-11-30T11:23:34.000Z",
+      "category": "政治",
+      "topic": "中国",
+      "source": "中国新闻网",
+      "sourceId": "cn-politics",
       "number": 46
+    },
+    {
+      "title": "王伟中当选中共内蒙古自治区委员会书记",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740210.shtml",
+      "summary": "中共内蒙古自治区第十二届委员会第一次全体会议11月30日选举王伟中为自治区党委书记，包钢(蒙古族)、时光辉为自治区党委…",
+      "publishedAt": "2026-11-30T11:02:21.000Z",
+      "category": "政治",
+      "topic": "中国",
+      "source": "中国新闻网",
+      "sourceId": "cn-politics",
+      "number": 47
+    },
+    {
+      "title": "习近平对法治宣传教育工作作出重要指示",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740176.shtml",
+      "summary": "原标题：习近平对法治宣传教育工作作出重要指示强调",
+      "publishedAt": "2026-11-30T09:46:43.000Z",
+      "category": "政治",
+      "topic": "中国",
+      "source": "中国新闻网",
+      "sourceId": "cn-politics",
+      "number": 48
     },
     {
       "title": "《习近平法治思想学习纲要（2025年版）》英文版出版发行",
@@ -1779,7 +1730,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 47
+      "number": 49
     },
     {
       "title": "习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地",
@@ -1790,51 +1741,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 48
-    },
-    {
-      "title": "联合国教科文组织第21届非遗大会开幕 外交部介绍情况",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740113.shtml",
-      "summary": "中新网北京11月30日电 (记者 黄钰钦 谢雁冰)中国外交部发言人郭嘉昆11月30日主持例行记者会。",
-      "publishedAt": "2026-11-30T07:50:49.000Z",
-      "category": "政治",
-      "topic": "中国",
-      "source": "中国新闻网",
-      "sourceId": "cn-politics",
-      "number": 49
-    },
-    {
-      "title": "朝鲜劳动党总书记、国务委员长金正恩将访华 中方介绍相关情况",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740105.shtml",
-      "summary": "中新网北京11月30日电 (记者 黄钰钦)中国外交部发言人郭嘉昆11月30日主持例行记者会。",
-      "publishedAt": "2026-11-30T07:40:12.000Z",
-      "category": "政治",
-      "topic": "中国",
-      "source": "中国新闻网",
-      "sourceId": "cn-politics",
       "number": 50
-    },
-    {
-      "title": "外交部：台湾是中国的一个省，没有什么“总统选举”",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740108.shtml",
-      "summary": "中新网北京11月30日电 (记者 黄钰钦)中国外交部发言人郭嘉昆11月30日主持例行记者会。",
-      "publishedAt": "2026-11-30T07:33:56.000Z",
-      "category": "政治",
-      "topic": "中国",
-      "source": "中国新闻网",
-      "sourceId": "cn-politics",
-      "number": 51
-    },
-    {
-      "title": "外交部：所谓中国卫星同恐怖袭击相关的说法纯属捕风捉影",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740107.shtml",
-      "summary": "中新网北京11月30日电 (记者 黄钰钦 谢雁冰)中国外交部发言人郭嘉昆11月30日主持例行记者会。",
-      "publishedAt": "2026-11-30T07:31:54.000Z",
-      "category": "政治",
-      "topic": "中国",
-      "source": "中国新闻网",
-      "sourceId": "cn-politics",
-      "number": 52
     },
     {
       "category": "AI",
@@ -1847,7 +1754,7 @@
       "reportDate": "2026-11-29",
       "timeLabel": "日报生成",
       "sourceId": "aihot",
-      "number": 53
+      "number": 51
     }
   ]
 }
