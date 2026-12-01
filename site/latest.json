@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-01T17:23:15.816Z",
+  "collectedAt": "2026-12-01T19:19:31.044Z",
   "topics": {
     "时事": [
       "百度热搜"
@@ -38,7 +38,7 @@
       "name": "百度热搜 · 时事",
       "url": "https://top.baidu.com/board?tab=realtime",
       "status": "error",
-      "lastAttempt": "2026-12-01T17:23:15.816Z",
+      "lastAttempt": "2026-12-01T19:19:31.044Z",
       "lastSuccess": "2026-11-26T00:22:36.390Z",
       "items": [
         {
@@ -120,8 +120,8 @@
       "name": "网易体育（署名媒体）",
       "url": "https://sports.163.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-01T17:23:15.816Z",
-      "lastSuccess": "2026-12-01T17:23:15.816Z",
+      "lastAttempt": "2026-12-01T19:19:31.044Z",
+      "lastSuccess": "2026-12-01T19:19:31.044Z",
       "items": [
         {
           "title": "字母哥和文班亚马分别当选NBA东西部周最佳球员",
@@ -157,70 +157,92 @@
           "number": 3
         },
         {
-          "title": "记者：曼联足球总监的候选名单上，有萨利哈米季奇的名字",
-          "url": "https://www.163.com/dy/article/LD3U6I110549BAP0.html",
+          "title": "英媒：曼联有意切尔西后卫阿昌庞，但预计会被立即回绝",
+          "url": "https://www.163.com/dy/article/LD432GH40549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-01T17:18:05.000Z",
+          "publishedAt": "2026-12-01T18:43:15.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "记者Nathan Salt表示，目前曼联足球总监流传着许多潜在替代人选，保罗-米切尔和约尔迪-克鲁伊夫均在候选名单上，…",
+          "summary": "据GIVEMESPORT消息源了解，曼联正考虑在1月转会窗引进另一名切尔西球星，但这笔交易不会轻松。",
           "number": 4
         },
         {
-          "title": "桑德兰英超对利物浦有31场不胜，仅次于对阿森纳的32场",
-          "url": "https://www.163.com/dy/article/LD3TKUIA0549BAP0.html",
+          "title": "TA：威尔科克斯成了球迷怒火的靶心，但曼联的问题不止于此",
+          "url": "https://www.163.com/dy/article/LD42FRBG0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-01T17:08:28.000Z",
+          "publishedAt": "2026-12-01T18:33:03.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "英超历史上，桑德兰面对利物浦已经连续31场未尝胜绩，这一纪录仅次于面对阿森纳时的32场。两队即将再次交手，利物浦在双方…",
+          "summary": "据TA报道，横幅、歌曲，甚至球员公开把矛头指向足球总监——这在英格兰足球里算是相对晚近才出现的概念——本身就极不寻常。",
           "number": 5
         },
         {
-          "title": "记者：利物浦仍将一月复出作为埃基蒂克的目标",
-          "url": "https://www.163.com/dy/article/LD3TKU780549BAP0.html",
+          "title": "罗马诺：尤文有意蒙扎前锋瓦雷拉，并考虑热刺后卫乌多基",
+          "url": "https://www.163.com/dy/article/LD3UQVSJ0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-01T17:08:27.000Z",
+          "publishedAt": "2026-12-01T17:29:14.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "据利物浦记者Carl Markham报道，利物浦仍将一月复出作为埃基蒂克的目标。",
+          "summary": "据罗马诺报道，尤文目前处境艰难，属于其近期历史上最困难的时期之一，俱乐部正在幕后努力，希望尽快走出困境：这是一个复杂的…",
           "number": 6
         },
         {
-          "title": "官方：穆努埃拉-蒙特罗吹巴萨战马竞，桑切斯-马丁内斯吹皇马",
-          "url": "https://www.163.com/dy/article/LD3T0A7O0549BAP0.html",
+          "title": "六台：西甲裁判委员会承认，VAR应介入奥巴梅扬对巴萨的手球",
+          "url": "https://www.163.com/dy/article/LD44JMUV0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-01T16:57:11.000Z",
+          "publishedAt": "2026-12-01T19:10:07.000Z",
           "category": "体育",
           "topic": "西甲",
           "sourceId": "sports",
-          "summary": "西甲官方公布了皇社vs皇马、巴萨vs马竞的西甲比赛的裁判安排。穆努埃拉-蒙特罗将执法巴塞罗那对阵马德里竞技的比赛，桑切…",
+          "summary": "西班牙六台报道，西班牙裁判技术委员会承认奥巴梅扬在对阵巴萨时存在手球，VAR本应介入。",
           "number": 7
         },
         {
-          "title": "周三西甲裁判：何塞-穆努埃拉将执法巴萨vs马竞",
-          "url": "https://www.163.com/dy/article/LD3RO1AQ0549BAP0.html",
+          "title": "内马尔：本不想离开巴萨，2017年离开因巴萨董事会未兑现承诺",
+          "url": "https://www.163.com/dy/article/LD43MCSA0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-01T16:35:12.000Z",
+          "publishedAt": "2026-12-01T18:54:06.000Z",
           "category": "体育",
           "topic": "西甲",
           "sourceId": "sports",
-          "summary": "西班牙足协官方公布了12月2日两场提前进行的西甲第23轮比赛的裁判安排，何塞-桑切斯将执法皇家社会vs皇家马德里，何塞…",
+          "summary": "转会记者罗马诺报道，内马尔表示2017年因巴萨董事会未兑现承诺，自己本不想离开巴萨。",
           "number": 8
         },
         {
-          "title": "西蒙尼：为留下罗德里我们作了很多努力，他和巴萨风格契合",
-          "url": "https://www.163.com/dy/article/LD3MDRN40549BAP0.html",
+          "title": "内马尔：巴黎当时给我提供的薪水，我在巴萨再待四年才能赚到",
+          "url": "https://www.163.com/dy/article/LD43MCQ50549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-01T15:02:15.000Z",
+          "publishedAt": "2026-12-01T18:54:06.000Z",
           "category": "体育",
           "topic": "西甲",
           "sourceId": "sports",
-          "summary": "在大都会球场输给巴萨仅3周后，马竞又将做客诺坎普挑战对手，主帅西蒙尼在赛前发布会上分析了这场焦点大战。",
+          "summary": "罗马诺在社媒转述内马尔接受Donos Da Bola采访时的言论。内马尔表示：“巴黎的项目当时非常出色，如今你也能看到…",
           "number": 9
+        },
+        {
+          "title": "图片报：部分拜仁队友对诺伊尔前往巴西的行程感到不解",
+          "url": "https://www.163.com/dy/article/LD43MD080549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-01T18:54:07.000Z",
+          "category": "体育",
+          "topic": "德甲",
+          "sourceId": "sports",
+          "summary": "据博主Bayern & Germany援引图片报报道，一些拜仁队友对诺伊尔近期前往巴西的行程表示惊讶和不解。",
+          "number": 10
+        },
+        {
+          "title": "拜仁vs柏林赫塔：奥利塞回归，路易斯-迪亚斯、基米希首发",
+          "url": "https://www.163.com/dy/article/LD432GEV0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-01T18:43:15.000Z",
+          "category": "体育",
+          "topic": "德甲",
+          "sourceId": "sports",
+          "summary": "北京时间12月2日凌晨3点45分，德国杯1/8决赛展开一场焦点战役，拜仁对阵柏林赫塔。赛前，双方公布首发阵容。",
+          "number": 11
         },
         {
           "title": "普勒滕贝格：武什科维奇出战拜仁后，合同自动延长至2028年",
@@ -231,29 +253,18 @@
           "topic": "德甲",
           "sourceId": "sports",
           "summary": "据德天空记者普勒滕贝格报道，马里奥-武什科维奇在代表汉堡SV出战拜仁后，合同已自动延长至2028年。",
-          "number": 10
-        },
-        {
-          "title": "德天空：拜仁再次将恩古莫哈列为左翼引援首选",
-          "url": "https://www.163.com/dy/article/LD3NIQPT0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-01T15:22:27.000Z",
-          "category": "体育",
-          "topic": "德甲",
-          "sourceId": "sports",
-          "summary": "据德天空记者普勒滕贝格社媒消息，拜仁慕尼黑再次将里奥-恩古莫哈列为左翼引援的绝对首选目标，幕后正在进行新的谈判。",
-          "number": 11
-        },
-        {
-          "title": "德天空：古伊里不是拜仁目标，埃贝尔正在关注其他人选",
-          "url": "https://www.163.com/dy/article/LD3G9LHM0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-01T13:15:06.000Z",
-          "category": "体育",
-          "topic": "德甲",
-          "sourceId": "sports",
-          "summary": "根据德国天空体育记者弗洛里安-普莱滕贝格的报道，马赛前锋古伊里并不是拜仁慕尼黑冬窗补强锋线的目标。",
           "number": 12
+        },
+        {
+          "title": "意媒：洛博特卡可能离队，那不勒斯考察贝里瓦尔等球员",
+          "url": "https://www.163.com/dy/article/LD3VE7R10549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-01T17:39:45.000Z",
+          "category": "体育",
+          "topic": "意甲",
+          "sourceId": "sports",
+          "summary": "据Areanapoli报道，洛博特卡在那不勒斯的未来存疑，俱乐部管理层已在考察多名年轻中场，以备在明年1月至2027年…",
+          "number": 13
         },
         {
           "title": "意甲第13轮最佳阵容：苏莱、拉比奥、尼科-帕斯入选",
@@ -264,7 +275,7 @@
           "topic": "意甲",
           "sourceId": "sports",
           "summary": "意甲官方公布了联赛第13轮的最佳11人阵容，马蒂亚斯-苏莱、拉比奥、尼科-帕斯、伊萨克森以及埃尔莫索入选。",
-          "number": 13
+          "number": 14
         },
         {
           "title": "米体：那不勒斯或一月重建，若德布劳内要求离队将会放人",
@@ -275,17 +286,6 @@
           "topic": "意甲",
           "sourceId": "sports",
           "summary": "所有候选名字都已摆上桌面：大牌球员也可能离队，与此同时俱乐部正在筹划多笔引援。",
-          "number": 14
-        },
-        {
-          "title": "四大AI分析国际米兰vs热那亚：四家一致看好蓝黑军团主胜",
-          "url": "https://www.163.com/dy/article/LD31L0AI0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-01T08:59:09.000Z",
-          "category": "体育",
-          "topic": "意甲",
-          "sourceId": "sports",
-          "summary": "北京时间12月2日凌晨4点，意大利杯八分之一决赛，国际米兰坐镇梅阿查球场迎战热那亚。",
           "number": 15
         },
         {
@@ -339,9 +339,53 @@
       "name": "东方财富 · 美股",
       "url": "https://stock.eastmoney.com/america.html",
       "status": "ok",
-      "lastAttempt": "2026-12-01T17:23:15.816Z",
-      "lastSuccess": "2026-12-01T17:23:15.816Z",
+      "lastAttempt": "2026-12-01T19:19:31.044Z",
+      "lastSuccess": "2026-12-01T19:19:31.044Z",
       "items": [
+        {
+          "category": "金融",
+          "topic": "美股",
+          "title": "亚马逊加码AI“软硬件”布局！开放权重模型Ergo与新一代芯片同步亮相",
+          "summary": "亚马逊正加快布局开放权重人工智能(AI)模型和自研AI芯片，试图在竞争日趋激烈的企业级AI市场中扩大优势。",
+          "url": "https://finance.eastmoney.com/a/202612023944607522.html",
+          "publishedAt": "2026-12-01T18:43:00.000Z",
+          "source": "东方财富 · 财联社",
+          "kind": "报道",
+          "sourceId": "eastmoney-us-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "美股",
+          "title": "亚马逊拟发行互联网泡沫以来首只可转债 AI投入高企之际再募130亿美元",
+          "summary": "亚马逊宣布拟发行130亿美元可转债，这是其互联网泡沫时期以来首次发行可转债。在AI投入推动下，这家科技巨头的自由现金流…",
+          "url": "https://finance.eastmoney.com/a/202612023944596527.html",
+          "publishedAt": "2026-12-01T17:30:00.000Z",
+          "source": "东方财富 · 财联社",
+          "kind": "报道",
+          "sourceId": "eastmoney-us-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "美股",
+          "title": "英伟达发布太空AI超级计算机，计划2027年送入太空",
+          "summary": "英伟达在GTC大会期间发布面向太空数据中心的超级计算机Kyber Galaxy。该系统由Vera Rubin NVL7…",
+          "url": "https://finance.eastmoney.com/a/202612023944600763.html",
+          "publishedAt": "2026-12-01T17:46:00.000Z",
+          "source": "东方财富 · 第一财经",
+          "kind": "报道",
+          "sourceId": "eastmoney-us-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "美股",
+          "title": "英伟达GTC华盛顿大会宣布与Cerebras合作，加快AI智能体推理",
+          "summary": "英伟达在GTC大会上宣布，与AI芯片公司Cerebras达成多年期战略合作，用英伟达GB300 NVL72系统和Cer…",
+          "url": "https://finance.eastmoney.com/a/202612023944596455.html",
+          "publishedAt": "2026-12-01T17:25:00.000Z",
+          "source": "东方财富 · 第一财经",
+          "kind": "报道",
+          "sourceId": "eastmoney-us-stock"
+        },
         {
           "category": "金融",
           "topic": "美股",
@@ -389,44 +433,11 @@
         {
           "category": "金融",
           "topic": "美股",
-          "title": "美股三大指数震荡走强 纳指涨近1% 芯片股多数上涨 国际油价涨超4%",
-          "summary": "美东时间周二，美股三大指数震荡上涨，截至发稿，道琼斯指数涨0.32%，标普500指数涨0.72%，纳斯达克综合指数涨0…",
+          "title": "美股三大指数震荡走强 纳指涨逾1% 芯片股多数上涨 国际油价涨超4%",
+          "summary": "美东时间周二，美股三大指数震荡上涨，截至发稿，道琼斯指数涨0.36%，标普500指数涨0.83%，纳斯达克综合指数涨1…",
           "url": "https://finance.eastmoney.com/a/202612013944444896.html",
-          "publishedAt": "2026-12-01T17:11:00.000Z",
+          "publishedAt": "2026-12-01T19:15:00.000Z",
           "source": "东方财富 · 东方财富Choice数据",
-          "kind": "报道",
-          "sourceId": "eastmoney-us-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "美股",
-          "title": "消息称特朗普正认真考虑让美国政府入股英伟达",
-          "summary": "据报道，特朗普正认真考虑让白宫（美国政府）入股英伟达，但特朗普尚未向英伟达提出这一想法。",
-          "url": "https://finance.eastmoney.com/a/202612013944153878.html",
-          "publishedAt": "2026-12-01T10:00:00.000Z",
-          "source": "东方财富 · 财联社",
-          "kind": "报道",
-          "sourceId": "eastmoney-us-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "美股",
-          "title": "美股盘前：三大股指期货齐涨 英伟达连发利好公告 AI硬件股盘前集体走强",
-          "summary": "周二盘前，三大股指期货齐涨，欧洲主要指数普遍上涨。截至发稿，纳斯达克100指数期货涨1.05%，道指期货涨0.27%，…",
-          "url": "https://finance.eastmoney.com/a/202612013944334946.html",
-          "publishedAt": "2026-12-01T13:04:00.000Z",
-          "source": "东方财富 · 哈富证券",
-          "kind": "报道",
-          "sourceId": "eastmoney-us-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "美股",
-          "title": "英伟达发布太空版Vera Rubin系统Kyber Galaxy 明年将搭载于SpaceX卫星进入近地轨道",
-          "summary": "AI算力竞赛正从地面延伸至太空。英伟达与SpaceX联合设计的轨道AI系统Kyber Galaxy，把72颗GPU集成…",
-          "url": "https://finance.eastmoney.com/a/202612013944307968.html",
-          "publishedAt": "2026-12-01T12:43:00.000Z",
-          "source": "东方财富 · 财联社",
           "kind": "报道",
           "sourceId": "eastmoney-us-stock"
         },
@@ -440,17 +451,6 @@
           "source": "东方财富 · 东方财富Choice数据",
           "kind": "报道",
           "sourceId": "eastmoney-us-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "美股",
-          "title": "密集官宣，英伟达涨超3%；霍尔木兹海峡新消息，国际油价大涨",
-          "summary": "当地时间12月1日，美股三大指数上涨，半导体股走强，英伟达上涨。国际原油价格大涨，截至发稿，ICE布油、NYMEX W…",
-          "url": "https://finance.eastmoney.com/a/202612013944527735.html",
-          "publishedAt": "2026-12-01T15:40:00.000Z",
-          "source": "东方财富 · 中国证券报",
-          "kind": "报道",
-          "sourceId": "eastmoney-us-stock"
         }
       ]
     },
@@ -459,8 +459,8 @@
       "name": "东方财富 · A股",
       "url": "https://stock.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-01T17:23:15.816Z",
-      "lastSuccess": "2026-12-01T17:23:15.816Z",
+      "lastAttempt": "2026-12-01T19:19:31.044Z",
+      "lastSuccess": "2026-12-01T19:19:31.044Z",
       "items": [
         {
           "category": "金融",
@@ -481,6 +481,17 @@
           "url": "https://finance.eastmoney.com/a/202612023944551930.html",
           "publishedAt": "2026-12-01T16:08:00.000Z",
           "source": "东方财富 · 第一财经",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "A股低位板块迎来资金回流 稀土永磁、MLCC概念逆势活跃",
+          "summary": "12月1日，A股市场震荡。截至收盘，上证指数报3653.22点，跌0.58%；深证成指报11001.46点，跌1.37…",
+          "url": "https://finance.eastmoney.com/a/202612023944603634.html",
+          "publishedAt": "2026-12-01T16:00:00.000Z",
+          "source": "东方财富 · 上海证券报",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
         },
@@ -608,11 +619,22 @@
         {
           "category": "金融",
           "topic": "A股",
-          "title": "A股缩量回调，12月如何布局？",
-          "summary": "12月1日，A股缩量回调，成交额回落至2万亿元下方，逾3900只个股收跌。通信设备、机器人、AI芯片、AI语料板块领跌…",
-          "url": "https://finance.eastmoney.com/a/202612013944403977.html",
-          "publishedAt": "2026-12-01T13:41:00.000Z",
-          "source": "东方财富 · 国际金融报",
+          "title": "增回报、促治理、防造假 夯实上市公司价值底座",
+          "summary": "11月27日召开的国务院常务会议提出：要推动上市公司加大分红回购力度；要依法强化资本市场全链条监管，坚决查处财务造假、…",
+          "url": "https://finance.eastmoney.com/a/202612023944603713.html",
+          "publishedAt": "2026-12-01T16:00:00.000Z",
+          "source": "东方财富 · 上海证券报",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "3亿元意向金入局 两家A股矿企角逐老牌铜矿重整",
+          "summary": "根据招募通知，乌兰察布市白乃庙铜业有限公司破产重整的招募时间，已于11月30日下午5时截止。证券时报记者发现，这家内蒙…",
+          "url": "https://finance.eastmoney.com/a/202612023944599119.html",
+          "publishedAt": "2026-12-01T16:00:00.000Z",
+          "source": "东方财富 · 证券时报",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
         }
@@ -623,8 +645,8 @@
       "name": "东方财富 · 中国期货",
       "url": "https://futures.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-01T17:23:15.816Z",
-      "lastSuccess": "2026-12-01T17:23:15.816Z",
+      "lastAttempt": "2026-12-01T19:19:31.044Z",
+      "lastSuccess": "2026-12-01T19:19:31.044Z",
       "items": [
         {
           "category": "金融",
@@ -644,17 +666,17 @@
       "name": "东方财富 · 宏观财经",
       "url": "https://finance.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-01T17:23:15.816Z",
-      "lastSuccess": "2026-12-01T17:23:15.816Z",
+      "lastAttempt": "2026-12-01T19:19:31.044Z",
+      "lastSuccess": "2026-12-01T19:19:31.044Z",
       "items": [
         {
           "category": "金融",
           "topic": "宏观财经",
-          "title": "普京：尽管我们长期面临制裁，但经济依然平衡发展，前9个月GDP同比增长0.8%，过去四年累计增长超11%；当前主要任务是开启新一轮投资周期",
-          "summary": "俄罗斯总统普京1日在莫斯科表示，尽管长期面临制裁，俄经济依然保持平衡发展态势。2026年前9个月，俄国内生产总值（GD…",
-          "url": "https://finance.eastmoney.com/a/202612013944536030.html",
-          "publishedAt": "2026-12-01T15:49:00.000Z",
-          "source": "东方财富 · 东西问",
+          "title": "同业活期资金降息改变资金面 信用债市场启动修复行情",
+          "summary": "步入12月，随着同业活期存款利率下调约15个基点，昨日债市延续前一交易日的走强势头，信用债行情也明显回暖，持续近一个月…",
+          "url": "https://finance.eastmoney.com/a/202612023944599429.html",
+          "publishedAt": "2026-12-01T16:00:00.000Z",
+          "source": "东方财富 · 证券时报",
           "kind": "报道",
           "sourceId": "eastmoney-macro"
         },
@@ -676,9 +698,31 @@
       "name": "新浪财经 · 美股",
       "url": "https://finance.sina.com.cn/stock/usstock/",
       "status": "ok",
-      "lastAttempt": "2026-12-01T17:23:15.816Z",
-      "lastSuccess": "2026-12-01T17:23:15.816Z",
+      "lastAttempt": "2026-12-01T19:19:31.044Z",
+      "lastSuccess": "2026-12-01T19:19:31.044Z",
       "items": [
+        {
+          "title": "亚马逊将部署速度更快的AI芯片 与Cerebras展开竞争",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasitw9574281.shtml",
+          "summary": "亚马逊正在部署一款旨在加快答案生成速度的新版人工智能（AI）芯片，深化在支撑AI运行的硬件领域的布局。 亚马逊云科技（…",
+          "source": "环球市场播报 · 新浪财经",
+          "publishedAt": "2026-12-01T19:00:22.000Z",
+          "category": "金融",
+          "topic": "美股",
+          "sourceId": "us-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "亚马逊拟发行可转换债券筹资130亿美元",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasity9850251.shtml",
+          "summary": "亚马逊拟通过发行三年期可转换优先债券筹集130亿美元，成为最新一家寻求通过资本市场融资、以支持巨额AI支出的大型科技公…",
+          "source": "环球市场播报 · 新浪财经",
+          "publishedAt": "2026-12-01T17:30:01.000Z",
+          "category": "金融",
+          "topic": "美股",
+          "sourceId": "us-stock",
+          "kind": "报道"
+        },
         {
           "title": "摩根资管：美联储加息前 目前美国债券市场“好得不能再好”",
           "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasitv2757584.shtml",
@@ -909,83 +953,6 @@
           "topic": "美股",
           "sourceId": "us-stock",
           "kind": "观点"
-        },
-        {
-          "title": "英伟达联合微软推出AI风险评估体系，推动模型安全测试标准化",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarsvy7411259.shtml",
-          "summary": "12月1日，英伟达宣布推出Model Risk Bench模型风险评估工具套件。该套件基于英伟达与微软共同开展的风险管…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-01T11:25:50.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "英伟达加码美国制造业：5000亿美元算力基建计划带动本土产业链扩张",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarsvy2959360.shtml",
-          "summary": "12月1日，英伟达在华盛顿GTC大会上公布其美国制造业合作项目的最新进展。一方面，英伟达计划与合作伙伴在美国生产价值最…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-01T11:21:26.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "英伟达推动机器人规模化落地，从工厂、农田走向建筑工地及医院",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarswe9713646.shtml",
-          "summary": "12月1日，英伟达在华盛顿GTC大会上公布多项机器人领域的合作进展，涉及工业制造、仓储物流、农业、建筑及医疗等行业。随…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-01T11:18:35.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "英伟达推动AI接管科研实验，医疗研发迈向全天候自动化",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarsvy7404059.shtml",
-          "summary": "12月1日，英伟达在华盛顿GTC大会上公布多项生命科学及医疗领域的合作成果，旨在将疾病研究、药物设计、实验验证及结果分…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-01T11:14:50.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "英伟达进军核聚变科研：推出cuPlasma计算库，模拟时间从四个月缩短至四天",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarswe9708920.shtml",
-          "summary": "12月1日，英伟达宣布推出专门面向核聚变研究的CUDA-X加速计算库cuPlasma，通过加速等离子体与磁场及辐射相互…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-01T11:11:59.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "英伟达推出卫星数据分析工具GeoNeMo：将AI算力延伸至太空",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarswc2930639.shtml",
-          "summary": "12月1日，英伟达宣布推出全新开放工具包NVIDIA GeoNeMo，帮助开发者构建地理空间基础模型及AI智能体，加速…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-01T11:09:40.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "英伟达瞄准下一代无线网络：将5G、6G基站变为物理AI基础设施",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarsvy7399877.shtml",
-          "summary": "12月1日，英伟达宣布推出全新开源技术组合NVIDIA Aerial Sense，旨在将无线通信网络从单纯的数据传输基…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-01T11:07:34.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
         }
       ]
     },
@@ -994,8 +961,8 @@
       "name": "新浪财经 · A股",
       "url": "https://finance.sina.com.cn/stock/",
       "status": "ok",
-      "lastAttempt": "2026-12-01T17:23:15.816Z",
-      "lastSuccess": "2026-12-01T17:23:15.816Z",
+      "lastAttempt": "2026-12-01T19:19:31.044Z",
+      "lastSuccess": "2026-12-01T19:19:31.044Z",
       "items": [
         {
           "title": "6天4板！明明是女鞋企业，却被炒成人形机器人概念股，天创股份紧急辟谣",
@@ -1095,72 +1062,6 @@
           "topic": "A股",
           "sourceId": "cn-stock",
           "kind": "报道"
-        },
-        {
-          "title": "中材科技：拟回购股份用于注销并减少注册资本",
-          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-01/doc-inkarxcw7364849.shtml",
-          "summary": "证券日报网讯12月1日，中材科技发布公告称，公司拟使用自有资金及/或自筹资金以集中竞价交易方式回购公司已发行的部分人民…",
-          "source": "证券日报 · 新浪财经",
-          "publishedAt": "2026-12-01T13:22:00.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "永鼎股份：截至11月30日公司尚未实施股份回购",
-          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-01/doc-inkarxcz2912423.shtml",
-          "summary": "郑重声明：东方财富发布此内容旨在传播更多信息，与本站立场无关，不构成投资建议。据此操作，风险自担。",
-          "source": "证券日报 · 新浪财经",
-          "publishedAt": "2026-12-01T13:22:00.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "中科飞测：截至11月30日公司累计回购股份171865股",
-          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-01/doc-inkarxcz2916247.shtml",
-          "summary": "证券日报网讯12月1日，中科飞测发布公告称，截至2026年11月30日，公司通过上海证券交易所交易系统以集中竞价交易方…",
-          "source": "证券日报 · 新浪财经",
-          "publishedAt": "2026-12-01T13:22:00.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "今夜，A股多只连板股集体提示风险",
-          "url": "https://finance.sina.com.cn/stock/roll/2026-12-01/doc-inkarxcz2904669.shtml",
-          "summary": "来源：中新经纬 1日晚间，多只A股连板股提示风险。 3连板飞亚达公告称，目前公司机器人领域业务的主要产品为精密减速器及…",
-          "source": "市场资讯 · 新浪财经",
-          "publishedAt": "2026-12-01T13:21:10.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "网宿科技：11月份公司未实施股份回购",
-          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-01/doc-inkarxea9689589.shtml",
-          "summary": "证券日报网讯12月1日，网宿科技发布公告称，2026年11月，公司未实施股份回购。截至2026年11月30日，公司通过…",
-          "source": "证券日报 · 新浪财经",
-          "publishedAt": "2026-12-01T13:20:00.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "软通动力：截至11月30日公司累计回购股份4966953股",
-          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-01/doc-inkarxcw7359923.shtml",
-          "summary": "证券日报网讯12月1日，软通动力发布公告称，截至2026年11月30日，公司通过股份回购专用证券账户以集中竞价交易方式…",
-          "source": "证券日报 · 新浪财经",
-          "publishedAt": "2026-12-01T13:20:00.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
         }
       ]
     },
@@ -1169,8 +1070,8 @@
       "name": "新浪财经 · 期货订阅 1",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-12-01T17:23:15.816Z",
-      "lastSuccess": "2026-12-01T17:23:15.816Z",
+      "lastAttempt": "2026-12-01T19:19:31.044Z",
+      "lastSuccess": "2026-12-01T19:19:31.044Z",
       "items": []
     },
     {
@@ -1178,8 +1079,8 @@
       "name": "新浪财经 · 期货订阅 2",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-12-01T17:23:15.816Z",
-      "lastSuccess": "2026-12-01T17:23:15.816Z",
+      "lastAttempt": "2026-12-01T19:19:31.044Z",
+      "lastSuccess": "2026-12-01T19:19:31.044Z",
       "items": [
         {
           "title": "中天期货:沪锌震荡修复 焦煤偏强整理",
@@ -1199,8 +1100,8 @@
       "name": "新浪财经 · 期货订阅 3",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-12-01T17:23:15.816Z",
-      "lastSuccess": "2026-12-01T17:23:15.816Z",
+      "lastAttempt": "2026-12-01T19:19:31.044Z",
+      "lastSuccess": "2026-12-01T19:19:31.044Z",
       "items": [
         {
           "title": "收评|国内期货主力合约涨多跌少 红枣跌超4%",
@@ -1220,8 +1121,8 @@
       "name": "中新网 · 国际",
       "url": "https://www.chinanews.com.cn/rss/world.xml",
       "status": "ok",
-      "lastAttempt": "2026-12-01T17:23:15.816Z",
-      "lastSuccess": "2026-12-01T17:23:15.816Z",
+      "lastAttempt": "2026-12-01T19:19:31.044Z",
+      "lastSuccess": "2026-12-01T19:19:31.044Z",
       "items": [
         {
           "title": "马克龙呼吁特朗普不要干预法国总统选举",
@@ -1240,8 +1141,8 @@
       "name": "中新网 · 国内",
       "url": "https://www.chinanews.com.cn/rss/china.xml",
       "status": "ok",
-      "lastAttempt": "2026-12-01T17:23:15.816Z",
-      "lastSuccess": "2026-12-01T17:23:15.816Z",
+      "lastAttempt": "2026-12-01T19:19:31.044Z",
+      "lastSuccess": "2026-12-01T19:19:31.044Z",
       "items": [
         {
           "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
@@ -1300,7 +1201,7 @@
       "name": "AI HOT",
       "url": "https://aihot.news/",
       "status": "error",
-      "lastAttempt": "2026-12-01T17:23:15.816Z",
+      "lastAttempt": "2026-12-01T19:19:31.044Z",
       "lastSuccess": "2026-11-29T16:57:00.598Z",
       "items": [
         {
@@ -1353,70 +1254,92 @@
       "number": 3
     },
     {
-      "title": "记者：曼联足球总监的候选名单上，有萨利哈米季奇的名字",
-      "url": "https://www.163.com/dy/article/LD3U6I110549BAP0.html",
+      "title": "英媒：曼联有意切尔西后卫阿昌庞，但预计会被立即回绝",
+      "url": "https://www.163.com/dy/article/LD432GH40549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-01T17:18:05.000Z",
+      "publishedAt": "2026-12-01T18:43:15.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "记者Nathan Salt表示，目前曼联足球总监流传着许多潜在替代人选，保罗-米切尔和约尔迪-克鲁伊夫均在候选名单上，…",
+      "summary": "据GIVEMESPORT消息源了解，曼联正考虑在1月转会窗引进另一名切尔西球星，但这笔交易不会轻松。",
       "number": 4
     },
     {
-      "title": "桑德兰英超对利物浦有31场不胜，仅次于对阿森纳的32场",
-      "url": "https://www.163.com/dy/article/LD3TKUIA0549BAP0.html",
+      "title": "TA：威尔科克斯成了球迷怒火的靶心，但曼联的问题不止于此",
+      "url": "https://www.163.com/dy/article/LD42FRBG0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-01T17:08:28.000Z",
+      "publishedAt": "2026-12-01T18:33:03.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "英超历史上，桑德兰面对利物浦已经连续31场未尝胜绩，这一纪录仅次于面对阿森纳时的32场。两队即将再次交手，利物浦在双方…",
+      "summary": "据TA报道，横幅、歌曲，甚至球员公开把矛头指向足球总监——这在英格兰足球里算是相对晚近才出现的概念——本身就极不寻常。",
       "number": 5
     },
     {
-      "title": "记者：利物浦仍将一月复出作为埃基蒂克的目标",
-      "url": "https://www.163.com/dy/article/LD3TKU780549BAP0.html",
+      "title": "罗马诺：尤文有意蒙扎前锋瓦雷拉，并考虑热刺后卫乌多基",
+      "url": "https://www.163.com/dy/article/LD3UQVSJ0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-01T17:08:27.000Z",
+      "publishedAt": "2026-12-01T17:29:14.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "据利物浦记者Carl Markham报道，利物浦仍将一月复出作为埃基蒂克的目标。",
+      "summary": "据罗马诺报道，尤文目前处境艰难，属于其近期历史上最困难的时期之一，俱乐部正在幕后努力，希望尽快走出困境：这是一个复杂的…",
       "number": 6
     },
     {
-      "title": "官方：穆努埃拉-蒙特罗吹巴萨战马竞，桑切斯-马丁内斯吹皇马",
-      "url": "https://www.163.com/dy/article/LD3T0A7O0549BAP0.html",
+      "title": "六台：西甲裁判委员会承认，VAR应介入奥巴梅扬对巴萨的手球",
+      "url": "https://www.163.com/dy/article/LD44JMUV0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-01T16:57:11.000Z",
+      "publishedAt": "2026-12-01T19:10:07.000Z",
       "category": "体育",
       "topic": "西甲",
       "sourceId": "sports",
-      "summary": "西甲官方公布了皇社vs皇马、巴萨vs马竞的西甲比赛的裁判安排。穆努埃拉-蒙特罗将执法巴塞罗那对阵马德里竞技的比赛，桑切…",
+      "summary": "西班牙六台报道，西班牙裁判技术委员会承认奥巴梅扬在对阵巴萨时存在手球，VAR本应介入。",
       "number": 7
     },
     {
-      "title": "周三西甲裁判：何塞-穆努埃拉将执法巴萨vs马竞",
-      "url": "https://www.163.com/dy/article/LD3RO1AQ0549BAP0.html",
+      "title": "内马尔：本不想离开巴萨，2017年离开因巴萨董事会未兑现承诺",
+      "url": "https://www.163.com/dy/article/LD43MCSA0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-01T16:35:12.000Z",
+      "publishedAt": "2026-12-01T18:54:06.000Z",
       "category": "体育",
       "topic": "西甲",
       "sourceId": "sports",
-      "summary": "西班牙足协官方公布了12月2日两场提前进行的西甲第23轮比赛的裁判安排，何塞-桑切斯将执法皇家社会vs皇家马德里，何塞…",
+      "summary": "转会记者罗马诺报道，内马尔表示2017年因巴萨董事会未兑现承诺，自己本不想离开巴萨。",
       "number": 8
     },
     {
-      "title": "西蒙尼：为留下罗德里我们作了很多努力，他和巴萨风格契合",
-      "url": "https://www.163.com/dy/article/LD3MDRN40549BAP0.html",
+      "title": "内马尔：巴黎当时给我提供的薪水，我在巴萨再待四年才能赚到",
+      "url": "https://www.163.com/dy/article/LD43MCQ50549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-01T15:02:15.000Z",
+      "publishedAt": "2026-12-01T18:54:06.000Z",
       "category": "体育",
       "topic": "西甲",
       "sourceId": "sports",
-      "summary": "在大都会球场输给巴萨仅3周后，马竞又将做客诺坎普挑战对手，主帅西蒙尼在赛前发布会上分析了这场焦点大战。",
+      "summary": "罗马诺在社媒转述内马尔接受Donos Da Bola采访时的言论。内马尔表示：“巴黎的项目当时非常出色，如今你也能看到…",
       "number": 9
+    },
+    {
+      "title": "图片报：部分拜仁队友对诺伊尔前往巴西的行程感到不解",
+      "url": "https://www.163.com/dy/article/LD43MD080549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-01T18:54:07.000Z",
+      "category": "体育",
+      "topic": "德甲",
+      "sourceId": "sports",
+      "summary": "据博主Bayern & Germany援引图片报报道，一些拜仁队友对诺伊尔近期前往巴西的行程表示惊讶和不解。",
+      "number": 10
+    },
+    {
+      "title": "拜仁vs柏林赫塔：奥利塞回归，路易斯-迪亚斯、基米希首发",
+      "url": "https://www.163.com/dy/article/LD432GEV0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-01T18:43:15.000Z",
+      "category": "体育",
+      "topic": "德甲",
+      "sourceId": "sports",
+      "summary": "北京时间12月2日凌晨3点45分，德国杯1/8决赛展开一场焦点战役，拜仁对阵柏林赫塔。赛前，双方公布首发阵容。",
+      "number": 11
     },
     {
       "title": "普勒滕贝格：武什科维奇出战拜仁后，合同自动延长至2028年",
@@ -1427,29 +1350,18 @@
       "topic": "德甲",
       "sourceId": "sports",
       "summary": "据德天空记者普勒滕贝格报道，马里奥-武什科维奇在代表汉堡SV出战拜仁后，合同已自动延长至2028年。",
-      "number": 10
-    },
-    {
-      "title": "德天空：拜仁再次将恩古莫哈列为左翼引援首选",
-      "url": "https://www.163.com/dy/article/LD3NIQPT0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-01T15:22:27.000Z",
-      "category": "体育",
-      "topic": "德甲",
-      "sourceId": "sports",
-      "summary": "据德天空记者普勒滕贝格社媒消息，拜仁慕尼黑再次将里奥-恩古莫哈列为左翼引援的绝对首选目标，幕后正在进行新的谈判。",
-      "number": 11
-    },
-    {
-      "title": "德天空：古伊里不是拜仁目标，埃贝尔正在关注其他人选",
-      "url": "https://www.163.com/dy/article/LD3G9LHM0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-01T13:15:06.000Z",
-      "category": "体育",
-      "topic": "德甲",
-      "sourceId": "sports",
-      "summary": "根据德国天空体育记者弗洛里安-普莱滕贝格的报道，马赛前锋古伊里并不是拜仁慕尼黑冬窗补强锋线的目标。",
       "number": 12
+    },
+    {
+      "title": "意媒：洛博特卡可能离队，那不勒斯考察贝里瓦尔等球员",
+      "url": "https://www.163.com/dy/article/LD3VE7R10549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-01T17:39:45.000Z",
+      "category": "体育",
+      "topic": "意甲",
+      "sourceId": "sports",
+      "summary": "据Areanapoli报道，洛博特卡在那不勒斯的未来存疑，俱乐部管理层已在考察多名年轻中场，以备在明年1月至2027年…",
+      "number": 13
     },
     {
       "title": "意甲第13轮最佳阵容：苏莱、拉比奥、尼科-帕斯入选",
@@ -1460,7 +1372,7 @@
       "topic": "意甲",
       "sourceId": "sports",
       "summary": "意甲官方公布了联赛第13轮的最佳11人阵容，马蒂亚斯-苏莱、拉比奥、尼科-帕斯、伊萨克森以及埃尔莫索入选。",
-      "number": 13
+      "number": 14
     },
     {
       "title": "米体：那不勒斯或一月重建，若德布劳内要求离队将会放人",
@@ -1471,17 +1383,6 @@
       "topic": "意甲",
       "sourceId": "sports",
       "summary": "所有候选名字都已摆上桌面：大牌球员也可能离队，与此同时俱乐部正在筹划多笔引援。",
-      "number": 14
-    },
-    {
-      "title": "四大AI分析国际米兰vs热那亚：四家一致看好蓝黑军团主胜",
-      "url": "https://www.163.com/dy/article/LD31L0AI0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-01T08:59:09.000Z",
-      "category": "体育",
-      "topic": "意甲",
-      "sourceId": "sports",
-      "summary": "北京时间12月2日凌晨4点，意大利杯八分之一决赛，国际米兰坐镇梅阿查球场迎战热那亚。",
       "number": 15
     },
     {
@@ -1529,59 +1430,59 @@
       "number": 19
     },
     {
-      "title": "摩根资管：美联储加息前 目前美国债券市场“好得不能再好”",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasitv2757584.shtml",
-      "summary": "摩根资产管理的Bob Michele表示，美国债券市场“目前近乎完美”，10年期美国国债收益率在5%左右，加上一批高评…",
+      "category": "金融",
+      "topic": "美股",
+      "title": "美股三大指数震荡走强 纳指涨逾1% 芯片股多数上涨 国际油价涨超4%",
+      "summary": "美东时间周二，美股三大指数震荡上涨，截至发稿，道琼斯指数涨0.36%，标普500指数涨0.83%，纳斯达克综合指数涨1…",
+      "url": "https://finance.eastmoney.com/a/202612013944444896.html",
+      "publishedAt": "2026-12-01T19:15:00.000Z",
+      "source": "东方财富 · 东方财富Choice数据",
+      "kind": "报道",
+      "sourceId": "eastmoney-us-stock",
+      "number": 20
+    },
+    {
+      "title": "亚马逊将部署速度更快的AI芯片 与Cerebras展开竞争",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasitw9574281.shtml",
+      "summary": "亚马逊正在部署一款旨在加快答案生成速度的新版人工智能（AI）芯片，深化在支撑AI运行的硬件领域的布局。 亚马逊云科技（…",
       "source": "环球市场播报 · 新浪财经",
-      "publishedAt": "2026-12-01T17:16:57.000Z",
+      "publishedAt": "2026-12-01T19:00:22.000Z",
       "category": "金融",
       "topic": "美股",
       "sourceId": "us-stock",
       "kind": "报道",
-      "number": 20
-    },
-    {
-      "category": "金融",
-      "topic": "美股",
-      "title": "美股三大指数震荡走强 纳指涨近1% 芯片股多数上涨 国际油价涨超4%",
-      "summary": "美东时间周二，美股三大指数震荡上涨，截至发稿，道琼斯指数涨0.32%，标普500指数涨0.72%，纳斯达克综合指数涨0…",
-      "url": "https://finance.eastmoney.com/a/202612013944444896.html",
-      "publishedAt": "2026-12-01T17:11:00.000Z",
-      "source": "东方财富 · 东方财富Choice数据",
-      "kind": "报道",
-      "sourceId": "eastmoney-us-stock",
       "number": 21
     },
     {
       "category": "金融",
       "topic": "美股",
-      "title": "意大利交通部：特斯拉11月在意大利的新车注册量同比增长43.01%",
-      "summary": "意大利交通部数据显示，特斯拉11月在意大利的新车注册量同比增长43.01%，1月至11月新车注册量同比增长23.46%。",
-      "url": "https://finance.eastmoney.com/a/202612023944587451.html",
-      "publishedAt": "2026-12-01T17:06:00.000Z",
+      "title": "亚马逊加码AI“软硬件”布局！开放权重模型Ergo与新一代芯片同步亮相",
+      "summary": "亚马逊正加快布局开放权重人工智能(AI)模型和自研AI芯片，试图在竞争日趋激烈的企业级AI市场中扩大优势。",
+      "url": "https://finance.eastmoney.com/a/202612023944607522.html",
+      "publishedAt": "2026-12-01T18:43:00.000Z",
       "source": "东方财富 · 财联社",
       "kind": "报道",
       "sourceId": "eastmoney-us-stock",
       "number": 22
     },
     {
-      "title": "英伟达华盛顿GTC大会将展示太空计算机 公布美国本土制造计划",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkascna9972790.shtml",
-      "summary": "英伟达准备公布一系列人工智能（AI）技术进展，包括专为外太空设计的数据中心计算机，力图在经历数周丑闻和动荡后，将外界关…",
-      "source": "环球市场播报 · 新浪财经",
-      "publishedAt": "2026-12-01T17:03:07.000Z",
       "category": "金融",
       "topic": "美股",
-      "sourceId": "us-stock",
+      "title": "英伟达发布太空AI超级计算机，计划2027年送入太空",
+      "summary": "英伟达在GTC大会期间发布面向太空数据中心的超级计算机Kyber Galaxy。该系统由Vera Rubin NVL7…",
+      "url": "https://finance.eastmoney.com/a/202612023944600763.html",
+      "publishedAt": "2026-12-01T17:46:00.000Z",
+      "source": "东方财富 · 第一财经",
       "kind": "报道",
+      "sourceId": "eastmoney-us-stock",
       "number": 23
     },
     {
-      "title": "Apollo首席经济学家称美联储12月加息将是“大错” 通胀已经见顶",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkascna9970250.shtml",
-      "summary": "Apollo Global Management Inc．首席经济学家Torsten Slok表示，美联储应在下周的会…",
+      "title": "亚马逊拟发行可转换债券筹资130亿美元",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasity9850251.shtml",
+      "summary": "亚马逊拟通过发行三年期可转换优先债券筹集130亿美元，成为最新一家寻求通过资本市场融资、以支持巨额AI支出的大型科技公…",
       "source": "环球市场播报 · 新浪财经",
-      "publishedAt": "2026-12-01T16:55:45.000Z",
+      "publishedAt": "2026-12-01T17:30:01.000Z",
       "category": "金融",
       "topic": "美股",
       "sourceId": "us-stock",
@@ -1591,10 +1492,10 @@
     {
       "category": "金融",
       "topic": "美股",
-      "title": "特朗普谈干预英伟达事件时称：“我们阻止了一场市场崩盘”",
-      "summary": "特朗普谈干预英伟达事件时称，“我们阻止了一场市场崩盘”。",
-      "url": "https://finance.eastmoney.com/a/202612023944579541.html",
-      "publishedAt": "2026-12-01T16:39:00.000Z",
+      "title": "亚马逊拟发行互联网泡沫以来首只可转债 AI投入高企之际再募130亿美元",
+      "summary": "亚马逊宣布拟发行130亿美元可转债，这是其互联网泡沫时期以来首次发行可转债。在AI投入推动下，这家科技巨头的自由现金流…",
+      "url": "https://finance.eastmoney.com/a/202612023944596527.html",
+      "publishedAt": "2026-12-01T17:30:00.000Z",
       "source": "东方财富 · 财联社",
       "kind": "报道",
       "sourceId": "eastmoney-us-stock",
@@ -1627,11 +1528,11 @@
     {
       "category": "金融",
       "topic": "A股",
-      "title": "抢抓政策窗口机遇 深耕上市公司价值",
-      "summary": "11月27日召开的国务院常务会议聚焦资本市场投融资综合改革，多措并举稳定市场预期，将推动上市公司加大分红回购力度、不断…",
-      "url": "https://finance.eastmoney.com/a/202612013944578768.html",
-      "publishedAt": "2026-12-01T15:48:00.000Z",
-      "source": "东方财富 · 证券日报",
+      "title": "A股低位板块迎来资金回流 稀土永磁、MLCC概念逆势活跃",
+      "summary": "12月1日，A股市场震荡。截至收盘，上证指数报3653.22点，跌0.58%；深证成指报11001.46点，跌1.37…",
+      "url": "https://finance.eastmoney.com/a/202612023944603634.html",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "source": "东方财富 · 上海证券报",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
       "number": 28
@@ -1639,37 +1540,37 @@
     {
       "category": "金融",
       "topic": "A股",
-      "title": "“工业电子大米”撑起算力底座 高端MLCC需求迸发 产业链全速扩产",
-      "summary": "AI（人工智能）算力产业持续扩容，带动部分高端MLCC（多层陶瓷电容器）供需收紧，行业呈现结构性景气特征。MLCC被誉…",
-      "url": "https://finance.eastmoney.com/a/202612013944575517.html",
-      "publishedAt": "2026-12-01T15:47:00.000Z",
-      "source": "东方财富 · 证券日报",
+      "title": "增回报、促治理、防造假 夯实上市公司价值底座",
+      "summary": "11月27日召开的国务院常务会议提出：要推动上市公司加大分红回购力度；要依法强化资本市场全链条监管，坚决查处财务造假、…",
+      "url": "https://finance.eastmoney.com/a/202612023944603713.html",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "source": "东方财富 · 上海证券报",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
       "number": 29
     },
     {
-      "title": "6天4板！明明是女鞋企业，却被炒成人形机器人概念股，天创股份紧急辟谣",
-      "url": "https://finance.sina.com.cn/roll/2026-12-01/doc-inkarxea9726084.shtml",
-      "summary": "每经记者|黄胜每经编辑|黄博文 连续三个交易日触及涨停后，天创股份（603608.SH，股价：17.91元）于12月1…",
-      "source": "每日经济新闻 · 新浪财经",
-      "publishedAt": "2026-12-01T14:42:04.000Z",
       "category": "金融",
       "topic": "A股",
-      "sourceId": "cn-stock",
+      "title": "3亿元意向金入局 两家A股矿企角逐老牌铜矿重整",
+      "summary": "根据招募通知，乌兰察布市白乃庙铜业有限公司破产重整的招募时间，已于11月30日下午5时截止。证券时报记者发现，这家内蒙…",
+      "url": "https://finance.eastmoney.com/a/202612023944599119.html",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "source": "东方财富 · 证券时报",
       "kind": "报道",
+      "sourceId": "eastmoney-cn-stock",
       "number": 30
     },
     {
-      "title": "嘉和美康：涉嫌信披违法违规被证监会立案",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-01/doc-inkarxcw7384422.shtml",
-      "summary": "12月1日，嘉和美康(688246.SH)公告称，公司当日收到证监会《立案告知书》，因公司涉嫌信息披露违法违规，证监会…",
-      "source": "澎湃新闻 · 新浪财经",
-      "publishedAt": "2026-12-01T14:28:43.000Z",
       "category": "金融",
       "topic": "A股",
-      "sourceId": "cn-stock",
+      "title": "抢抓政策窗口机遇 深耕上市公司价值",
+      "summary": "11月27日召开的国务院常务会议聚焦资本市场投融资综合改革，多措并举稳定市场预期，将推动上市公司加大分红回购力度、不断…",
+      "url": "https://finance.eastmoney.com/a/202612013944578768.html",
+      "publishedAt": "2026-12-01T15:48:00.000Z",
+      "source": "东方财富 · 证券日报",
       "kind": "报道",
+      "sourceId": "eastmoney-cn-stock",
       "number": 31
     },
     {
@@ -1711,11 +1612,11 @@
     {
       "category": "金融",
       "topic": "宏观财经",
-      "title": "普京：尽管我们长期面临制裁，但经济依然平衡发展，前9个月GDP同比增长0.8%，过去四年累计增长超11%；当前主要任务是开启新一轮投资周期",
-      "summary": "俄罗斯总统普京1日在莫斯科表示，尽管长期面临制裁，俄经济依然保持平衡发展态势。2026年前9个月，俄国内生产总值（GD…",
-      "url": "https://finance.eastmoney.com/a/202612013944536030.html",
-      "publishedAt": "2026-12-01T15:49:00.000Z",
-      "source": "东方财富 · 东西问",
+      "title": "同业活期资金降息改变资金面 信用债市场启动修复行情",
+      "summary": "步入12月，随着同业活期存款利率下调约15个基点，昨日债市延续前一交易日的走强势头，信用债行情也明显回暖，持续近一个月…",
+      "url": "https://finance.eastmoney.com/a/202612023944599429.html",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "source": "东方财富 · 证券时报",
       "kind": "报道",
       "sourceId": "eastmoney-macro",
       "number": 35
