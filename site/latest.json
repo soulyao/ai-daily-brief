@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-04T01:30:37.617Z",
+  "collectedAt": "2026-12-04T01:59:07.234Z",
   "topics": {
     "时事": [
       "百度热搜"
@@ -38,7 +38,7 @@
       "name": "百度热搜 · 时事",
       "url": "https://top.baidu.com/board?tab=realtime",
       "status": "error",
-      "lastAttempt": "2026-12-04T01:30:37.617Z",
+      "lastAttempt": "2026-12-04T01:59:07.234Z",
       "lastSuccess": "2026-11-26T00:22:36.390Z",
       "items": [
         {
@@ -120,8 +120,8 @@
       "name": "网易体育（署名媒体）",
       "url": "https://sports.163.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-04T01:30:37.617Z",
-      "lastSuccess": "2026-12-04T01:30:37.617Z",
+      "lastAttempt": "2026-12-04T01:59:07.234Z",
+      "lastSuccess": "2026-12-04T01:59:07.234Z",
       "items": [
         {
           "title": "NBA杯MVP榜：文班亚马高居榜首 弗拉格阿夫迪亚杀进前三",
@@ -289,6 +289,28 @@
           "number": 15
         },
         {
+          "title": "瓦林卡：唯一能让德约眼底生出怀疑的男人",
+          "url": "https://www.163.com/dy/article/LDA0GSM605298CTE.html",
+          "source": "网球之家 · 网易体育",
+          "publishedAt": "2026-12-04T01:54:13.000Z",
+          "category": "体育",
+          "topic": "网球",
+          "sourceId": "sports",
+          "summary": "在德约科维奇的巅峰期，从不缺挑战者，却极少有克制者。绝大多数球员对阵德约科维奇，尚未开战便先被其极致的稳定性、铁血的韧…",
+          "number": 16
+        },
+        {
+          "title": "郑钦文高居第五！全球女运动员收入榜单发布",
+          "url": "https://www.163.com/dy/article/LDA0F8P205298CTE.html",
+          "source": "网球之家 · 网易体育",
+          "publishedAt": "2026-12-04T01:53:19.000Z",
+          "category": "体育",
+          "topic": "网球",
+          "sourceId": "sports",
+          "summary": "著名体育财经媒体Sportico近日公布了2026全球女运动员收入榜，众所周知网球作为全世界职业化程度最高的运动之一，…",
+          "number": 17
+        },
+        {
           "title": "纳达尔叔叔辣评戴杯水平低，媒体爆料ATP香港赛2027是最后一届",
           "url": "https://www.163.com/dy/article/LD8L7FRP05298CTE.html",
           "source": "网球之家 · 网易体育",
@@ -297,28 +319,6 @@
           "topic": "网球",
           "sourceId": "sports",
           "summary": "2026年戴维斯杯的巅峰厮杀结束后，纳达尔的亲叔叔托尼也没有闲着，第一时间对这项赛事进行点评，语惊四座！",
-          "number": 16
-        },
-        {
-          "title": "小白菜批评两大网球组织，医生评论辛纳膝伤，张帅马不停蹄冲前百",
-          "url": "https://www.163.com/dy/article/LD7T4B8105298CTE.html",
-          "source": "网球之家 · 网易体育",
-          "publishedAt": "2026-12-03T06:16:26.000Z",
-          "category": "体育",
-          "topic": "网球",
-          "sourceId": "sports",
-          "summary": "每天三分钟，知晓天下网球事。球迷朋友大家好，今天是2026年12月3日星期四，欢迎收听收看由《网球之家》为您提供的资讯…",
-          "number": 17
-        },
-        {
-          "title": "曾经货车为家：勒普琴科坎坷的网球追梦历程",
-          "url": "https://www.163.com/dy/article/LD7H8GT705298CTE.html",
-          "source": "网球之家 · 网易体育",
-          "publishedAt": "2026-12-03T02:49:01.000Z",
-          "category": "体育",
-          "topic": "网球",
-          "sourceId": "sports",
-          "summary": "网坛从不缺天赋异禀的新星，也不缺功成名就的传奇，但美国球员勒普琴科的网球之路，却是异常的艰辛。从乌兹别克斯坦的青涩少女…",
           "number": 18
         }
       ]
@@ -327,8 +327,8 @@
       "id": "eastmoney-us-stock",
       "name": "东方财富 · 美股",
       "url": "https://stock.eastmoney.com/america.html",
-      "status": "ok",
-      "lastAttempt": "2026-12-04T01:30:37.617Z",
+      "status": "error",
+      "lastAttempt": "2026-12-04T01:59:07.234Z",
       "lastSuccess": "2026-12-04T01:30:37.617Z",
       "items": [
         {
@@ -437,8 +437,8 @@
       "name": "东方财富 · A股",
       "url": "https://stock.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-04T01:30:37.617Z",
-      "lastSuccess": "2026-12-04T01:30:37.617Z",
+      "lastAttempt": "2026-12-04T01:59:07.234Z",
+      "lastSuccess": "2026-12-04T01:59:07.234Z",
       "items": [
         {
           "category": "金融",
@@ -470,6 +470,39 @@
           "url": "https://finance.eastmoney.com/a/202612043947232790.html",
           "publishedAt": "2026-12-04T00:39:00.000Z",
           "source": "东方财富 · 东方财富研究中心",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "恒生科技指数成份股扩容下周一生效，加入中际旭创、宁德时代等",
+          "summary": "根据恒生指数公司公布的最新季度检讨结果：恒生科技指数成份股将由30只扩大至50只，20只新增成份股正式纳入，相关调整于…",
+          "url": "https://finance.eastmoney.com/a/202612043947445435.html",
+          "publishedAt": "2026-12-04T01:22:00.000Z",
+          "source": "东方财富 · 财闻",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "芒果超媒股价回撤：长视频运营依旧脆弱丨消费参考",
+          "summary": "12月3日，芒果超媒报收27.16元/股，跌幅11.21%。这一股价，距该公司近期高点38.88元（11月11日盘中）…",
+          "url": "https://finance.eastmoney.com/a/202612043947443923.html",
+          "publishedAt": "2026-12-04T01:19:00.000Z",
+          "source": "东方财富 · 21世纪经济报道",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "半导体板块盘初走强，安路科技涨超16%",
+          "summary": "人民财讯12月4日电，半导体板块盘初走强，安路科技涨超16%，国芯科技、复旦微电、普冉股份等跟涨。",
+          "url": "https://finance.eastmoney.com/a/202612043947458786.html",
+          "publishedAt": "2026-12-04T01:35:00.000Z",
+          "source": "东方财富 · 证券时报网",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
         },
@@ -564,43 +597,10 @@
         {
           "category": "金融",
           "topic": "A股",
-          "title": "美股物流与半导体材料方向表现亮眼，哪些A股有望共享景气传导？丨隔岸观涨",
-          "summary": "美股12月3日收盘，大盘整体呈现窄幅震荡、科技股企稳回升的格局。三大指数涨跌互现：道琼斯工业平均指数收报51156.8…",
-          "url": "https://finance.eastmoney.com/a/202612043947230471.html",
-          "publishedAt": "2026-12-04T00:25:00.000Z",
-          "source": "东方财富 · 21世纪经济报道",
-          "kind": "观点",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "上证早知道｜688603、601958，披露重要收购；603186，半导体封装CBF膜持续开展验证",
-          "summary": "2026深圳全球招商大会将于12月4日举行。",
-          "url": "https://finance.eastmoney.com/a/202612043947228760.html",
-          "publishedAt": "2026-12-04T00:22:00.000Z",
-          "source": "东方财富 · 上海证券报·中国证券网",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "IPO雷达｜禾润电子闯关创业板：毛利率偏低，核心供应商全匿名",
-          "summary": "近日，禾润电子科技（嘉兴）股份有限公司（下称\"禾润电子\"）更新披露创业板上市申请招股书。这家脱胎于中国科学院嘉兴微电子…",
-          "url": "https://finance.eastmoney.com/a/202612043947207498.html",
-          "publishedAt": "2026-12-04T00:00:00.000Z",
-          "source": "东方财富 · 界面新闻",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "雪榕生物拟4500万元增资实控人名下半导体项目 标的成立刚“满月”两董事投票反对",
-          "summary": "财联社12月4日讯（记者王彦琳） 对公司计划以4500万元跨界投资实控人名下半导体公司事项，食用菌龙头雪榕生物（300…",
-          "url": "https://finance.eastmoney.com/a/202612043947225798.html",
-          "publishedAt": "2026-12-04T00:16:00.000Z",
+          "title": "存储芯片概念震荡反弹 国芯科技涨超10%",
+          "summary": "早盘存储芯片概念震荡反弹， 国芯科技涨超10%，复旦微电、大普微、紫光国微、普冉股份、江波龙、香农芯创、佰维存储跟涨。",
+          "url": "https://finance.eastmoney.com/a/202612043947450098.html",
+          "publishedAt": "2026-12-04T01:31:00.000Z",
           "source": "东方财富 · 财联社",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
@@ -612,7 +612,7 @@
       "name": "东方财富 · 中国期货",
       "url": "https://futures.eastmoney.com/",
       "status": "error",
-      "lastAttempt": "2026-12-04T01:30:37.617Z",
+      "lastAttempt": "2026-12-04T01:59:07.234Z",
       "lastSuccess": "2026-12-03T18:10:57.559Z",
       "items": [
         {
@@ -644,8 +644,8 @@
       "name": "东方财富 · 宏观财经",
       "url": "https://finance.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-04T01:30:37.617Z",
-      "lastSuccess": "2026-12-04T01:30:37.617Z",
+      "lastAttempt": "2026-12-04T01:59:07.234Z",
+      "lastSuccess": "2026-12-04T01:59:07.234Z",
       "items": [
         {
           "category": "金融",
@@ -730,8 +730,8 @@
       "id": "us-stock",
       "name": "新浪财经 · 美股",
       "url": "https://finance.sina.com.cn/stock/usstock/",
-      "status": "ok",
-      "lastAttempt": "2026-12-04T01:30:37.617Z",
+      "status": "error",
+      "lastAttempt": "2026-12-04T01:59:07.234Z",
       "lastSuccess": "2026-12-04T01:30:37.617Z",
       "items": [
         {
@@ -872,8 +872,8 @@
       "id": "cn-stock",
       "name": "新浪财经 · A股",
       "url": "https://finance.sina.com.cn/stock/",
-      "status": "ok",
-      "lastAttempt": "2026-12-04T01:30:37.617Z",
+      "status": "error",
+      "lastAttempt": "2026-12-04T01:59:07.234Z",
       "lastSuccess": "2026-12-04T01:30:37.617Z",
       "items": [
         {
@@ -948,8 +948,8 @@
       "id": "futures-1",
       "name": "新浪财经 · 期货订阅 1",
       "url": "https://finance.sina.com.cn/",
-      "status": "ok",
-      "lastAttempt": "2026-12-04T01:30:37.617Z",
+      "status": "error",
+      "lastAttempt": "2026-12-04T01:59:07.234Z",
       "lastSuccess": "2026-12-04T01:30:37.617Z",
       "items": [
         {
@@ -969,8 +969,8 @@
       "id": "futures-2",
       "name": "新浪财经 · 期货订阅 2",
       "url": "https://finance.sina.com.cn/",
-      "status": "ok",
-      "lastAttempt": "2026-12-04T01:30:37.617Z",
+      "status": "error",
+      "lastAttempt": "2026-12-04T01:59:07.234Z",
       "lastSuccess": "2026-12-04T01:30:37.617Z",
       "items": [
         {
@@ -1012,8 +1012,8 @@
       "id": "futures-3",
       "name": "新浪财经 · 期货订阅 3",
       "url": "https://finance.sina.com.cn/",
-      "status": "ok",
-      "lastAttempt": "2026-12-04T01:30:37.617Z",
+      "status": "error",
+      "lastAttempt": "2026-12-04T01:59:07.234Z",
       "lastSuccess": "2026-12-04T01:30:37.617Z",
       "items": []
     },
@@ -1022,8 +1022,8 @@
       "name": "中新网 · 国际",
       "url": "https://www.chinanews.com.cn/rss/world.xml",
       "status": "ok",
-      "lastAttempt": "2026-12-04T01:30:37.617Z",
-      "lastSuccess": "2026-12-04T01:30:37.617Z",
+      "lastAttempt": "2026-12-04T01:59:07.234Z",
+      "lastSuccess": "2026-12-04T01:59:07.234Z",
       "items": [
         {
           "title": "黄仁勋出席美参议院公开听证会否认泄露机密，特朗普发文力挺",
@@ -1092,8 +1092,8 @@
       "name": "中新网 · 国内",
       "url": "https://www.chinanews.com.cn/rss/china.xml",
       "status": "ok",
-      "lastAttempt": "2026-12-04T01:30:37.617Z",
-      "lastSuccess": "2026-12-04T01:30:37.617Z",
+      "lastAttempt": "2026-12-04T01:59:07.234Z",
+      "lastSuccess": "2026-12-04T01:59:07.234Z",
       "items": [
         {
           "title": "外交部：日方应立即停止一切侵权挑衅举动",
@@ -1122,7 +1122,7 @@
       "name": "AI HOT",
       "url": "https://aihot.news/",
       "status": "error",
-      "lastAttempt": "2026-12-04T01:30:37.617Z",
+      "lastAttempt": "2026-12-04T01:59:07.234Z",
       "lastSuccess": "2026-11-29T16:57:00.598Z",
       "items": [
         {
@@ -1307,6 +1307,28 @@
       "number": 15
     },
     {
+      "title": "瓦林卡：唯一能让德约眼底生出怀疑的男人",
+      "url": "https://www.163.com/dy/article/LDA0GSM605298CTE.html",
+      "source": "网球之家 · 网易体育",
+      "publishedAt": "2026-12-04T01:54:13.000Z",
+      "category": "体育",
+      "topic": "网球",
+      "sourceId": "sports",
+      "summary": "在德约科维奇的巅峰期，从不缺挑战者，却极少有克制者。绝大多数球员对阵德约科维奇，尚未开战便先被其极致的稳定性、铁血的韧…",
+      "number": 16
+    },
+    {
+      "title": "郑钦文高居第五！全球女运动员收入榜单发布",
+      "url": "https://www.163.com/dy/article/LDA0F8P205298CTE.html",
+      "source": "网球之家 · 网易体育",
+      "publishedAt": "2026-12-04T01:53:19.000Z",
+      "category": "体育",
+      "topic": "网球",
+      "sourceId": "sports",
+      "summary": "著名体育财经媒体Sportico近日公布了2026全球女运动员收入榜，众所周知网球作为全世界职业化程度最高的运动之一，…",
+      "number": 17
+    },
+    {
       "title": "纳达尔叔叔辣评戴杯水平低，媒体爆料ATP香港赛2027是最后一届",
       "url": "https://www.163.com/dy/article/LD8L7FRP05298CTE.html",
       "source": "网球之家 · 网易体育",
@@ -1315,28 +1337,6 @@
       "topic": "网球",
       "sourceId": "sports",
       "summary": "2026年戴维斯杯的巅峰厮杀结束后，纳达尔的亲叔叔托尼也没有闲着，第一时间对这项赛事进行点评，语惊四座！",
-      "number": 16
-    },
-    {
-      "title": "小白菜批评两大网球组织，医生评论辛纳膝伤，张帅马不停蹄冲前百",
-      "url": "https://www.163.com/dy/article/LD7T4B8105298CTE.html",
-      "source": "网球之家 · 网易体育",
-      "publishedAt": "2026-12-03T06:16:26.000Z",
-      "category": "体育",
-      "topic": "网球",
-      "sourceId": "sports",
-      "summary": "每天三分钟，知晓天下网球事。球迷朋友大家好，今天是2026年12月3日星期四，欢迎收听收看由《网球之家》为您提供的资讯…",
-      "number": 17
-    },
-    {
-      "title": "曾经货车为家：勒普琴科坎坷的网球追梦历程",
-      "url": "https://www.163.com/dy/article/LD7H8GT705298CTE.html",
-      "source": "网球之家 · 网易体育",
-      "publishedAt": "2026-12-03T02:49:01.000Z",
-      "category": "体育",
-      "topic": "网球",
-      "sourceId": "sports",
-      "summary": "网坛从不缺天赋异禀的新星，也不缺功成名就的传奇，但美国球员勒普琴科的网球之路，却是异常的艰辛。从乌兹别克斯坦的青涩少女…",
       "number": 18
     },
     {
@@ -1414,47 +1414,47 @@
     {
       "category": "金融",
       "topic": "A股",
-      "title": "AI产业链万亿赛道利好来了！特朗普签了",
-      "summary": "万亿级规模的AI产业链，迎来“利好”消息。",
-      "url": "https://finance.eastmoney.com/a/202612043947327530.html",
-      "publishedAt": "2026-12-04T01:01:00.000Z",
+      "title": "半导体板块盘初走强，安路科技涨超16%",
+      "summary": "人民财讯12月4日电，半导体板块盘初走强，安路科技涨超16%，国芯科技、复旦微电、普冉股份等跟涨。",
+      "url": "https://finance.eastmoney.com/a/202612043947458786.html",
+      "publishedAt": "2026-12-04T01:35:00.000Z",
       "source": "东方财富 · 证券时报网",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
       "number": 25
     },
     {
-      "title": "赣锋锂业于12月3日斥资约1999.84万元回购57.12万股A股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-04/doc-inkaxnvm1883267.shtml",
-      "summary": "赣锋锂业（01772）发布公告，于2026年12月3日斥资约1999.84万元回购57.12万股A股，每股回购价格为3…",
-      "source": "新浪港股 · 新浪财经",
-      "publishedAt": "2026-12-04T00:48:39.000Z",
       "category": "金融",
       "topic": "A股",
-      "sourceId": "cn-stock",
+      "title": "存储芯片概念震荡反弹 国芯科技涨超10%",
+      "summary": "早盘存储芯片概念震荡反弹， 国芯科技涨超10%，复旦微电、大普微、紫光国微、普冉股份、江波龙、香农芯创、佰维存储跟涨。",
+      "url": "https://finance.eastmoney.com/a/202612043947450098.html",
+      "publishedAt": "2026-12-04T01:31:00.000Z",
+      "source": "东方财富 · 财联社",
       "kind": "报道",
+      "sourceId": "eastmoney-cn-stock",
       "number": 26
     },
     {
-      "title": "受芯片制造商股价上涨带动，韩国股市七个交易日累计上涨20%",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxnvq9884635.shtml",
-      "summary": "韩国股市走高，推动基准指数自11月低点以来的涨幅超过20%，并有望步入技术性牛市。周五，韩国综合股价指数（Kospi）…",
-      "source": "环球市场播报 · 新浪财经",
-      "publishedAt": "2026-12-04T00:44:37.000Z",
       "category": "金融",
       "topic": "A股",
-      "sourceId": "cn-stock",
+      "title": "恒生科技指数成份股扩容下周一生效，加入中际旭创、宁德时代等",
+      "summary": "根据恒生指数公司公布的最新季度检讨结果：恒生科技指数成份股将由30只扩大至50只，20只新增成份股正式纳入，相关调整于…",
+      "url": "https://finance.eastmoney.com/a/202612043947445435.html",
+      "publishedAt": "2026-12-04T01:22:00.000Z",
+      "source": "东方财富 · 财闻",
       "kind": "报道",
+      "sourceId": "eastmoney-cn-stock",
       "number": 27
     },
     {
       "category": "金融",
       "topic": "A股",
-      "title": "A股热点前瞻丨八巨头联合声明加速后量子密码迁移；大模型厂商集体招聘具身智能人才",
-      "summary": "①八家科技巨头联署后量子密码声明，密码升级需求前置；",
-      "url": "https://finance.eastmoney.com/a/202612043947232790.html",
-      "publishedAt": "2026-12-04T00:39:00.000Z",
-      "source": "东方财富 · 东方财富研究中心",
+      "title": "芒果超媒股价回撤：长视频运营依旧脆弱丨消费参考",
+      "summary": "12月3日，芒果超媒报收27.16元/股，跌幅11.21%。这一股价，距该公司近期高点38.88元（11月11日盘中）…",
+      "url": "https://finance.eastmoney.com/a/202612043947443923.html",
+      "publishedAt": "2026-12-04T01:19:00.000Z",
+      "source": "东方财富 · 21世纪经济报道",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
       "number": 28
@@ -1462,21 +1462,21 @@
     {
       "category": "金融",
       "topic": "A股",
-      "title": "美股盘后速递：存储芯片股继续上涨，闪迪大涨近5%；三大股指期货集体下跌；大型科技股集体下跌；美油微涨，金银分化",
-      "summary": "北京时间4日，美股盘后，三大股指期货下跌；存储芯片股持续上涨，闪迪涨近5%；美油微涨，金银分化。",
-      "url": "https://finance.eastmoney.com/a/202612043947233346.html",
-      "publishedAt": "2026-12-04T00:39:00.000Z",
-      "source": "东方财富 · 中新经纬",
+      "title": "AI产业链万亿赛道利好来了！特朗普签了",
+      "summary": "万亿级规模的AI产业链，迎来“利好”消息。",
+      "url": "https://finance.eastmoney.com/a/202612043947327530.html",
+      "publishedAt": "2026-12-04T01:01:00.000Z",
+      "source": "东方财富 · 证券时报网",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
       "number": 29
     },
     {
-      "title": "日本芯片相关股票大幅上涨 铠侠股价上涨7.3%",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxnvs9683204.shtml",
-      "summary": "日本芯片相关股票大幅上涨， 铠侠股价上涨7.3%，爱德万测试涨4.3%，瑞萨电子涨3.7%。",
-      "source": "环球市场播报 · 新浪财经",
-      "publishedAt": "2026-12-04T00:28:08.000Z",
+      "title": "赣锋锂业于12月3日斥资约1999.84万元回购57.12万股A股",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-04/doc-inkaxnvm1883267.shtml",
+      "summary": "赣锋锂业（01772）发布公告，于2026年12月3日斥资约1999.84万元回购57.12万股A股，每股回购价格为3…",
+      "source": "新浪港股 · 新浪财经",
+      "publishedAt": "2026-12-04T00:48:39.000Z",
       "category": "金融",
       "topic": "A股",
       "sourceId": "cn-stock",
