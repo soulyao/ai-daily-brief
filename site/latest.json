@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-06T08:15:55.038Z",
+  "collectedAt": "2026-12-06T08:51:34.991Z",
   "topics": {
     "时事": [
       "百度热搜"
@@ -38,7 +38,7 @@
       "name": "百度热搜 · 时事",
       "url": "https://top.baidu.com/board?tab=realtime",
       "status": "error",
-      "lastAttempt": "2026-12-06T08:15:55.038Z",
+      "lastAttempt": "2026-12-06T08:51:34.991Z",
       "lastSuccess": "2026-11-26T00:22:36.390Z",
       "items": [
         {
@@ -120,9 +120,20 @@
       "name": "网易体育（署名媒体）",
       "url": "https://sports.163.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-06T08:15:55.038Z",
-      "lastSuccess": "2026-12-06T08:15:55.038Z",
+      "lastAttempt": "2026-12-06T08:51:34.991Z",
+      "lastSuccess": "2026-12-06T08:51:34.991Z",
       "items": [
+        {
+          "title": "福里斯特连续18个赛季为凯尔特人进球，追平队史纪录",
+          "url": "https://www.163.com/dy/article/LDFSSURJ0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-06T08:46:15.000Z",
+          "category": "体育",
+          "topic": "NBA",
+          "sourceId": "sports",
+          "summary": "据celticshorts报道，詹姆斯-福里斯特近期的进球意味着他已连续18个赛季为凯尔特人破门，这让他并列排在凯尔特…",
+          "number": 1
+        },
         {
           "title": "Shams：库里预计将在下周二对阵鹈鹕的比赛中复出",
           "url": "https://www.163.com/dy/article/LDFC82N40514R9KQ.html",
@@ -132,7 +143,7 @@
           "topic": "NBA",
           "sourceId": "sports",
           "summary": "北京时间12月6日，据ESPN记者Shams Charania报道，消息人士透露，勇士后卫斯蒂芬-库里因腹斜肌撕裂缺阵…",
-          "number": 1
+          "number": 2
         },
         {
           "title": "凯尔特人117-103残阵活塞晋级杯赛四强，塔图姆27+6+6，奥萨尔18+13+10",
@@ -143,40 +154,51 @@
           "topic": "NBA",
           "sourceId": "sports",
           "summary": "北京时间12月6日NBA NBA杯1/4决赛，底特律活塞对阵波士顿凯尔特人。上半场活塞最大领先10分，半场活塞59-5…",
-          "number": 2
-        },
-        {
-          "title": "BBC：金斯基谈从低谷到热刺主力门将",
-          "url": "https://www.163.com/dy/article/LDFQFJP40549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-06T08:04:00.000Z",
-          "category": "体育",
-          "topic": "英超",
-          "sourceId": "sports",
-          "summary": "据BBC Sport报道，金斯基第一次进入“战士模式”是在17岁。当时他还在捷克俱乐部布拉格杜克拉担任崭露头角的门将，…",
           "number": 3
         },
         {
-          "title": "人物志：阿森纳前锋哈弗茨，成立基金会帮助动物和人",
-          "url": "https://www.163.com/dy/article/LDFPTJL00549BAP0.html",
+          "title": "阿德耶米：巴萨是世界最佳，不惧怕曼城",
+          "url": "https://www.163.com/dy/article/LDFSSTK60549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-06T07:54:10.000Z",
+          "publishedAt": "2026-12-06T08:46:13.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "北京时间12月7日0点30分，英超第14轮，托特纳姆热刺在托特纳姆热刺球场迎战阿森纳。",
+          "summary": "据GOAL报道，巴塞罗那的阿德耶米在球队周六西甲4-1击败塞尔塔后，表达了对球队迎战曼城能力的信心，坚称巴萨不应惧怕任…",
           "number": 4
         },
         {
-          "title": "英媒：热刺北伦敦德比预计首发，麦迪逊回归",
-          "url": "https://www.163.com/dy/article/LDFP9D690549BAP0.html",
+          "title": "B费在2026年英超直接参与27球，同期依然领跑所有球员",
+          "url": "https://www.163.com/dy/article/LDFSSTJH0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-06T07:43:08.000Z",
+          "publishedAt": "2026-12-06T08:46:13.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "据英国媒体fbldn报道，这是该媒体预测德泽尔比将在周日北伦敦德比中派出的托特纳姆热刺阵容。",
+          "summary": "在本轮英超，曼联3-1击败考文垂。",
           "number": 5
+        },
+        {
+          "title": "主客表现：热刺主场四场不败，阿森纳客场平局偏多",
+          "url": "https://www.163.com/dy/article/LDFSSTI90549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-06T08:46:13.000Z",
+          "category": "体育",
+          "topic": "英超",
+          "sourceId": "sports",
+          "summary": "北京时间12月7日0点30分，英超将迎来托特纳姆热刺与阿森纳的较量。",
+          "number": 6
+        },
+        {
+          "title": "赛前声音：马竞主帅说缺巨星，中场李刚仁没觉得被冒犯",
+          "url": "https://www.163.com/dy/article/LDFSSSNQ0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-06T08:46:12.000Z",
+          "category": "体育",
+          "topic": "西甲",
+          "sourceId": "sports",
+          "summary": "北京时间12月7日4点，西甲第15轮，马德里竞技在大都会球场迎战皇家贝蒂斯。",
+          "number": 7
         },
         {
           "title": "特尔齐奇：主场对皇马是拿分好机会",
@@ -187,7 +209,7 @@
           "topic": "西甲",
           "sourceId": "sports",
           "summary": "据《世界体育报》报道，毕尔巴鄂竞技本赛季在圣马梅斯已经丢掉了不少分数。球队先后输给塞维利亚和西班牙人，又战平埃尔切和阿…",
-          "number": 6
+          "number": 8
         },
         {
           "title": "西甲综合：拉菲尼亚独中两元 巴萨大胜塞尔塔",
@@ -198,18 +220,7 @@
           "topic": "西甲",
           "sourceId": "sports",
           "summary": "新华社马德里12月5日电（谢宇智）2026-2027赛季西班牙足球甲级联赛第15轮5日继续进行。巴塞罗那队在诺坎普球场…",
-          "number": 7
-        },
-        {
-          "title": "世体：毕尔巴鄂竞技vs皇家马德里，一场非常“经典”的对决",
-          "url": "https://www.163.com/dy/article/LDFLL1O40549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-06T06:39:35.000Z",
-          "category": "体育",
-          "topic": "西甲",
-          "sourceId": "sports",
-          "summary": "据世界体育报报道，皇家马德里将在当地时间本周日下午16:15客场对阵毕尔巴鄂竞技，这是西甲又一场经典对决。",
-          "number": 8
+          "number": 9
         },
         {
           "title": "关键球员：斯图加特后卫米特尔施泰特，再踢就满250场德甲",
@@ -220,7 +231,7 @@
           "topic": "德甲",
           "sourceId": "sports",
           "summary": "北京时间12月7日0点30分，德甲第12轮，埃尔沃斯贝格在帝王椴树林体育场迎战斯图加特。",
-          "number": 9
+          "number": 10
         },
         {
           "title": "24sata Sport：克拉马里奇332场德甲，外籍球员第十",
@@ -231,7 +242,7 @@
           "topic": "德甲",
           "sourceId": "sports",
           "summary": "据克罗地亚媒体24sata Sport报道，克拉马里奇在德国书写历史！他以332次出场成为德甲出场次数第十多的外籍球员…",
-          "number": 10
+          "number": 11
         },
         {
           "title": "关键球员：多特蒙德中场费利克斯-恩梅加，包办上月联赛4球",
@@ -242,7 +253,29 @@
           "topic": "德甲",
           "sourceId": "sports",
           "summary": "北京时间12月6日22点30分，德甲第12轮，沙尔克04在费尔廷斯竞技场迎战多特蒙德。",
-          "number": 11
+          "number": 12
+        },
+        {
+          "title": "人物志：尤文图斯中场麦肯尼，母亲支持他去德国踢球",
+          "url": "https://www.163.com/dy/article/LDFSSUMO0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-06T08:46:15.000Z",
+          "category": "体育",
+          "topic": "意甲",
+          "sourceId": "sports",
+          "summary": "北京时间12月7日1点，意甲第14轮，尤文图斯在都灵安联球场迎战乌迪内斯。",
+          "number": 13
+        },
+        {
+          "title": "道格拉斯-路易斯意甲连续第二场替补待命",
+          "url": "https://www.163.com/dy/article/LDFRLGPD0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-06T08:24:42.000Z",
+          "category": "体育",
+          "topic": "意甲",
+          "sourceId": "sports",
+          "summary": "据天空体育报道，道格拉斯-路易斯将在意甲连续第二场比赛中替补待命。",
+          "number": 14
         },
         {
           "title": "意媒：AC米兰对阵帕尔马，阿莫林迎来黄金机会",
@@ -253,29 +286,7 @@
           "topic": "意甲",
           "sourceId": "sports",
           "summary": "据意大利媒体mnews报道，本周末已经结束的比赛结果为AC米兰送上了一次必须把握的机会。阿莫林的球队只要击败帕尔马，就…",
-          "number": 12
-        },
-        {
-          "title": "关键球员：AC米兰前锋普利希奇，连续3轮进球后上轮未进",
-          "url": "https://www.163.com/dy/article/LDFQFJTG0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-06T08:04:00.000Z",
-          "category": "体育",
-          "topic": "意甲",
-          "sourceId": "sports",
-          "summary": "北京时间12月7日3点45分，意甲第14轮，AC米兰在圣西罗球场迎战帕尔马。",
-          "number": 13
-        },
-        {
-          "title": "都体：阿莫林追分良机，AC米兰有望追平国际米兰",
-          "url": "https://www.163.com/dy/article/LDFQFL6G0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-06T08:04:02.000Z",
-          "category": "体育",
-          "topic": "意甲",
-          "sourceId": "sports",
-          "summary": "据《都灵体育报》报道，昨天在贝尼托-斯特里佩球场，阿尔维尼执教的弗罗西诺内给阿莫林执教的AC米兰送上了一次漂亮的助攻，…",
-          "number": 14
+          "number": 15
         },
         {
           "title": "关键球员：里昂中场托利索，法甲参与5球并列队内最多",
@@ -286,7 +297,7 @@
           "topic": "法甲",
           "sourceId": "sports",
           "summary": "北京时间12月6日22点，法甲第13轮，特鲁瓦在劳贝球场迎战里昂。",
-          "number": 15
+          "number": 16
         },
         {
           "title": "赛事年度表现：郑钦文第三力压大满贯冠军！",
@@ -297,7 +308,7 @@
           "topic": "网球",
           "sourceId": "sports",
           "summary": "对于大多数职业球员来说，2026赛季已经结束，中国球员中也仅有张帅等少数球员还在征战职业赛事，她在刚刚结束的WTA12…",
-          "number": 16
+          "number": 17
         },
         {
           "title": "名教头唱衰萨巴伦卡：27年排名可能继续下滑",
@@ -308,7 +319,7 @@
           "topic": "网球",
           "sourceId": "sports",
           "summary": "曾经横扫赛场、以摧枯拉朽之势连夺大满贯冠军，把世界第一牢牢攥在掌心的萨巴伦卡，在刚刚过去的赛季留下了一连串扼腕的遗憾。…",
-          "number": 17
+          "number": 18
         },
         {
           "title": "波兰WTA赛事对俄籍球员关门，网友评张帅出局：输球里程碑齐来",
@@ -319,7 +330,7 @@
           "topic": "网球",
           "sourceId": "sports",
           "summary": "俄罗斯球员以后想到波兰参赛以后会成为一件奢望的事情吗？从目前的最新消息来看，应该是！",
-          "number": 18
+          "number": 19
         }
       ]
     },
@@ -328,8 +339,8 @@
       "name": "东方财富 · 美股",
       "url": "https://stock.eastmoney.com/america.html",
       "status": "ok",
-      "lastAttempt": "2026-12-06T08:15:55.038Z",
-      "lastSuccess": "2026-12-06T08:15:55.038Z",
+      "lastAttempt": "2026-12-06T08:51:34.991Z",
+      "lastSuccess": "2026-12-06T08:51:34.991Z",
       "items": [
         {
           "category": "金融",
@@ -382,8 +393,8 @@
       "name": "东方财富 · A股",
       "url": "https://stock.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-06T08:15:55.038Z",
-      "lastSuccess": "2026-12-06T08:15:55.038Z",
+      "lastAttempt": "2026-12-06T08:51:34.991Z",
+      "lastSuccess": "2026-12-06T08:51:34.991Z",
       "items": [
         {
           "category": "金融",
@@ -454,11 +465,11 @@
         {
           "category": "金融",
           "topic": "A股",
-          "title": "方正策略：输入性风险考验A股韧性 调整中布局超跌反弹主线",
-          "summary": "1、市场回顾：本周（2026/11/30-2026/12/4），市场先扬后抑，万得全A全周收跌0.02%，上证指数+0…",
-          "url": "https://finance.eastmoney.com/a/202612063948535324.html",
-          "publishedAt": "2026-12-06T08:04:00.000Z",
-          "source": "东方财富 · 方正证券",
+          "title": "中原策略：上证指数继续震荡的可能性较大 结构再平衡为核心特征",
+          "summary": "周五（12月04日）A股市场高开低走、宽幅震荡整理，早盘股指高开后震荡回落，盘中沪指在3607点附近获得支撑，随后股指…",
+          "url": "https://finance.eastmoney.com/a/202612063948536995.html",
+          "publishedAt": "2026-12-06T08:37:00.000Z",
+          "source": "东方财富 · 中原证券",
           "kind": "观点",
           "sourceId": "eastmoney-cn-stock"
         },
@@ -487,17 +498,6 @@
         {
           "category": "金融",
           "topic": "A股",
-          "title": "交通银行：2026年半年度A股每股派现0.168元",
-          "summary": "交通银行(601328.SH)公告称，公司实施2026年半年度A股分红派息，以总股本883.64亿股为基数，每股派发现…",
-          "url": "https://finance.eastmoney.com/a/202612063948524940.html",
-          "publishedAt": "2026-12-06T07:36:00.000Z",
-          "source": "东方财富 · 财联社",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
           "title": "国家级脑机接口数据中心启动筹建 多重因素推动脑机接口商业化加速落地 主要上市公司布局一览",
           "summary": "在5日举行的浦江创新论坛2026脑机接口大会开幕式上，国家级脑机接口数据中心筹建启动。该数据中心是临港实验室牵头建设的…",
           "url": "https://finance.eastmoney.com/a/202612053948446361.html",
@@ -520,23 +520,23 @@
         {
           "category": "金融",
           "topic": "A股",
-          "title": "年内已有27家摘牌，A股退市逻辑变了",
-          "summary": "【大河财立方记者夏晨翔】12月4日，*ST卓然正式终止上市并摘牌，成为科创板开市以来首家因市值不达标而退市的公司。",
-          "url": "https://finance.eastmoney.com/a/202612063948513011.html",
-          "publishedAt": "2026-12-06T04:48:00.000Z",
-          "source": "东方财富 · 大河财立方",
+          "title": "申万宏源：A股向下有支撑 重申中期重视小微盘和主题投资",
+          "summary": "一、反弹能“步步为营”的基础：海外算力链长期性价比出清，当前位置有成为中期底部的基础。稳定资本市场预期政策发力，排除流…",
+          "url": "https://finance.eastmoney.com/a/202612063948536135.html",
+          "publishedAt": "2026-12-06T08:18:00.000Z",
+          "source": "东方财富 · 申万宏源",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
         },
         {
           "category": "金融",
           "topic": "A股",
-          "title": "中国银河：A股跨年行情或更多体现为结构性机会",
-          "summary": "12月6日，中国银河最新策略研报指出，A股中长期定价主线仍取决于国内基本面、流动性、政策等因素。短期来看，跨年行情或更…",
-          "url": "https://finance.eastmoney.com/a/202612063948503885.html",
-          "publishedAt": "2026-12-06T03:29:00.000Z",
-          "source": "东方财富 · 界面新闻",
-          "kind": "报道",
+          "title": "方正策略：输入性风险考验A股韧性 调整中布局超跌反弹主线",
+          "summary": "1、市场回顾：本周（2026/11/30-2026/12/4），市场先扬后抑，万得全A全周收跌0.02%，上证指数+0…",
+          "url": "https://finance.eastmoney.com/a/202612063948535324.html",
+          "publishedAt": "2026-12-06T08:04:00.000Z",
+          "source": "东方财富 · 方正证券",
+          "kind": "观点",
           "sourceId": "eastmoney-cn-stock"
         },
         {
@@ -560,6 +560,17 @@
           "source": "东方财富 · 深圳商报·读创",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "*ST利源：张源拟不低于5000.00万元增持股份",
+          "summary": "21财经12月6日电，*ST利源公告，实际控制人张源拟自公告披露之日起6个月内，通过集中竞价、大宗交易或法律法规允许的…",
+          "url": "https://finance.eastmoney.com/a/202612063948528226.html",
+          "publishedAt": "2026-12-06T07:42:00.000Z",
+          "source": "东方财富 · 南方财经网",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
         }
       ]
     },
@@ -568,8 +579,8 @@
       "name": "东方财富 · 中国期货",
       "url": "https://futures.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-06T08:15:55.038Z",
-      "lastSuccess": "2026-12-06T08:15:55.038Z",
+      "lastAttempt": "2026-12-06T08:51:34.991Z",
+      "lastSuccess": "2026-12-06T08:51:34.991Z",
       "items": [
         {
           "category": "金融",
@@ -600,8 +611,8 @@
       "name": "东方财富 · 宏观财经",
       "url": "https://finance.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-06T08:15:55.038Z",
-      "lastSuccess": "2026-12-06T08:15:55.038Z",
+      "lastAttempt": "2026-12-06T08:51:34.991Z",
+      "lastSuccess": "2026-12-06T08:51:34.991Z",
       "items": [
         {
           "category": "金融",
@@ -709,8 +720,8 @@
       "name": "新浪财经 · 美股",
       "url": "https://finance.sina.com.cn/stock/usstock/",
       "status": "ok",
-      "lastAttempt": "2026-12-06T08:15:55.038Z",
-      "lastSuccess": "2026-12-06T08:15:55.038Z",
+      "lastAttempt": "2026-12-06T08:51:34.991Z",
+      "lastSuccess": "2026-12-06T08:51:34.991Z",
       "items": [
         {
           "title": "美国监管机构驳回涉及220万辆特斯拉汽车的召回申请，认为异常加速更可能源于驾驶员操作失误",
@@ -777,17 +788,6 @@
           "topic": "美股",
           "sourceId": "us-stock",
           "kind": "报道"
-        },
-        {
-          "title": "美股将开启23小时交易：韩国券商加紧改造系统 市场担忧资金外流",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazwav4828912.shtml",
-          "summary": "韩国券商正着手改造海外股票交易系统，以应对华尔街自周日起实施的每日23小时交易安排，本次调整由纳斯达克、洲际交易所旗下…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-05T02:18:56.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
         }
       ]
     },
@@ -796,8 +796,8 @@
       "name": "新浪财经 · A股",
       "url": "https://finance.sina.com.cn/stock/",
       "status": "ok",
-      "lastAttempt": "2026-12-06T08:15:55.038Z",
-      "lastSuccess": "2026-12-06T08:15:55.038Z",
+      "lastAttempt": "2026-12-06T08:51:34.991Z",
+      "lastSuccess": "2026-12-06T08:51:34.991Z",
       "items": [
         {
           "title": "华金证券：A股短期或延续底部震荡 震荡反弹趋势未完",
@@ -817,8 +817,8 @@
       "name": "新浪财经 · 期货订阅 1",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-12-06T08:15:55.038Z",
-      "lastSuccess": "2026-12-06T08:15:55.038Z",
+      "lastAttempt": "2026-12-06T08:51:34.991Z",
+      "lastSuccess": "2026-12-06T08:51:34.991Z",
       "items": []
     },
     {
@@ -826,8 +826,8 @@
       "name": "新浪财经 · 期货订阅 2",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-12-06T08:15:55.038Z",
-      "lastSuccess": "2026-12-06T08:15:55.038Z",
+      "lastAttempt": "2026-12-06T08:51:34.991Z",
+      "lastSuccess": "2026-12-06T08:51:34.991Z",
       "items": []
     },
     {
@@ -835,29 +835,17 @@
       "name": "新浪财经 · 期货订阅 3",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-12-06T08:15:55.038Z",
-      "lastSuccess": "2026-12-06T08:15:55.038Z",
-      "items": [
-        {
-          "title": "宏源期货被警示：未能审慎经营资产管理业务、未持续关注交易对手资信状况",
-          "url": "https://finance.sina.com.cn/china/2026-12-04/doc-inkayqim5132535.shtml",
-          "summary": "（来源：财菁在线）12月4日，根据中国证监会北京监管局发布的决定，宏源期货因未能审慎经营资产管理业务、未持续关注交易对…",
-          "source": "新浪财经",
-          "publishedAt": "2026-12-04T11:44:00.000Z",
-          "category": "金融",
-          "topic": "中国期货",
-          "sourceId": "futures-3",
-          "kind": "报道"
-        }
-      ]
+      "lastAttempt": "2026-12-06T08:51:34.991Z",
+      "lastSuccess": "2026-12-06T08:51:34.991Z",
+      "items": []
     },
     {
       "id": "us-politics",
       "name": "中新网 · 国际",
       "url": "https://www.chinanews.com.cn/rss/world.xml",
       "status": "ok",
-      "lastAttempt": "2026-12-06T08:15:55.038Z",
-      "lastSuccess": "2026-12-06T08:15:55.038Z",
+      "lastAttempt": "2026-12-06T08:51:34.991Z",
+      "lastSuccess": "2026-12-06T08:51:34.991Z",
       "items": [
         {
           "title": "中方：坚决反对美国伙同个别国家发表涉华人权错误言论",
@@ -956,9 +944,19 @@
       "name": "中新网 · 国内",
       "url": "https://www.chinanews.com.cn/rss/china.xml",
       "status": "ok",
-      "lastAttempt": "2026-12-06T08:15:55.038Z",
-      "lastSuccess": "2026-12-06T08:15:55.038Z",
+      "lastAttempt": "2026-12-06T08:51:34.991Z",
+      "lastSuccess": "2026-12-06T08:51:34.991Z",
       "items": [
+        {
+          "title": "学习·故事丨怎样写出好报道？习近平强调“深入”",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743703.shtml",
+          "summary": "2026年12月1日，中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖、长江韬奋奖颁奖会在京举行。中共中央总书记、…",
+          "publishedAt": "2026-12-06T08:26:15.000Z",
+          "category": "政治",
+          "topic": "中国",
+          "source": "中国新闻网",
+          "sourceId": "cn-politics"
+        },
         {
           "title": "公安部原党委委员、副部长孟庆丰接受审查调查",
           "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743726.shtml",
@@ -996,7 +994,7 @@
       "name": "AI HOT",
       "url": "https://aihot.news/",
       "status": "error",
-      "lastAttempt": "2026-12-06T08:15:55.038Z",
+      "lastAttempt": "2026-12-06T08:51:34.991Z",
       "lastSuccess": "2026-11-29T16:57:00.598Z",
       "items": [
         {
@@ -1016,6 +1014,17 @@
   ],
   "items": [
     {
+      "title": "福里斯特连续18个赛季为凯尔特人进球，追平队史纪录",
+      "url": "https://www.163.com/dy/article/LDFSSURJ0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-06T08:46:15.000Z",
+      "category": "体育",
+      "topic": "NBA",
+      "sourceId": "sports",
+      "summary": "据celticshorts报道，詹姆斯-福里斯特近期的进球意味着他已连续18个赛季为凯尔特人破门，这让他并列排在凯尔特…",
+      "number": 1
+    },
+    {
       "title": "Shams：库里预计将在下周二对阵鹈鹕的比赛中复出",
       "url": "https://www.163.com/dy/article/LDFC82N40514R9KQ.html",
       "source": "北青网-北京青年报 · 网易体育",
@@ -1024,7 +1033,7 @@
       "topic": "NBA",
       "sourceId": "sports",
       "summary": "北京时间12月6日，据ESPN记者Shams Charania报道，消息人士透露，勇士后卫斯蒂芬-库里因腹斜肌撕裂缺阵…",
-      "number": 1
+      "number": 2
     },
     {
       "title": "凯尔特人117-103残阵活塞晋级杯赛四强，塔图姆27+6+6，奥萨尔18+13+10",
@@ -1035,40 +1044,51 @@
       "topic": "NBA",
       "sourceId": "sports",
       "summary": "北京时间12月6日NBA NBA杯1/4决赛，底特律活塞对阵波士顿凯尔特人。上半场活塞最大领先10分，半场活塞59-5…",
-      "number": 2
-    },
-    {
-      "title": "BBC：金斯基谈从低谷到热刺主力门将",
-      "url": "https://www.163.com/dy/article/LDFQFJP40549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-06T08:04:00.000Z",
-      "category": "体育",
-      "topic": "英超",
-      "sourceId": "sports",
-      "summary": "据BBC Sport报道，金斯基第一次进入“战士模式”是在17岁。当时他还在捷克俱乐部布拉格杜克拉担任崭露头角的门将，…",
       "number": 3
     },
     {
-      "title": "人物志：阿森纳前锋哈弗茨，成立基金会帮助动物和人",
-      "url": "https://www.163.com/dy/article/LDFPTJL00549BAP0.html",
+      "title": "阿德耶米：巴萨是世界最佳，不惧怕曼城",
+      "url": "https://www.163.com/dy/article/LDFSSTK60549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-06T07:54:10.000Z",
+      "publishedAt": "2026-12-06T08:46:13.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "北京时间12月7日0点30分，英超第14轮，托特纳姆热刺在托特纳姆热刺球场迎战阿森纳。",
+      "summary": "据GOAL报道，巴塞罗那的阿德耶米在球队周六西甲4-1击败塞尔塔后，表达了对球队迎战曼城能力的信心，坚称巴萨不应惧怕任…",
       "number": 4
     },
     {
-      "title": "英媒：热刺北伦敦德比预计首发，麦迪逊回归",
-      "url": "https://www.163.com/dy/article/LDFP9D690549BAP0.html",
+      "title": "B费在2026年英超直接参与27球，同期依然领跑所有球员",
+      "url": "https://www.163.com/dy/article/LDFSSTJH0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-06T07:43:08.000Z",
+      "publishedAt": "2026-12-06T08:46:13.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "据英国媒体fbldn报道，这是该媒体预测德泽尔比将在周日北伦敦德比中派出的托特纳姆热刺阵容。",
+      "summary": "在本轮英超，曼联3-1击败考文垂。",
       "number": 5
+    },
+    {
+      "title": "主客表现：热刺主场四场不败，阿森纳客场平局偏多",
+      "url": "https://www.163.com/dy/article/LDFSSTI90549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-06T08:46:13.000Z",
+      "category": "体育",
+      "topic": "英超",
+      "sourceId": "sports",
+      "summary": "北京时间12月7日0点30分，英超将迎来托特纳姆热刺与阿森纳的较量。",
+      "number": 6
+    },
+    {
+      "title": "赛前声音：马竞主帅说缺巨星，中场李刚仁没觉得被冒犯",
+      "url": "https://www.163.com/dy/article/LDFSSSNQ0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-06T08:46:12.000Z",
+      "category": "体育",
+      "topic": "西甲",
+      "sourceId": "sports",
+      "summary": "北京时间12月7日4点，西甲第15轮，马德里竞技在大都会球场迎战皇家贝蒂斯。",
+      "number": 7
     },
     {
       "title": "特尔齐奇：主场对皇马是拿分好机会",
@@ -1079,7 +1099,7 @@
       "topic": "西甲",
       "sourceId": "sports",
       "summary": "据《世界体育报》报道，毕尔巴鄂竞技本赛季在圣马梅斯已经丢掉了不少分数。球队先后输给塞维利亚和西班牙人，又战平埃尔切和阿…",
-      "number": 6
+      "number": 8
     },
     {
       "title": "西甲综合：拉菲尼亚独中两元 巴萨大胜塞尔塔",
@@ -1090,18 +1110,7 @@
       "topic": "西甲",
       "sourceId": "sports",
       "summary": "新华社马德里12月5日电（谢宇智）2026-2027赛季西班牙足球甲级联赛第15轮5日继续进行。巴塞罗那队在诺坎普球场…",
-      "number": 7
-    },
-    {
-      "title": "世体：毕尔巴鄂竞技vs皇家马德里，一场非常“经典”的对决",
-      "url": "https://www.163.com/dy/article/LDFLL1O40549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-06T06:39:35.000Z",
-      "category": "体育",
-      "topic": "西甲",
-      "sourceId": "sports",
-      "summary": "据世界体育报报道，皇家马德里将在当地时间本周日下午16:15客场对阵毕尔巴鄂竞技，这是西甲又一场经典对决。",
-      "number": 8
+      "number": 9
     },
     {
       "title": "关键球员：斯图加特后卫米特尔施泰特，再踢就满250场德甲",
@@ -1112,7 +1121,7 @@
       "topic": "德甲",
       "sourceId": "sports",
       "summary": "北京时间12月7日0点30分，德甲第12轮，埃尔沃斯贝格在帝王椴树林体育场迎战斯图加特。",
-      "number": 9
+      "number": 10
     },
     {
       "title": "24sata Sport：克拉马里奇332场德甲，外籍球员第十",
@@ -1123,7 +1132,7 @@
       "topic": "德甲",
       "sourceId": "sports",
       "summary": "据克罗地亚媒体24sata Sport报道，克拉马里奇在德国书写历史！他以332次出场成为德甲出场次数第十多的外籍球员…",
-      "number": 10
+      "number": 11
     },
     {
       "title": "关键球员：多特蒙德中场费利克斯-恩梅加，包办上月联赛4球",
@@ -1134,7 +1143,29 @@
       "topic": "德甲",
       "sourceId": "sports",
       "summary": "北京时间12月6日22点30分，德甲第12轮，沙尔克04在费尔廷斯竞技场迎战多特蒙德。",
-      "number": 11
+      "number": 12
+    },
+    {
+      "title": "人物志：尤文图斯中场麦肯尼，母亲支持他去德国踢球",
+      "url": "https://www.163.com/dy/article/LDFSSUMO0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-06T08:46:15.000Z",
+      "category": "体育",
+      "topic": "意甲",
+      "sourceId": "sports",
+      "summary": "北京时间12月7日1点，意甲第14轮，尤文图斯在都灵安联球场迎战乌迪内斯。",
+      "number": 13
+    },
+    {
+      "title": "道格拉斯-路易斯意甲连续第二场替补待命",
+      "url": "https://www.163.com/dy/article/LDFRLGPD0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-06T08:24:42.000Z",
+      "category": "体育",
+      "topic": "意甲",
+      "sourceId": "sports",
+      "summary": "据天空体育报道，道格拉斯-路易斯将在意甲连续第二场比赛中替补待命。",
+      "number": 14
     },
     {
       "title": "意媒：AC米兰对阵帕尔马，阿莫林迎来黄金机会",
@@ -1145,29 +1176,7 @@
       "topic": "意甲",
       "sourceId": "sports",
       "summary": "据意大利媒体mnews报道，本周末已经结束的比赛结果为AC米兰送上了一次必须把握的机会。阿莫林的球队只要击败帕尔马，就…",
-      "number": 12
-    },
-    {
-      "title": "都体：阿莫林追分良机，AC米兰有望追平国际米兰",
-      "url": "https://www.163.com/dy/article/LDFQFL6G0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-06T08:04:02.000Z",
-      "category": "体育",
-      "topic": "意甲",
-      "sourceId": "sports",
-      "summary": "据《都灵体育报》报道，昨天在贝尼托-斯特里佩球场，阿尔维尼执教的弗罗西诺内给阿莫林执教的AC米兰送上了一次漂亮的助攻，…",
-      "number": 13
-    },
-    {
-      "title": "关键球员：AC米兰前锋普利希奇，连续3轮进球后上轮未进",
-      "url": "https://www.163.com/dy/article/LDFQFJTG0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-06T08:04:00.000Z",
-      "category": "体育",
-      "topic": "意甲",
-      "sourceId": "sports",
-      "summary": "北京时间12月7日3点45分，意甲第14轮，AC米兰在圣西罗球场迎战帕尔马。",
-      "number": 14
+      "number": 15
     },
     {
       "title": "关键球员：里昂中场托利索，法甲参与5球并列队内最多",
@@ -1178,7 +1187,7 @@
       "topic": "法甲",
       "sourceId": "sports",
       "summary": "北京时间12月6日22点，法甲第13轮，特鲁瓦在劳贝球场迎战里昂。",
-      "number": 15
+      "number": 16
     },
     {
       "title": "赛事年度表现：郑钦文第三力压大满贯冠军！",
@@ -1189,7 +1198,7 @@
       "topic": "网球",
       "sourceId": "sports",
       "summary": "对于大多数职业球员来说，2026赛季已经结束，中国球员中也仅有张帅等少数球员还在征战职业赛事，她在刚刚结束的WTA12…",
-      "number": 16
+      "number": 17
     },
     {
       "title": "名教头唱衰萨巴伦卡：27年排名可能继续下滑",
@@ -1200,7 +1209,7 @@
       "topic": "网球",
       "sourceId": "sports",
       "summary": "曾经横扫赛场、以摧枯拉朽之势连夺大满贯冠军，把世界第一牢牢攥在掌心的萨巴伦卡，在刚刚过去的赛季留下了一连串扼腕的遗憾。…",
-      "number": 17
+      "number": 18
     },
     {
       "title": "波兰WTA赛事对俄籍球员关门，网友评张帅出局：输球里程碑齐来",
@@ -1211,7 +1220,7 @@
       "topic": "网球",
       "sourceId": "sports",
       "summary": "俄罗斯球员以后想到波兰参赛以后会成为一件奢望的事情吗？从目前的最新消息来看，应该是！",
-      "number": 18
+      "number": 19
     },
     {
       "category": "金融",
@@ -1223,7 +1232,7 @@
       "source": "东方财富 · 界面新闻",
       "kind": "报道",
       "sourceId": "eastmoney-us-stock",
-      "number": 19
+      "number": 20
     },
     {
       "title": "美国监管机构驳回涉及220万辆特斯拉汽车的召回申请，认为异常加速更可能源于驾驶员操作失误",
@@ -1235,7 +1244,7 @@
       "topic": "美股",
       "sourceId": "us-stock",
       "kind": "报道",
-      "number": 20
+      "number": 21
     },
     {
       "title": "马斯克回应英伟达GPU租赁价格下跌：大型算力集群供不应求，租赁价格正显著上涨",
@@ -1247,7 +1256,7 @@
       "topic": "美股",
       "sourceId": "us-stock",
       "kind": "报道",
-      "number": 21
+      "number": 22
     },
     {
       "category": "金融",
@@ -1259,7 +1268,7 @@
       "source": "东方财富 · 中国商报",
       "kind": "报道",
       "sourceId": "eastmoney-us-stock",
-      "number": 22
+      "number": 23
     },
     {
       "category": "金融",
@@ -1271,7 +1280,7 @@
       "source": "东方财富 · 财联社",
       "kind": "报道",
       "sourceId": "eastmoney-us-stock",
-      "number": 23
+      "number": 24
     },
     {
       "title": "特斯拉与英特尔磋商AI芯片代工，作为Terafab项目应急方案",
@@ -1283,7 +1292,31 @@
       "topic": "美股",
       "sourceId": "us-stock",
       "kind": "报道",
-      "number": 24
+      "number": 25
+    },
+    {
+      "category": "金融",
+      "topic": "A股",
+      "title": "中原策略：上证指数继续震荡的可能性较大 结构再平衡为核心特征",
+      "summary": "周五（12月04日）A股市场高开低走、宽幅震荡整理，早盘股指高开后震荡回落，盘中沪指在3607点附近获得支撑，随后股指…",
+      "url": "https://finance.eastmoney.com/a/202612063948536995.html",
+      "publishedAt": "2026-12-06T08:37:00.000Z",
+      "source": "东方财富 · 中原证券",
+      "kind": "观点",
+      "sourceId": "eastmoney-cn-stock",
+      "number": 26
+    },
+    {
+      "category": "金融",
+      "topic": "A股",
+      "title": "申万宏源：A股向下有支撑 重申中期重视小微盘和主题投资",
+      "summary": "一、反弹能“步步为营”的基础：海外算力链长期性价比出清，当前位置有成为中期底部的基础。稳定资本市场预期政策发力，排除流…",
+      "url": "https://finance.eastmoney.com/a/202612063948536135.html",
+      "publishedAt": "2026-12-06T08:18:00.000Z",
+      "source": "东方财富 · 申万宏源",
+      "kind": "报道",
+      "sourceId": "eastmoney-cn-stock",
+      "number": 27
     },
     {
       "category": "金融",
@@ -1295,7 +1328,7 @@
       "source": "东方财富 · 方正证券",
       "kind": "观点",
       "sourceId": "eastmoney-cn-stock",
-      "number": 25
+      "number": 28
     },
     {
       "category": "金融",
@@ -1307,7 +1340,7 @@
       "source": "东方财富 · 财联社",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
-      "number": 26
+      "number": 29
     },
     {
       "category": "金融",
@@ -1319,7 +1352,7 @@
       "source": "东方财富 · 深圳商报·读创",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
-      "number": 27
+      "number": 30
     },
     {
       "category": "金融",
@@ -1331,31 +1364,7 @@
       "source": "东方财富 · 中国基金报",
       "kind": "观点",
       "sourceId": "eastmoney-cn-stock",
-      "number": 28
-    },
-    {
-      "category": "金融",
-      "topic": "A股",
-      "title": "领益智造参与设立长光创投基金 布局半导体材料、光通信、芯片制造等领域",
-      "summary": "上证报中国证券网讯 领益智造12月4日晚间公告，公司近日与长春长兴创业投资有限公司、长春市股权投资基金管理有限公司、长…",
-      "url": "https://finance.eastmoney.com/a/202612063948526675.html",
-      "publishedAt": "2026-12-06T07:41:00.000Z",
-      "source": "东方财富 · 上海证券报·中国证券网",
-      "kind": "报道",
-      "sourceId": "eastmoney-cn-stock",
-      "number": 29
-    },
-    {
-      "category": "金融",
-      "topic": "A股",
-      "title": "交通银行：2026年半年度A股每股派现0.168元",
-      "summary": "交通银行(601328.SH)公告称，公司实施2026年半年度A股分红派息，以总股本883.64亿股为基数，每股派发现…",
-      "url": "https://finance.eastmoney.com/a/202612063948524940.html",
-      "publishedAt": "2026-12-06T07:36:00.000Z",
-      "source": "东方财富 · 财联社",
-      "kind": "报道",
-      "sourceId": "eastmoney-cn-stock",
-      "number": 30
+      "number": 31
     },
     {
       "category": "金融",
@@ -1367,7 +1376,7 @@
       "source": "东方财富 · 期货日报",
       "kind": "报道",
       "sourceId": "eastmoney-futures",
-      "number": 31
+      "number": 32
     },
     {
       "category": "金融",
@@ -1379,18 +1388,6 @@
       "source": "东方财富 · 期货日报",
       "kind": "观点",
       "sourceId": "eastmoney-futures",
-      "number": 32
-    },
-    {
-      "title": "宏源期货被警示：未能审慎经营资产管理业务、未持续关注交易对手资信状况",
-      "url": "https://finance.sina.com.cn/china/2026-12-04/doc-inkayqim5132535.shtml",
-      "summary": "（来源：财菁在线）12月4日，根据中国证监会北京监管局发布的决定，宏源期货因未能审慎经营资产管理业务、未持续关注交易对…",
-      "source": "新浪财经",
-      "publishedAt": "2026-12-04T11:44:00.000Z",
-      "category": "金融",
-      "topic": "中国期货",
-      "sourceId": "futures-3",
-      "kind": "报道",
       "number": 33
     },
     {
@@ -1532,6 +1529,17 @@
       "number": 45
     },
     {
+      "title": "学习·故事丨怎样写出好报道？习近平强调“深入”",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743703.shtml",
+      "summary": "2026年12月1日，中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖、长江韬奋奖颁奖会在京举行。中共中央总书记、…",
+      "publishedAt": "2026-12-06T08:26:15.000Z",
+      "category": "政治",
+      "topic": "中国",
+      "source": "中国新闻网",
+      "sourceId": "cn-politics",
+      "number": 46
+    },
+    {
       "title": "公安部原党委委员、副部长孟庆丰接受审查调查",
       "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743726.shtml",
       "summary": "中新网12月6日电 据中央纪委国家监委网站消息，公安部原党委委员、副部长孟庆丰涉嫌严重违纪违法，目前正接受中央纪委国家…",
@@ -1540,7 +1548,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 46
+      "number": 47
     },
     {
       "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈",
@@ -1551,7 +1559,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 47
+      "number": 48
     },
     {
       "title": "习近平总书记同文艺工作者的故事",
@@ -1562,7 +1570,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 48
+      "number": 49
     },
     {
       "category": "AI",
@@ -1575,7 +1583,7 @@
       "reportDate": "2026-11-29",
       "timeLabel": "日报生成",
       "sourceId": "aihot",
-      "number": 49
+      "number": 50
     }
   ]
 }
