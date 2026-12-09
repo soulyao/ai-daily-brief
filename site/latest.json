@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-09T12:01:29.196Z",
+  "collectedAt": "2026-12-09T12:45:47.967Z",
   "topics": {
     "时事": [
       "百度热搜"
@@ -38,7 +38,7 @@
       "name": "百度热搜 · 时事",
       "url": "https://top.baidu.com/board?tab=realtime",
       "status": "error",
-      "lastAttempt": "2026-12-09T12:01:29.196Z",
+      "lastAttempt": "2026-12-09T12:45:47.967Z",
       "lastSuccess": "2026-11-26T00:22:36.390Z",
       "items": [
         {
@@ -120,8 +120,8 @@
       "name": "网易体育（署名媒体）",
       "url": "https://sports.163.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-09T12:01:29.196Z",
-      "lastSuccess": "2026-12-09T12:01:29.196Z",
+      "lastAttempt": "2026-12-09T12:45:47.967Z",
+      "lastSuccess": "2026-12-09T12:45:47.967Z",
       "items": [
         {
           "title": "NBA杯决赛后仅休一天战快船 米奇调侃：只能求卢指导手下留情",
@@ -157,36 +157,36 @@
           "number": 3
         },
         {
-          "title": "DO：格雷泽心理承受能力很强，要等新球场建成后才会出售曼联",
-          "url": "https://www.163.com/dy/article/LDNTS4350549BAP0.html",
+          "title": "乔-哈特：阿森纳本赛季失去了令人畏惧的气场",
+          "url": "https://www.163.com/dy/article/LDO0R9SD0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-09T11:37:11.000Z",
+          "publishedAt": "2026-12-09T12:29:10.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "知名记者大卫-奥恩斯坦透露了曼联潜在收购案的最新进展，并谈到了格雷泽家族可能出售俱乐部的时间表。",
+          "summary": "据BBC报道，前曼城门将乔-哈特在BBC广播5台的《Monday Night Club》节目中表示，卫冕英超冠军阿森纳…",
           "number": 4
         },
         {
-          "title": "英媒独家：利物浦愿明夏放马马尔达什维利，前提是阿利松续约",
-          "url": "https://www.163.com/dy/article/LDNT7SP00549BAP0.html",
+          "title": "人物志：效力利物浦超过11年，乔-戈麦斯迎欧冠50场里程碑",
+          "url": "https://www.163.com/dy/article/LDO09AKT0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-09T11:26:08.000Z",
+          "publishedAt": "2026-12-09T12:19:21.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "据Football Insider独家报道，如果阿利松完成续约，利物浦可能会在明年夏天放门将马马尔达什维利加盟诺丁汉森…",
+          "summary": "北京时间12月10日凌晨，利物浦将在安菲尔德迎战波尔图。如果能够在本场比赛中获得出场机会，乔-戈麦斯就将迎来个人欧冠生…",
           "number": 5
         },
         {
-          "title": "查瓦里亚：亨德森总是第一个到训练场，切尔西是伦敦最大的俱乐部",
-          "url": "https://www.163.com/dy/article/LDNSLK530549BAP0.html",
+          "title": "伊劳拉：赛程密集没空消沉，欧冠和英超都得一场场拼下去",
+          "url": "https://www.163.com/dy/article/LDO099QQ0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-09T11:16:10.000Z",
+          "publishedAt": "2026-12-09T12:19:20.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "据切尔西官方媒体cfc报道，查瓦里亚成为下一位回答关于队友快问快答的切尔西球员。这位西班牙球员在周末战胜利物浦的比赛中…",
+          "summary": "北京时间12月10日凌晨4时，利物浦将在安菲尔德球场迎战波尔图，这是球队本赛季欧冠联赛阶段的第6场比赛。赛前，利物浦主…",
           "number": 6
         },
         {
@@ -223,6 +223,28 @@
           "number": 9
         },
         {
+          "title": "爆冷赢拜仁，布拉格斯拉维亚终结欧冠24场不胜",
+          "url": "https://www.163.com/dy/article/LDO097RR0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-09T12:19:18.000Z",
+          "category": "体育",
+          "topic": "德甲",
+          "sourceId": "sports",
+          "summary": "北京时间12月9日早晨结束的一场欧冠联赛阶段第6轮比赛，拜仁慕尼黑主场3-5不敌捷克球队布拉格斯拉维亚。",
+          "number": 10
+        },
+        {
+          "title": "迎来突破，客场胜拜仁是布拉格斯拉维亚主帅执教生涯欧冠首胜",
+          "url": "https://www.163.com/dy/article/LDO0995O0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-09T12:19:20.000Z",
+          "category": "体育",
+          "topic": "德甲",
+          "sourceId": "sports",
+          "summary": "北京时间12月9日早晨结束的一场欧冠联赛阶段第6轮比赛，布拉格斯拉维亚客场5-3战胜拜仁慕尼黑。",
+          "number": 11
+        },
+        {
           "title": "埃塔：梦想和贝克汉姆同队踢球，曾以为能踢德甲",
           "url": "https://www.163.com/dy/article/LDNSLKJK0549BAP0.html",
           "source": "懂球帝 · 网易体育",
@@ -231,29 +253,29 @@
           "topic": "德甲",
           "sourceId": "sports",
           "summary": "据《图片报》报道，柏林联合女教练埃塔在戈森斯的播客节目《你好吗？和戈森斯一起》中罕见地敞开心扉，谈到了自己与足球结缘的…",
-          "number": 10
-        },
-        {
-          "title": "土媒：奥斯梅恩现身沃尔夫斯堡与拜仁转会无关",
-          "url": "https://www.163.com/dy/article/LDNSLK8M0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-09T11:16:10.000Z",
-          "category": "体育",
-          "topic": "德甲",
-          "sourceId": "sports",
-          "summary": "据尼日利亚媒体Daily Post Nigeria报道，土耳其足球评论员埃尔辛-杜岑否认了有关奥斯梅恩可能在1月转会窗…",
-          "number": 11
-        },
-        {
-          "title": "拜仁12月9日晚报：我们会创造新的历史……但不是好的那种",
-          "url": "https://www.163.com/dy/article/LDNS1KUD0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-09T11:05:15.000Z",
-          "category": "体育",
-          "topic": "德甲",
-          "sourceId": "sports",
-          "summary": "【过去24小时 Top 10 快讯】",
           "number": 12
+        },
+        {
+          "title": "特雷索尔迪：踢意甲一直是我的梦想，但我觉得离实现还很远",
+          "url": "https://www.163.com/dy/article/LDO0R9NU0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-09T12:29:10.000Z",
+          "category": "体育",
+          "topic": "意甲",
+          "sourceId": "sports",
+          "summary": "北京时间12月9日，欧冠联赛阶段第6轮，布鲁日客场1-2不敌那不勒斯。特雷索尔迪第36分钟打进个人本赛季欧冠第6球，为…",
+          "number": 13
+        },
+        {
+          "title": "意甲官方：门迪、法比安停赛两场，鲍伊、德勒-巴希鲁停一场",
+          "url": "https://www.163.com/dy/article/LDO09A1A0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-09T12:19:21.000Z",
+          "category": "体育",
+          "topic": "意甲",
+          "sourceId": "sports",
+          "summary": "据《米兰体育报》报道，意大利体育法庭公布了意甲第14轮比赛后的纪律处罚决定，涉及第15轮的停赛名单。",
+          "number": 14
         },
         {
           "title": "塞尔吉尼奥：米兰必须被视为意甲夺冠热门之一",
@@ -264,29 +286,18 @@
           "topic": "意甲",
           "sourceId": "sports",
           "summary": "AC米兰名宿塞尔吉尼奥接受《米兰体育报》采访，谈到了意甲冠军的争夺。",
-          "number": 13
-        },
-        {
-          "title": "那不勒斯12月9日晚报：引援瞄准巴尔科，霍伊伦欧冠总进球达10",
-          "url": "https://www.163.com/dy/article/LDNS1MLV0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-09T11:05:17.000Z",
-          "category": "体育",
-          "topic": "意甲",
-          "sourceId": "sports",
-          "summary": "【过去24小时 Top 10 快讯】",
-          "number": 14
-        },
-        {
-          "title": "意媒：那不勒斯暂无会谈计划，阿莱格里至少带队到战米兰",
-          "url": "https://www.163.com/dy/article/LDNPK2TH0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-09T10:22:54.000Z",
-          "category": "体育",
-          "topic": "意甲",
-          "sourceId": "sports",
-          "summary": "据TMW报道，那不勒斯没有安排任何讨论阿莱格里在球队帅位未来的会谈。这一消息来自那不勒斯俱乐部方面，是在欧冠2-1击败…",
           "number": 15
+        },
+        {
+          "title": "Foot Mercato：两支法甲球队关注奥巴梅扬",
+          "url": "https://www.163.com/dy/article/LDO09ABT0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-09T12:19:21.000Z",
+          "category": "体育",
+          "topic": "法甲",
+          "sourceId": "sports",
+          "summary": "据Foot Mercato报道，两支法甲球队正在密切关注拉科鲁尼亚前锋奥巴梅扬的表现，这两家俱乐部的身份尚未透露。",
+          "number": 16
         },
         {
           "title": "人物志：曾在法甲郁郁不得志，吉拉西如何成为欧冠金靴？",
@@ -297,7 +308,7 @@
           "topic": "法甲",
           "sourceId": "sports",
           "summary": "本轮欧冠，多特蒙德将在主场迎战国际米兰。对于蓝黑军团的后卫们来说，吉拉西无疑是一名需要重点提防的球员。",
-          "number": 16
+          "number": 17
         },
         {
           "title": "巴黎12月9日晚报：包揽法甲德转身价前11",
@@ -308,7 +319,7 @@
           "topic": "法甲",
           "sourceId": "sports",
           "summary": "【过去24小时 Top 10 快讯】",
-          "number": 17
+          "number": 18
         },
         {
           "title": "中国八将入围澳网正赛，德约受刺激力拼25冠，郑钦文首战布里斯班",
@@ -319,7 +330,7 @@
           "topic": "网球",
           "sourceId": "sports",
           "summary": "每天三分钟，知晓天下网球事。球迷朋友大家好，今天是2026年12月9日星期三，欢迎收听收看由《网球之家》为您提供的资讯…",
-          "number": 18
+          "number": 19
         },
         {
           "title": "郑钦文报名布里斯班网友担心未战先退，记者采访费德勒被限制话题",
@@ -330,7 +341,7 @@
           "topic": "网球",
           "sourceId": "sports",
           "summary": "就在昨天，2027年布里斯班正赛名单公布，郑钦文以11号种子身份出现在正赛名单之内，而这也将是她新赛季的首秀。值得一提…",
-          "number": 19
+          "number": 20
         },
         {
           "title": "纳达尔直言德约无缘25冠，时代终有落幕时",
@@ -341,7 +352,7 @@
           "topic": "网球",
           "sourceId": "sports",
           "summary": "三巨头相爱相杀二十余年，费德勒温柔退场、纳达尔功成身退，唯有德约科维奇以近四十岁的高龄，依旧坚守在职业赛场之巅，手握2…",
-          "number": 20
+          "number": 21
         }
       ]
     },
@@ -350,8 +361,8 @@
       "name": "东方财富 · 美股",
       "url": "https://stock.eastmoney.com/america.html",
       "status": "ok",
-      "lastAttempt": "2026-12-09T12:01:29.196Z",
-      "lastSuccess": "2026-12-09T12:01:29.196Z",
+      "lastAttempt": "2026-12-09T12:45:47.967Z",
+      "lastSuccess": "2026-12-09T12:45:47.967Z",
       "items": [
         {
           "category": "金融",
@@ -361,6 +372,17 @@
           "url": "https://finance.eastmoney.com/a/202612093951158615.html",
           "publishedAt": "2026-12-09T08:50:00.000Z",
           "source": "东方财富 · 东方财富研究中心",
+          "kind": "报道",
+          "sourceId": "eastmoney-us-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "美股",
+          "title": "美股前瞻：三大股指期货齐跌 美联储利率决议今夜重磅来袭",
+          "summary": "周三盘前，三大股指期货齐跌，欧洲主要指数普遍上涨。截至发稿，纳斯达克100指数期货跌1.03%，道指期货跌0.47%，…",
+          "url": "https://finance.eastmoney.com/a/202612093951343688.html",
+          "publishedAt": "2026-12-09T12:17:00.000Z",
+          "source": "东方财富 · 东方财富(国际)",
           "kind": "报道",
           "sourceId": "eastmoney-us-stock"
         },
@@ -400,32 +422,21 @@
         {
           "category": "金融",
           "topic": "美股",
-          "title": "英伟达的担保尚未落实 英国AI公司放弃16.5亿美元收购计划",
-          "summary": "英国AI数据中心运营商Nscale已放弃以16.5亿美元收购软件公司Anyscale的计划，双方将改为合作，拟于本周晚…",
-          "url": "https://finance.eastmoney.com/a/202612093951289885.html",
-          "publishedAt": "2026-12-09T11:33:00.000Z",
-          "source": "东方财富 · 财联社",
+          "title": "最后期限到来，英伟达能否补交财报？",
+          "summary": "当地时间12月9日是英伟达补交季度报告（10-Q）的最后期限。此前，公司在12月4日提交延期申报通知，承认财务报告内部…",
+          "url": "https://finance.eastmoney.com/a/202612093951348029.html",
+          "publishedAt": "2026-12-09T12:22:00.000Z",
+          "source": "东方财富 · 国际金融报",
           "kind": "报道",
           "sourceId": "eastmoney-us-stock"
         },
         {
           "category": "金融",
           "topic": "美股",
-          "title": "美股科技芯片股盘前普跌，闪迪跌超5%，特斯拉跌超2%，热门中概股逆势走高",
-          "summary": "12月9日，21财经雷达数据显示，美股三大股指期货集体下跌，截至北京时间18:10，纳指期货跌超1%，标普期货跌0.6…",
-          "url": "https://finance.eastmoney.com/a/202612093951261910.html",
-          "publishedAt": "2026-12-09T11:00:00.000Z",
-          "source": "东方财富 · 21世纪经济报道",
-          "kind": "报道",
-          "sourceId": "eastmoney-us-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "美股",
-          "title": "摩根士丹利将甲骨文目标价从210美元下调至180美元",
-          "summary": "摩根士丹利将甲骨文（ORCL.N）目标价从210美元下调至180美元。",
-          "url": "https://finance.eastmoney.com/a/202612093951253137.html",
-          "publishedAt": "2026-12-09T10:37:00.000Z",
+          "title": "Truist证券对甲骨文启动覆盖研究",
+          "summary": "Truist证券对甲骨文启动覆盖研究，给予买入评级，目标价150美元。",
+          "url": "https://finance.eastmoney.com/a/202612093951329881.html",
+          "publishedAt": "2026-12-09T12:07:00.000Z",
           "source": "东方财富 · 财联社",
           "kind": "报道",
           "sourceId": "eastmoney-us-stock"
@@ -437,8 +448,8 @@
       "name": "东方财富 · A股",
       "url": "https://stock.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-09T12:01:29.196Z",
-      "lastSuccess": "2026-12-09T12:01:29.196Z",
+      "lastAttempt": "2026-12-09T12:45:47.967Z",
+      "lastSuccess": "2026-12-09T12:45:47.967Z",
       "items": [
         {
           "category": "金融",
@@ -575,21 +586,10 @@
         {
           "category": "金融",
           "topic": "A股",
-          "title": "富淼科技：向特定对象发行A股申请获上交所受理",
-          "summary": "富淼科技(688350.SH)公告称，公司于2026年12月9日收到上交所出具的受理通知，其2026年度向特定对象发行…",
-          "url": "https://finance.eastmoney.com/a/202612093951304440.html",
-          "publishedAt": "2026-12-09T11:54:00.000Z",
-          "source": "东方财富 · 财联社",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "科林电气：财务负责人增持3.79万股公司股份",
-          "summary": "上证报中国证券网讯（记者潘建樑）科林电气晚间公告，公司财务负责人吴象松基于对公司未来发展前景的坚定信心与价值认同，于2…",
-          "url": "https://finance.eastmoney.com/a/202612093951305028.html",
-          "publishedAt": "2026-12-09T11:53:00.000Z",
+          "title": "淮北矿业：控股股东拟斥资1亿至2亿元增持公司股份",
+          "summary": "上证报中国证券网讯（记者 潘建樑）淮北矿业晚间公告，公司控股股东淮北矿业集团拟通过上海证券交易所系统以集中竞价方式增持…",
+          "url": "https://finance.eastmoney.com/a/202612093951346728.html",
+          "publishedAt": "2026-12-09T12:36:00.000Z",
           "source": "东方财富 · 上海证券报·中国证券网",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
@@ -597,11 +597,11 @@
         {
           "category": "金融",
           "topic": "A股",
-          "title": "华新精科：董事长提议公司斥资2500万至5000万元回购股份",
-          "summary": "上证报中国证券网讯（记者潘建樑）华新精科晚间公告，公司于2026年12月9日收到公司实际控制人之一、董事长郭正平出具的…",
-          "url": "https://finance.eastmoney.com/a/202612093951304837.html",
-          "publishedAt": "2026-12-09T11:53:00.000Z",
-          "source": "东方财富 · 上海证券报·中国证券网",
+          "title": "宁德时代：产能利用率保持在较高水平",
+          "summary": "宁德时代12月9日在互动平台表示，公司产能利用率保持在较高水平。",
+          "url": "https://finance.eastmoney.com/a/202612093951345018.html",
+          "publishedAt": "2026-12-09T12:33:00.000Z",
+          "source": "东方财富 · 人民财讯",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
         }
@@ -612,8 +612,8 @@
       "name": "东方财富 · 中国期货",
       "url": "https://futures.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-09T12:01:29.196Z",
-      "lastSuccess": "2026-12-09T12:01:29.196Z",
+      "lastAttempt": "2026-12-09T12:45:47.967Z",
+      "lastSuccess": "2026-12-09T12:45:47.967Z",
       "items": [
         {
           "category": "金融",
@@ -633,8 +633,8 @@
       "name": "东方财富 · 宏观财经",
       "url": "https://finance.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-09T12:01:29.196Z",
-      "lastSuccess": "2026-12-09T12:01:29.196Z",
+      "lastAttempt": "2026-12-09T12:45:47.967Z",
+      "lastSuccess": "2026-12-09T12:45:47.967Z",
       "items": [
         {
           "category": "金融",
@@ -666,17 +666,6 @@
           "url": "https://finance.eastmoney.com/a/202612093951272886.html",
           "publishedAt": "2026-12-09T10:02:00.000Z",
           "source": "东方财富 · 澎湃新闻",
-          "kind": "报道",
-          "sourceId": "eastmoney-macro"
-        },
-        {
-          "category": "金融",
-          "topic": "宏观财经",
-          "title": "美联储加息几成定局 焦点转向三大问题",
-          "summary": "新华财经北京12月9日电（王姝睿）市场普遍预期，美联储将在2026年最后一次政策会议上加息25个基点。分析人士表示，决…",
-          "url": "https://finance.eastmoney.com/a/202612093951273217.html",
-          "publishedAt": "2026-12-09T10:59:00.000Z",
-          "source": "东方财富 · 新华财经",
           "kind": "报道",
           "sourceId": "eastmoney-macro"
         },
@@ -731,8 +720,8 @@
       "name": "新浪财经 · 美股",
       "url": "https://finance.sina.com.cn/stock/usstock/",
       "status": "ok",
-      "lastAttempt": "2026-12-09T12:01:29.196Z",
-      "lastSuccess": "2026-12-09T12:01:29.196Z",
+      "lastAttempt": "2026-12-09T12:45:47.967Z",
+      "lastSuccess": "2026-12-09T12:45:47.967Z",
       "items": [
         {
           "title": "等待美联储利率决议，美债收益率小幅走低",
@@ -788,28 +777,6 @@
           "topic": "美股",
           "sourceId": "us-stock",
           "kind": "报道"
-        },
-        {
-          "title": "亚马逊在得州奥斯汀测试四足配送机器人，探索末端配送自动化",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcppki2691829.shtml",
-          "summary": "亚马逊正在对四足配送机器人进行“小规模实地测试”，以探索实现“最后一公里”配送部分环节自动化的方法。 亚马逊周一晚间在…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-09T07:36:06.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "微软总裁警告：AI智能体正使用人类无法理解的“神经语言”进行交流",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcppki2688190.shtml",
-          "summary": "微软总裁兼副董事长布拉德·史密斯在一篇博客文章中警告称，人工智能正在“逐渐脱离人类控制”。AI智能体已经开始使用一种被…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-09T07:33:20.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
         }
       ]
     },
@@ -818,15 +785,70 @@
       "name": "新浪财经 · A股",
       "url": "https://finance.sina.com.cn/stock/",
       "status": "ok",
-      "lastAttempt": "2026-12-09T12:01:29.196Z",
-      "lastSuccess": "2026-12-09T12:01:29.196Z",
+      "lastAttempt": "2026-12-09T12:45:47.967Z",
+      "lastSuccess": "2026-12-09T12:45:47.967Z",
       "items": [
+        {
+          "title": "一个大涨、一个跌停：*ST九鼎、*ST瑞茂同晚提示风险，退市警报都在响",
+          "url": "https://finance.sina.com.cn/roll/2026-12-09/doc-inkcpxyz6286075.shtml",
+          "summary": "每经记者|张益铭每经编辑|文多 12月9日盘后，*ST九鼎（SH600053，股价6.92元）与*ST瑞茂（SH600…",
+          "source": "每日经济新闻 · 新浪财经",
+          "publishedAt": "2026-12-09T12:33:51.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "量子科技牛股紧急提示，股价9日涨超100%",
+          "url": "https://finance.sina.com.cn/wm/2026-12-09/doc-inkcpxzf0049350.shtml",
+          "summary": "记者丨池伟嘉 据21财经雷达，12月9日，沪深两市三大指数全天呈现震荡走弱走势。截至收盘，上证指数报3635.07点，…",
+          "source": "21世纪经济报道 · 新浪财经",
+          "publishedAt": "2026-12-09T12:22:01.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "Lululemon关停鞋类业务、下调业绩指引，假日季销售疲软",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcpxzc3982901.shtml",
+          "summary": "公司预计本季度（第四季度）销售额最高下滑 17%Lululemon Athletica 计划退出鞋履业务，2027 年…",
+          "source": "环球市场播报 · 新浪财经",
+          "publishedAt": "2026-12-09T12:17:43.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "负债超3400亿元，中国最大房地产企业重整案，进入表决倒计时",
+          "url": "https://finance.sina.com.cn/stock/s/2026-12-09/doc-inkcpxzf0040583.shtml",
+          "summary": "记者|陈梦妤 编辑|程鹏魏文艺杜波 易启江校对|梁露月 12月8日晚间，*ST华幸（即华夏幸福，SH600340，股价…",
+          "source": "每日经济新闻 · 新浪财经",
+          "publishedAt": "2026-12-09T12:12:31.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
         {
           "title": "Spotify裁员5%，2027年或将进一步缩减人员",
           "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcpxzh6799714.shtml",
           "summary": "核心要点Spotify 计划裁员 5%，以此简化、重组公司运营模式。这家音乐流媒体企业称，行业正经历 “自盗版盛行、向…",
           "source": "环球市场播报 · 新浪财经",
           "publishedAt": "2026-12-09T11:52:28.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "沈阳化工拟聘任立信为审计机构",
+          "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-09/doc-inkcpxzc3964651.shtml",
+          "summary": "沈阳化工（000698）发布公告，公司于12月9日召开董事会，拟聘任立信为审计机构。2026年前三季度，沈阳化工实现收…",
+          "source": "新浪财经",
+          "publishedAt": "2026-12-09T11:51:04.000Z",
           "category": "金融",
           "topic": "A股",
           "sourceId": "cn-stock",
@@ -855,6 +877,50 @@
           "kind": "报道"
         },
         {
+          "title": "粤海饲料：12月9日公司首次回购股份712500股",
+          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-09/doc-inkcpxzh6807850.shtml",
+          "summary": "证券日报网讯12月9日，粤海饲料发布公告称，2026年12月9日，公司首次通过股份回购专用证券账户以集中竞价交易方式回…",
+          "source": "证券日报 · 新浪财经",
+          "publishedAt": "2026-12-09T11:10:00.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "一品红：12月8日公司首次回购股份463200股",
+          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-09/doc-inkcpttk6926297.shtml",
+          "summary": "证券日报网讯12月9日，一品红发布公告称，2026年12月8日，公司通过回购专用证券账户以集中竞价交易方式首次回购公司…",
+          "source": "证券日报 · 新浪财经",
+          "publishedAt": "2026-12-09T11:10:00.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "泸州老窖：控股股东拟以5000万元至1亿元增持公司股票",
+          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-09/doc-inkcpttc6381544.shtml",
+          "summary": "证券日报网讯12月9日，泸州老窖发布公告称，公司控股股东泸州老窖集团有限责任公司计划自本公告披露之日起6个月内，以增持…",
+          "source": "证券日报 · 新浪财经",
+          "publishedAt": "2026-12-09T11:03:00.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "复星医药：截至12月8日公司累计回购股份3032.4084万股A股",
+          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-09/doc-inkcptti0150060.shtml",
+          "summary": "证券日报网讯12月9日，复星医药发布公告称，截至2026年12月8日收市，基于已实施完毕的2024年、2025年A股回…",
+          "source": "证券日报 · 新浪财经",
+          "publishedAt": "2026-12-09T11:02:00.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
           "title": "股价回落至上轮增持成本后，铜峰电子控股股东又要增持，金额最高达当前市值6.5%",
           "url": "https://finance.sina.com.cn/roll/2026-12-09/doc-inkcpttc6358537.shtml",
           "summary": "每经记者|闫峰峰每经编辑|吴永久 铜峰电子控股股东中旭产投抛出第二轮增持计划，未来12个月拟斥资1.5亿元—3亿元增持…",
@@ -875,116 +941,6 @@
           "topic": "A股",
           "sourceId": "cn-stock",
           "kind": "报道"
-        },
-        {
-          "title": "视频|方奕：三大长期有利条件筑底，2027年A股或无限风光在险峰",
-          "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-09/doc-inkcpttc6349616.shtml",
-          "summary": "12月8日，新浪财经2026分析师大会暨第八届金麒麟最佳分析师盛典隆重召开。专家学者、公私募掌舵人、上市公司董事长、顶…",
-          "source": "新浪基金 · 新浪财经",
-          "publishedAt": "2026-12-09T10:51:07.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "北汽福田：新能源与出口拉动结构向上、质量体系支撑出海纵深",
-          "url": "https://finance.sina.com.cn/stock/enterprise/cn/2026-12-09/doc-inkcpttf4048373.shtml",
-          "summary": "近日，北汽福田（福田汽车，股票代码：600166）披露多项经营及市场进展。一是产销结构继续改善，前11个月新能源汽车销…",
-          "source": "新浪财经",
-          "publishedAt": "2026-12-09T10:39:48.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "梅尔罗斯工业收到安宏资本114.4亿美元收购要约",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcptti0104988.shtml",
-          "summary": "受该消息刺激，公司股价大涨 22%梅尔罗斯工业表示，收到私募机构安宏资本牵头财团的收购要约。 内容摘要 梅尔罗斯工业收…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-09T10:31:15.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "耐克森斥资44亿美元收购线缆厂商Viakable，股价大跌18%",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcptti0103347.shtml",
-          "summary": "该股在欧洲午盘交易时段成为斯托克 600 指数跌幅最大成分股北美电力线缆需求持续增长，耐克森借此扩张当地业务版图。 内…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-09T10:29:15.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "这16家公司股价将大涨超50%？机构喊话看多A股！",
-          "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-09/doc-inkcpttc6335330.shtml",
-          "summary": "来源：证券市场周刊杂志市场号 文 |尚扬 从超5000只个股收涨，到逾4000只个股下跌，前后两日市场热情的急转直下，…",
-          "source": "市场资讯 · 新浪财经",
-          "publishedAt": "2026-12-09T10:24:10.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "利好！600382，回购股份拟变更为注销！多家A股公司宣布",
-          "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-09/doc-inkcptsk5540594.shtml",
-          "summary": "多家A股公司变更回购用途为注销。 近期，A股上市公司持续发力回购的同时，不少公司进一步调整回购安排：把原先计划用于股权…",
-          "source": "新浪财经",
-          "publishedAt": "2026-12-09T10:08:11.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "视频|徐书楠：量化机构全球化或成必由之路，海外市场有望拓宽策略空间",
-          "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-09/doc-inkcpttc6316083.shtml",
-          "summary": "12月8日，新浪财经2026分析师大会暨第八届金麒麟最佳分析师盛典隆重召开。专家学者、公私募掌舵人、上市公司董事长等重…",
-          "source": "新浪基金 · 新浪财经",
-          "publishedAt": "2026-12-09T10:08:07.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "观点"
-        },
-        {
-          "title": "君正股份加速拓展利基市场 前三季度营收同比增长106.66%",
-          "url": "https://finance.sina.com.cn/stock/observe/2026-12-09/doc-inkcptsn2310536.shtml",
-          "summary": "出品：新浪财经上市公司研究院 作者：杳 2026年前三季度，君正股份实现营业收入71.02亿元，同比增长106.66%…",
-          "source": "新浪证券 · 新浪财经",
-          "publishedAt": "2026-12-09T10:01:15.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "视频|葛小波：现在人工智能发展阶段，相当于90年代的互联网",
-          "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-09/doc-inkcpttc6301968.shtml",
-          "summary": "12月8日，新浪财经2026分析师大会暨第八届金麒麟最佳分析师盛典隆重召开。专家学者、公私募掌舵人、上市公司董事长、顶…",
-          "source": "新浪证券 · 新浪财经",
-          "publishedAt": "2026-12-09T09:50:53.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "ETF“托底”，社保基金“松绑”！A股缩量磨底，变盘窗口渐近？",
-          "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-09/doc-inkcptsn2306142.shtml",
-          "summary": "来源：金融投资报 在前期探出阶段性低点后，A股快速反弹后进入横盘震荡格局，底部较之前明显抬高。近期市场成交量持续萎缩，…",
-          "source": "市场资讯 · 新浪财经",
-          "publishedAt": "2026-12-09T09:40:15.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
         }
       ]
     },
@@ -993,8 +949,8 @@
       "name": "新浪财经 · 期货订阅 1",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-12-09T12:01:29.196Z",
-      "lastSuccess": "2026-12-09T12:01:29.196Z",
+      "lastAttempt": "2026-12-09T12:45:47.967Z",
+      "lastSuccess": "2026-12-09T12:45:47.967Z",
       "items": [
         {
           "title": "中天期货:乙二醇高位震荡 甲醇横向震荡",
@@ -1025,8 +981,8 @@
       "name": "新浪财经 · 期货订阅 2",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-12-09T12:01:29.196Z",
-      "lastSuccess": "2026-12-09T12:01:29.196Z",
+      "lastAttempt": "2026-12-09T12:45:47.967Z",
+      "lastSuccess": "2026-12-09T12:45:47.967Z",
       "items": []
     },
     {
@@ -1034,8 +990,8 @@
       "name": "新浪财经 · 期货订阅 3",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-12-09T12:01:29.196Z",
-      "lastSuccess": "2026-12-09T12:01:29.196Z",
+      "lastAttempt": "2026-12-09T12:45:47.967Z",
+      "lastSuccess": "2026-12-09T12:45:47.967Z",
       "items": [
         {
           "title": "收评|国内期货主力合约跌多涨少 集运欧线涨超5%",
@@ -1055,8 +1011,8 @@
       "name": "中新网 · 国际",
       "url": "https://www.chinanews.com.cn/rss/world.xml",
       "status": "ok",
-      "lastAttempt": "2026-12-09T12:01:29.196Z",
-      "lastSuccess": "2026-12-09T12:01:29.196Z",
+      "lastAttempt": "2026-12-09T12:45:47.967Z",
+      "lastSuccess": "2026-12-09T12:45:47.967Z",
       "items": [
         {
           "title": "陶喆发文悼念梁杰财，自述曾在美国亲历种族歧视",
@@ -1127,26 +1083,6 @@
           "topic": "美国",
           "source": "中国新闻网",
           "sourceId": "us-politics"
-        },
-        {
-          "title": "为特朗普效力十年 白宫通讯主任宣布将离职",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745248.shtml",
-          "summary": "中新网12月9日电 据美国有线电视新闻网(CNN)报道，当地时间8日，美国白宫通讯主任史蒂文·张(Steven Che…",
-          "publishedAt": "2026-12-08T23:52:24.000Z",
-          "category": "政治",
-          "topic": "美国",
-          "source": "中国新闻网",
-          "sourceId": "us-politics"
-        },
-        {
-          "title": "涉及石油 美国财政部宣布针对伊朗新制裁",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745236.shtml",
-          "summary": "中新网12月9日电 美国财政部网站当地时间8日发布新闻稿称，美国财政部外国资产控制办公室宣布对一个全球非法运输协助网络…",
-          "publishedAt": "2026-12-08T22:50:33.000Z",
-          "category": "政治",
-          "topic": "美国",
-          "source": "中国新闻网",
-          "sourceId": "us-politics"
         }
       ]
     },
@@ -1155,8 +1091,8 @@
       "name": "中新网 · 国内",
       "url": "https://www.chinanews.com.cn/rss/china.xml",
       "status": "ok",
-      "lastAttempt": "2026-12-09T12:01:29.196Z",
-      "lastSuccess": "2026-12-09T12:01:29.196Z",
+      "lastAttempt": "2026-12-09T12:45:47.967Z",
+      "lastSuccess": "2026-12-09T12:45:47.967Z",
       "items": [
         {
           "title": "广西壮族自治区贵港市人大常委会副主任叶伟腾接受审查调查",
@@ -1227,16 +1163,6 @@
           "topic": "中国",
           "source": "中国新闻网",
           "sourceId": "cn-politics"
-        },
-        {
-          "title": "习近平致电祝贺内韦斯当选连任佛得角总统",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745641.shtml",
-          "summary": "新华社快讯：习近平致电祝贺内韦斯当选连任佛得角总统。",
-          "publishedAt": "2026-12-09T09:37:32.000Z",
-          "category": "政治",
-          "topic": "中国",
-          "source": "中国新闻网",
-          "sourceId": "cn-politics"
         }
       ]
     },
@@ -1245,7 +1171,7 @@
       "name": "AI HOT",
       "url": "https://aihot.news/",
       "status": "error",
-      "lastAttempt": "2026-12-09T12:01:29.196Z",
+      "lastAttempt": "2026-12-09T12:45:47.967Z",
       "lastSuccess": "2026-11-29T16:57:00.598Z",
       "items": [
         {
@@ -1298,36 +1224,36 @@
       "number": 3
     },
     {
-      "title": "DO：格雷泽心理承受能力很强，要等新球场建成后才会出售曼联",
-      "url": "https://www.163.com/dy/article/LDNTS4350549BAP0.html",
+      "title": "乔-哈特：阿森纳本赛季失去了令人畏惧的气场",
+      "url": "https://www.163.com/dy/article/LDO0R9SD0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-09T11:37:11.000Z",
+      "publishedAt": "2026-12-09T12:29:10.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "知名记者大卫-奥恩斯坦透露了曼联潜在收购案的最新进展，并谈到了格雷泽家族可能出售俱乐部的时间表。",
+      "summary": "据BBC报道，前曼城门将乔-哈特在BBC广播5台的《Monday Night Club》节目中表示，卫冕英超冠军阿森纳…",
       "number": 4
     },
     {
-      "title": "英媒独家：利物浦愿明夏放马马尔达什维利，前提是阿利松续约",
-      "url": "https://www.163.com/dy/article/LDNT7SP00549BAP0.html",
+      "title": "人物志：效力利物浦超过11年，乔-戈麦斯迎欧冠50场里程碑",
+      "url": "https://www.163.com/dy/article/LDO09AKT0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-09T11:26:08.000Z",
+      "publishedAt": "2026-12-09T12:19:21.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "据Football Insider独家报道，如果阿利松完成续约，利物浦可能会在明年夏天放门将马马尔达什维利加盟诺丁汉森…",
+      "summary": "北京时间12月10日凌晨，利物浦将在安菲尔德迎战波尔图。如果能够在本场比赛中获得出场机会，乔-戈麦斯就将迎来个人欧冠生…",
       "number": 5
     },
     {
-      "title": "查瓦里亚：亨德森总是第一个到训练场，切尔西是伦敦最大的俱乐部",
-      "url": "https://www.163.com/dy/article/LDNSLK530549BAP0.html",
+      "title": "伊劳拉：赛程密集没空消沉，欧冠和英超都得一场场拼下去",
+      "url": "https://www.163.com/dy/article/LDO099QQ0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-09T11:16:10.000Z",
+      "publishedAt": "2026-12-09T12:19:20.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "据切尔西官方媒体cfc报道，查瓦里亚成为下一位回答关于队友快问快答的切尔西球员。这位西班牙球员在周末战胜利物浦的比赛中…",
+      "summary": "北京时间12月10日凌晨4时，利物浦将在安菲尔德球场迎战波尔图，这是球队本赛季欧冠联赛阶段的第6场比赛。赛前，利物浦主…",
       "number": 6
     },
     {
@@ -1364,6 +1290,28 @@
       "number": 9
     },
     {
+      "title": "迎来突破，客场胜拜仁是布拉格斯拉维亚主帅执教生涯欧冠首胜",
+      "url": "https://www.163.com/dy/article/LDO0995O0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-09T12:19:20.000Z",
+      "category": "体育",
+      "topic": "德甲",
+      "sourceId": "sports",
+      "summary": "北京时间12月9日早晨结束的一场欧冠联赛阶段第6轮比赛，布拉格斯拉维亚客场5-3战胜拜仁慕尼黑。",
+      "number": 10
+    },
+    {
+      "title": "爆冷赢拜仁，布拉格斯拉维亚终结欧冠24场不胜",
+      "url": "https://www.163.com/dy/article/LDO097RR0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-09T12:19:18.000Z",
+      "category": "体育",
+      "topic": "德甲",
+      "sourceId": "sports",
+      "summary": "北京时间12月9日早晨结束的一场欧冠联赛阶段第6轮比赛，拜仁慕尼黑主场3-5不敌捷克球队布拉格斯拉维亚。",
+      "number": 11
+    },
+    {
       "title": "埃塔：梦想和贝克汉姆同队踢球，曾以为能踢德甲",
       "url": "https://www.163.com/dy/article/LDNSLKJK0549BAP0.html",
       "source": "懂球帝 · 网易体育",
@@ -1372,29 +1320,29 @@
       "topic": "德甲",
       "sourceId": "sports",
       "summary": "据《图片报》报道，柏林联合女教练埃塔在戈森斯的播客节目《你好吗？和戈森斯一起》中罕见地敞开心扉，谈到了自己与足球结缘的…",
-      "number": 10
-    },
-    {
-      "title": "土媒：奥斯梅恩现身沃尔夫斯堡与拜仁转会无关",
-      "url": "https://www.163.com/dy/article/LDNSLK8M0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-09T11:16:10.000Z",
-      "category": "体育",
-      "topic": "德甲",
-      "sourceId": "sports",
-      "summary": "据尼日利亚媒体Daily Post Nigeria报道，土耳其足球评论员埃尔辛-杜岑否认了有关奥斯梅恩可能在1月转会窗…",
-      "number": 11
-    },
-    {
-      "title": "拜仁12月9日晚报：我们会创造新的历史……但不是好的那种",
-      "url": "https://www.163.com/dy/article/LDNS1KUD0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-09T11:05:15.000Z",
-      "category": "体育",
-      "topic": "德甲",
-      "sourceId": "sports",
-      "summary": "【过去24小时 Top 10 快讯】",
       "number": 12
+    },
+    {
+      "title": "特雷索尔迪：踢意甲一直是我的梦想，但我觉得离实现还很远",
+      "url": "https://www.163.com/dy/article/LDO0R9NU0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-09T12:29:10.000Z",
+      "category": "体育",
+      "topic": "意甲",
+      "sourceId": "sports",
+      "summary": "北京时间12月9日，欧冠联赛阶段第6轮，布鲁日客场1-2不敌那不勒斯。特雷索尔迪第36分钟打进个人本赛季欧冠第6球，为…",
+      "number": 13
+    },
+    {
+      "title": "意甲官方：门迪、法比安停赛两场，鲍伊、德勒-巴希鲁停一场",
+      "url": "https://www.163.com/dy/article/LDO09A1A0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-09T12:19:21.000Z",
+      "category": "体育",
+      "topic": "意甲",
+      "sourceId": "sports",
+      "summary": "据《米兰体育报》报道，意大利体育法庭公布了意甲第14轮比赛后的纪律处罚决定，涉及第15轮的停赛名单。",
+      "number": 14
     },
     {
       "title": "塞尔吉尼奥：米兰必须被视为意甲夺冠热门之一",
@@ -1405,29 +1353,18 @@
       "topic": "意甲",
       "sourceId": "sports",
       "summary": "AC米兰名宿塞尔吉尼奥接受《米兰体育报》采访，谈到了意甲冠军的争夺。",
-      "number": 13
-    },
-    {
-      "title": "那不勒斯12月9日晚报：引援瞄准巴尔科，霍伊伦欧冠总进球达10",
-      "url": "https://www.163.com/dy/article/LDNS1MLV0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-09T11:05:17.000Z",
-      "category": "体育",
-      "topic": "意甲",
-      "sourceId": "sports",
-      "summary": "【过去24小时 Top 10 快讯】",
-      "number": 14
-    },
-    {
-      "title": "意媒：那不勒斯暂无会谈计划，阿莱格里至少带队到战米兰",
-      "url": "https://www.163.com/dy/article/LDNPK2TH0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-09T10:22:54.000Z",
-      "category": "体育",
-      "topic": "意甲",
-      "sourceId": "sports",
-      "summary": "据TMW报道，那不勒斯没有安排任何讨论阿莱格里在球队帅位未来的会谈。这一消息来自那不勒斯俱乐部方面，是在欧冠2-1击败…",
       "number": 15
+    },
+    {
+      "title": "Foot Mercato：两支法甲球队关注奥巴梅扬",
+      "url": "https://www.163.com/dy/article/LDO09ABT0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-09T12:19:21.000Z",
+      "category": "体育",
+      "topic": "法甲",
+      "sourceId": "sports",
+      "summary": "据Foot Mercato报道，两支法甲球队正在密切关注拉科鲁尼亚前锋奥巴梅扬的表现，这两家俱乐部的身份尚未透露。",
+      "number": 16
     },
     {
       "title": "人物志：曾在法甲郁郁不得志，吉拉西如何成为欧冠金靴？",
@@ -1438,7 +1375,7 @@
       "topic": "法甲",
       "sourceId": "sports",
       "summary": "本轮欧冠，多特蒙德将在主场迎战国际米兰。对于蓝黑军团的后卫们来说，吉拉西无疑是一名需要重点提防的球员。",
-      "number": 16
+      "number": 17
     },
     {
       "title": "巴黎12月9日晚报：包揽法甲德转身价前11",
@@ -1449,7 +1386,7 @@
       "topic": "法甲",
       "sourceId": "sports",
       "summary": "【过去24小时 Top 10 快讯】",
-      "number": 17
+      "number": 18
     },
     {
       "title": "纳达尔直言德约无缘25冠，时代终有落幕时",
@@ -1460,7 +1397,7 @@
       "topic": "网球",
       "sourceId": "sports",
       "summary": "三巨头相爱相杀二十余年，费德勒温柔退场、纳达尔功成身退，唯有德约科维奇以近四十岁的高龄，依旧坚守在职业赛场之巅，手握2…",
-      "number": 18
+      "number": 19
     },
     {
       "title": "中国八将入围澳网正赛，德约受刺激力拼25冠，郑钦文首战布里斯班",
@@ -1471,7 +1408,7 @@
       "topic": "网球",
       "sourceId": "sports",
       "summary": "每天三分钟，知晓天下网球事。球迷朋友大家好，今天是2026年12月9日星期三，欢迎收听收看由《网球之家》为您提供的资讯…",
-      "number": 19
+      "number": 20
     },
     {
       "title": "郑钦文报名布里斯班网友担心未战先退，记者采访费德勒被限制话题",
@@ -1482,7 +1419,43 @@
       "topic": "网球",
       "sourceId": "sports",
       "summary": "就在昨天，2027年布里斯班正赛名单公布，郑钦文以11号种子身份出现在正赛名单之内，而这也将是她新赛季的首秀。值得一提…",
-      "number": 20
+      "number": 21
+    },
+    {
+      "category": "金融",
+      "topic": "美股",
+      "title": "最后期限到来，英伟达能否补交财报？",
+      "summary": "当地时间12月9日是英伟达补交季度报告（10-Q）的最后期限。此前，公司在12月4日提交延期申报通知，承认财务报告内部…",
+      "url": "https://finance.eastmoney.com/a/202612093951348029.html",
+      "publishedAt": "2026-12-09T12:22:00.000Z",
+      "source": "东方财富 · 国际金融报",
+      "kind": "报道",
+      "sourceId": "eastmoney-us-stock",
+      "number": 22
+    },
+    {
+      "category": "金融",
+      "topic": "美股",
+      "title": "美股前瞻：三大股指期货齐跌 美联储利率决议今夜重磅来袭",
+      "summary": "周三盘前，三大股指期货齐跌，欧洲主要指数普遍上涨。截至发稿，纳斯达克100指数期货跌1.03%，道指期货跌0.47%，…",
+      "url": "https://finance.eastmoney.com/a/202612093951343688.html",
+      "publishedAt": "2026-12-09T12:17:00.000Z",
+      "source": "东方财富 · 东方财富(国际)",
+      "kind": "报道",
+      "sourceId": "eastmoney-us-stock",
+      "number": 23
+    },
+    {
+      "category": "金融",
+      "topic": "美股",
+      "title": "Truist证券对甲骨文启动覆盖研究",
+      "summary": "Truist证券对甲骨文启动覆盖研究，给予买入评级，目标价150美元。",
+      "url": "https://finance.eastmoney.com/a/202612093951329881.html",
+      "publishedAt": "2026-12-09T12:07:00.000Z",
+      "source": "东方财富 · 财联社",
+      "kind": "报道",
+      "sourceId": "eastmoney-us-stock",
+      "number": 24
     },
     {
       "title": "等待美联储利率决议，美债收益率小幅走低",
@@ -1494,19 +1467,7 @@
       "topic": "美股",
       "sourceId": "us-stock",
       "kind": "报道",
-      "number": 21
-    },
-    {
-      "category": "金融",
-      "topic": "美股",
-      "title": "英伟达的担保尚未落实 英国AI公司放弃16.5亿美元收购计划",
-      "summary": "英国AI数据中心运营商Nscale已放弃以16.5亿美元收购软件公司Anyscale的计划，双方将改为合作，拟于本周晚…",
-      "url": "https://finance.eastmoney.com/a/202612093951289885.html",
-      "publishedAt": "2026-12-09T11:33:00.000Z",
-      "source": "东方财富 · 财联社",
-      "kind": "报道",
-      "sourceId": "eastmoney-us-stock",
-      "number": 22
+      "number": 25
     },
     {
       "category": "金融",
@@ -1518,19 +1479,7 @@
       "source": "东方财富 · 东方财富(国际)",
       "kind": "报道",
       "sourceId": "eastmoney-us-stock",
-      "number": 23
-    },
-    {
-      "category": "金融",
-      "topic": "美股",
-      "title": "美股科技芯片股盘前普跌，闪迪跌超5%，特斯拉跌超2%，热门中概股逆势走高",
-      "summary": "12月9日，21财经雷达数据显示，美股三大股指期货集体下跌，截至北京时间18:10，纳指期货跌超1%，标普期货跌0.6…",
-      "url": "https://finance.eastmoney.com/a/202612093951261910.html",
-      "publishedAt": "2026-12-09T11:00:00.000Z",
-      "source": "东方财富 · 21世纪经济报道",
-      "kind": "报道",
-      "sourceId": "eastmoney-us-stock",
-      "number": 24
+      "number": 26
     },
     {
       "category": "金融",
@@ -1542,74 +1491,50 @@
       "source": "东方财富 · 东方财富(国际)",
       "kind": "报道",
       "sourceId": "eastmoney-us-stock",
-      "number": 25
-    },
-    {
-      "category": "金融",
-      "topic": "美股",
-      "title": "摩根士丹利将甲骨文目标价从210美元下调至180美元",
-      "summary": "摩根士丹利将甲骨文（ORCL.N）目标价从210美元下调至180美元。",
-      "url": "https://finance.eastmoney.com/a/202612093951253137.html",
-      "publishedAt": "2026-12-09T10:37:00.000Z",
-      "source": "东方财富 · 财联社",
-      "kind": "报道",
-      "sourceId": "eastmoney-us-stock",
-      "number": 26
-    },
-    {
-      "category": "金融",
-      "topic": "A股",
-      "title": "富淼科技：向特定对象发行A股申请获上交所受理",
-      "summary": "富淼科技(688350.SH)公告称，公司于2026年12月9日收到上交所出具的受理通知，其2026年度向特定对象发行…",
-      "url": "https://finance.eastmoney.com/a/202612093951304440.html",
-      "publishedAt": "2026-12-09T11:54:00.000Z",
-      "source": "东方财富 · 财联社",
-      "kind": "报道",
-      "sourceId": "eastmoney-cn-stock",
       "number": 27
     },
     {
       "category": "金融",
       "topic": "A股",
-      "title": "科林电气：财务负责人增持3.79万股公司股份",
-      "summary": "上证报中国证券网讯（记者潘建樑）科林电气晚间公告，公司财务负责人吴象松基于对公司未来发展前景的坚定信心与价值认同，于2…",
-      "url": "https://finance.eastmoney.com/a/202612093951305028.html",
-      "publishedAt": "2026-12-09T11:53:00.000Z",
+      "title": "淮北矿业：控股股东拟斥资1亿至2亿元增持公司股份",
+      "summary": "上证报中国证券网讯（记者 潘建樑）淮北矿业晚间公告，公司控股股东淮北矿业集团拟通过上海证券交易所系统以集中竞价方式增持…",
+      "url": "https://finance.eastmoney.com/a/202612093951346728.html",
+      "publishedAt": "2026-12-09T12:36:00.000Z",
       "source": "东方财富 · 上海证券报·中国证券网",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
       "number": 28
     },
     {
-      "category": "金融",
-      "topic": "A股",
-      "title": "华新精科：董事长提议公司斥资2500万至5000万元回购股份",
-      "summary": "上证报中国证券网讯（记者潘建樑）华新精科晚间公告，公司于2026年12月9日收到公司实际控制人之一、董事长郭正平出具的…",
-      "url": "https://finance.eastmoney.com/a/202612093951304837.html",
-      "publishedAt": "2026-12-09T11:53:00.000Z",
-      "source": "东方财富 · 上海证券报·中国证券网",
-      "kind": "报道",
-      "sourceId": "eastmoney-cn-stock",
-      "number": 29
-    },
-    {
-      "title": "Spotify裁员5%，2027年或将进一步缩减人员",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcpxzh6799714.shtml",
-      "summary": "核心要点Spotify 计划裁员 5%，以此简化、重组公司运营模式。这家音乐流媒体企业称，行业正经历 “自盗版盛行、向…",
-      "source": "环球市场播报 · 新浪财经",
-      "publishedAt": "2026-12-09T11:52:28.000Z",
+      "title": "一个大涨、一个跌停：*ST九鼎、*ST瑞茂同晚提示风险，退市警报都在响",
+      "url": "https://finance.sina.com.cn/roll/2026-12-09/doc-inkcpxyz6286075.shtml",
+      "summary": "每经记者|张益铭每经编辑|文多 12月9日盘后，*ST九鼎（SH600053，股价6.92元）与*ST瑞茂（SH600…",
+      "source": "每日经济新闻 · 新浪财经",
+      "publishedAt": "2026-12-09T12:33:51.000Z",
       "category": "金融",
       "topic": "A股",
       "sourceId": "cn-stock",
       "kind": "报道",
+      "number": 29
+    },
+    {
+      "category": "金融",
+      "topic": "A股",
+      "title": "宁德时代：产能利用率保持在较高水平",
+      "summary": "宁德时代12月9日在互动平台表示，公司产能利用率保持在较高水平。",
+      "url": "https://finance.eastmoney.com/a/202612093951345018.html",
+      "publishedAt": "2026-12-09T12:33:00.000Z",
+      "source": "东方财富 · 人民财讯",
+      "kind": "报道",
+      "sourceId": "eastmoney-cn-stock",
       "number": 30
     },
     {
-      "title": "汽车巨头斯泰兰蒂斯股价跌至2021年合并以来新低，投资者质疑其复苏前景",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcptti0150138.shtml",
-      "summary": "核心要点在米兰交易所上市的斯泰兰蒂斯股价跌至 2021 年集团合并组建以来的最低点，今年该股累计跌幅接近 70%。穆迪…",
-      "source": "环球市场播报 · 新浪财经",
-      "publishedAt": "2026-12-09T11:47:09.000Z",
+      "title": "量子科技牛股紧急提示，股价9日涨超100%",
+      "url": "https://finance.sina.com.cn/wm/2026-12-09/doc-inkcpxzf0049350.shtml",
+      "summary": "记者丨池伟嘉 据21财经雷达，12月9日，沪深两市三大指数全天呈现震荡走弱走势。截至收盘，上证指数报3635.07点，…",
+      "source": "21世纪经济报道 · 新浪财经",
+      "publishedAt": "2026-12-09T12:22:01.000Z",
       "category": "金融",
       "topic": "A股",
       "sourceId": "cn-stock",
@@ -1617,16 +1542,28 @@
       "number": 31
     },
     {
-      "title": "8天6板大牛股紧急提示！存在上涨过快引发的下跌风险",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-09/doc-inkcpttk6926181.shtml",
-      "summary": "连续涨停，电科网安紧急公告。 12月9日晚间，电科网安（002268）发布公告称，公司股票交易价格于2026年12月7…",
-      "source": "新浪财经",
-      "publishedAt": "2026-12-09T11:42:49.000Z",
+      "title": "Lululemon关停鞋类业务、下调业绩指引，假日季销售疲软",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcpxzc3982901.shtml",
+      "summary": "公司预计本季度（第四季度）销售额最高下滑 17%Lululemon Athletica 计划退出鞋履业务，2027 年…",
+      "source": "环球市场播报 · 新浪财经",
+      "publishedAt": "2026-12-09T12:17:43.000Z",
       "category": "金融",
       "topic": "A股",
       "sourceId": "cn-stock",
       "kind": "报道",
       "number": 32
+    },
+    {
+      "title": "负债超3400亿元，中国最大房地产企业重整案，进入表决倒计时",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-09/doc-inkcpxzf0040583.shtml",
+      "summary": "记者|陈梦妤 编辑|程鹏魏文艺杜波 易启江校对|梁露月 12月8日晚间，*ST华幸（即华夏幸福，SH600340，股价…",
+      "source": "每日经济新闻 · 新浪财经",
+      "publishedAt": "2026-12-09T12:12:31.000Z",
+      "category": "金融",
+      "topic": "A股",
+      "sourceId": "cn-stock",
+      "kind": "报道",
+      "number": 33
     },
     {
       "title": "中天期货:乙二醇高位震荡 甲醇横向震荡",
@@ -1638,7 +1575,7 @@
       "topic": "中国期货",
       "sourceId": "futures-1",
       "kind": "报道",
-      "number": 33
+      "number": 34
     },
     {
       "title": "上期所召开2026年度交割库和质检机构工作会议",
@@ -1650,7 +1587,7 @@
       "topic": "中国期货",
       "sourceId": "futures-1",
       "kind": "报道",
-      "number": 34
+      "number": 35
     },
     {
       "category": "金融",
@@ -1662,7 +1599,7 @@
       "source": "东方财富 · 东方财富研究中心",
       "kind": "报道",
       "sourceId": "eastmoney-futures",
-      "number": 35
+      "number": 36
     },
     {
       "title": "收评|国内期货主力合约跌多涨少 集运欧线涨超5%",
@@ -1674,7 +1611,7 @@
       "topic": "中国期货",
       "sourceId": "futures-3",
       "kind": "报道",
-      "number": 36
+      "number": 37
     },
     {
       "category": "金融",
@@ -1686,7 +1623,7 @@
       "source": "东方财富 · 财联社",
       "kind": "报道",
       "sourceId": "eastmoney-macro",
-      "number": 37
+      "number": 38
     },
     {
       "category": "金融",
@@ -1696,18 +1633,6 @@
       "url": "https://finance.eastmoney.com/a/202612093951276373.html",
       "publishedAt": "2026-12-09T11:17:00.000Z",
       "source": "东方财富 · 财联社",
-      "kind": "报道",
-      "sourceId": "eastmoney-macro",
-      "number": 38
-    },
-    {
-      "category": "金融",
-      "topic": "宏观财经",
-      "title": "美联储加息几成定局 焦点转向三大问题",
-      "summary": "新华财经北京12月9日电（王姝睿）市场普遍预期，美联储将在2026年最后一次政策会议上加息25个基点。分析人士表示，决…",
-      "url": "https://finance.eastmoney.com/a/202612093951273217.html",
-      "publishedAt": "2026-12-09T10:59:00.000Z",
-      "source": "东方财富 · 新华财经",
       "kind": "报道",
       "sourceId": "eastmoney-macro",
       "number": 39
@@ -1749,6 +1674,18 @@
       "number": 42
     },
     {
+      "category": "金融",
+      "topic": "宏观财经",
+      "title": "加息在即？特朗普再向美联储“开炮”：根本没有通胀 高利率不可持续！",
+      "summary": "在美联储又一颗“加息炸弹”可能抛向市场的前夕，美国总统特朗普再次公开批评美联储，并重申了他长期以来的抱怨，即美联储应该…",
+      "url": "https://finance.eastmoney.com/a/202612093951009452.html",
+      "publishedAt": "2026-12-09T03:18:00.000Z",
+      "source": "东方财富 · 财联社",
+      "kind": "报道",
+      "sourceId": "eastmoney-macro",
+      "number": 43
+    },
+    {
       "title": "陶喆发文悼念梁杰财，自述曾在美国亲历种族歧视",
       "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745625.shtml",
       "summary": "中新网12月9日电 综合报道，12月9日，歌手陶喆发长文悼念遇害中国公民梁杰财，向其家属表达慰问，并自述曾在美国亲历种…",
@@ -1757,7 +1694,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 43
+      "number": 44
     },
     {
       "title": "东西问丨与特朗普相伴近10年，白宫通讯主任张振熙宣布将离职",
@@ -1768,7 +1705,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 44
+      "number": 45
     },
     {
       "title": "白宫通讯主任张振熙宣布将离职",
@@ -1779,7 +1716,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 45
+      "number": 46
     },
     {
       "title": "美国“战争部”更名条款，删了",
@@ -1790,7 +1727,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 46
+      "number": 47
     },
     {
       "title": "马斯克一个月4次点赞中国：中国真了不起，美国要加把劲",
@@ -1801,7 +1738,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 47
+      "number": 48
     },
     {
       "title": "美国众议院为中国公民梁杰财默哀 众议员：作恶者犯下反人类罪行，联邦政府必须回应",
@@ -1812,7 +1749,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 48
+      "number": 49
     },
     {
       "title": "广西壮族自治区贵港市人大常委会副主任叶伟腾接受审查调查",
@@ -1823,7 +1760,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 49
+      "number": 50
     },
     {
       "title": "广西壮族自治区人大常委会副秘书长管理年接受审查调查",
@@ -1834,7 +1771,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 50
+      "number": 51
     },
     {
       "title": "安徽省淮南市人大常委会原副主任程俊华被“双开”",
@@ -1845,7 +1782,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 51
+      "number": 52
     },
     {
       "title": "安徽省淮南市人大常委会原党组成员、副主任程俊华被“双开”",
@@ -1856,7 +1793,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 52
+      "number": 53
     },
     {
       "title": "习近平致电祝贺内韦斯当选连任佛得角总统",
@@ -1867,7 +1804,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 53
+      "number": 54
     },
     {
       "title": "中央军委主席习近平签署命令 发布《军队战略规划工作条例》",
@@ -1878,7 +1815,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 54
+      "number": 55
     },
     {
       "category": "AI",
@@ -1891,7 +1828,7 @@
       "reportDate": "2026-11-29",
       "timeLabel": "日报生成",
       "sourceId": "aihot",
-      "number": 55
+      "number": 56
     }
   ]
 }
