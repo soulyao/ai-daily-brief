@@ -4,6 +4,15 @@ import { parseBaidu, isCurrentAffairs } from '../scripts/baidu.mjs';
 import { LESSONS, lessonForDate } from '../scripts/english-lessons.mjs';
 import { dateKey, normalize, selectItems } from '../scripts/news-core.mjs';
 const now = Date.parse('2026-09-20T12:00:00+08:00');
+test('Baidu reads the new rankList and ignores unrelated cards', () => {
+  const cards = [
+    {component:'other',content:[{word:'住房政策',url:'https://www.baidu.com/s?wd=housing'}]},
+    {component:'rankList',content:[{word:'高铁新线开通',url:'https://www.baidu.com/s?wd=rail'}]},
+  ];
+  const html = '<!--s-data:'+JSON.stringify({data:{cards}})+'-->';
+  const parsed = parseBaidu(html, new Date(now).toISOString());
+  assert.deepEqual(parsed.map(x => [x.category, x.title]), [['时事', '高铁新线开通']]);
+});
 test('Baidu selects current affairs, rejects entertainment, labels observation time and retains distinct search URLs', () => {
   const rows = [
     {word:'地铁新增无障碍通道',desc:'交通出行服务优化。',url:'https://www.baidu.com/s?wd=transport&sa=feed',hotScore:'9000'},

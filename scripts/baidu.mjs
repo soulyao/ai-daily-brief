@@ -10,7 +10,9 @@ export function parseBaidu(html, collectedAt = new Date().toISOString()) {
   const payload = JSON.parse(block[1]);
   const cards = payload.data?.cards;
   if (!Array.isArray(cards)) throw new Error('Invalid Baidu hot-search schema');
-  const rows = cards.filter(x => x.component === 'hotList').flatMap(x => x.content || []);
+  const rows = cards
+    .filter(card => card.component === 'rankList' || card.component === 'hotList')
+    .flatMap(card => Array.isArray(card.content) ? card.content : []);
   if (!rows.length) throw new Error('Empty Baidu hot-search feed');
   const seen = new Set();
   return rows.flatMap(row => {
