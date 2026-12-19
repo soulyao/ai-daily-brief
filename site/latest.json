@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-19T05:45:58.722Z",
+  "collectedAt": "2026-12-19T06:11:49.691Z",
   "topics": {
     "时事": [
       "百度热搜"
@@ -38,17 +38,17 @@
       "name": "百度热搜 · 时事",
       "url": "https://top.baidu.com/board?tab=realtime",
       "status": "ok",
-      "lastAttempt": "2026-12-19T05:45:58.722Z",
-      "lastSuccess": "2026-12-19T05:45:58.722Z",
+      "lastAttempt": "2026-12-19T06:11:49.691Z",
+      "lastSuccess": "2026-12-19T06:11:49.691Z",
       "items": [
         {
           "category": "时事",
           "topic": "百度热搜",
-          "title": "“尊界V800事件”调查结果发布",
-          "summary": "联合调查组19日通报关于尊界V800汽车制动踏板总成支架断裂问题调查情况。结果显示，断裂发生于销轴孔处，断裂的主要原因…",
-          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%B0%8A%E7%95%8CV800%E4%BA%8B%E4%BB%B6%E2%80%9D%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%8F%91%E5%B8%83&sa=fyb_news&rsv_dl=fyb_news",
+          "title": "江淮汽车交了200亿“学费”",
+          "summary": "12月19日，三部门联合调查组通报尊界V800制动踏板断裂问题，定性为支架结构强度设计缺陷。江淮汽车同日备案召回计划，…",
+          "url": "https://www.baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%E6%B1%BD%E8%BD%A6%E4%BA%A4%E4%BA%86200%E4%BA%BF%E2%80%9C%E5%AD%A6%E8%B4%B9%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2026-12-19T05:45:58.722Z",
+          "publishedAt": "2026-12-19T06:11:49.691Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -60,31 +60,7 @@
           "summary": "12月19日，针对哈尔滨市濒死病猪非法屠宰销售事件，国务院食安办等四部门约谈哈尔滨市政府主要负责人。约谈要求哈尔滨市切…",
           "url": "https://www.baidu.com/s?wd=%E5%9B%9B%E9%83%A8%E9%97%A8%E7%BA%A6%E8%B0%88%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82%E6%94%BF%E5%BA%9C%E4%B8%BB%E8%A6%81%E8%B4%9F%E8%B4%A3%E4%BA%BA&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2026-12-19T05:45:58.722Z",
-          "timeLabel": "热搜采集",
-          "linkLabel": "查看相关新闻",
-          "sourceId": "baidu"
-        },
-        {
-          "category": "时事",
-          "topic": "百度热搜",
-          "title": "特朗普：芯片是中国台湾制造的",
-          "summary": "当地时间12月18日，美国总统特朗普在回应美国先进半导体出口管制问题时表示，美国不生产芯片，芯片是中国产的，确切来说是…",
-          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E8%8A%AF%E7%89%87%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%88%B6%E9%80%A0%E7%9A%84&sa=fyb_news&rsv_dl=fyb_news",
-          "source": "百度热搜",
-          "publishedAt": "2026-12-19T05:45:58.722Z",
-          "timeLabel": "热搜采集",
-          "linkLabel": "查看相关新闻",
-          "sourceId": "baidu"
-        },
-        {
-          "category": "时事",
-          "topic": "百度热搜",
-          "title": "江淮汽车交了200亿“学费”",
-          "summary": "12月19日，三部门联合调查组通报尊界V800制动踏板断裂问题，定性为支架结构强度设计缺陷。江淮汽车同日备案召回计划，…",
-          "url": "https://www.baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%E6%B1%BD%E8%BD%A6%E4%BA%A4%E4%BA%86200%E4%BA%BF%E2%80%9C%E5%AD%A6%E8%B4%B9%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
-          "source": "百度热搜",
-          "publishedAt": "2026-12-19T05:45:58.722Z",
+          "publishedAt": "2026-12-19T06:11:49.691Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -96,7 +72,19 @@
           "summary": "12月18日，吉林省委书记黄强主持召开省委常委会会议，专题研究安全生产工作。会议强调压实责任，地方发生重大事故的，县委…",
           "url": "https://www.baidu.com/s?wd=%E5%90%89%E6%9E%97%EF%BC%9A%E5%8F%91%E7%94%9F%E9%87%8D%E5%A4%A7%E4%BA%8B%E6%95%85%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E5%8E%BF%E9%95%BF%E5%81%9C%E8%81%8C&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2026-12-19T05:45:58.722Z",
+          "publishedAt": "2026-12-19T06:11:49.691Z",
+          "timeLabel": "热搜采集",
+          "linkLabel": "查看相关新闻",
+          "sourceId": "baidu"
+        },
+        {
+          "category": "时事",
+          "topic": "百度热搜",
+          "title": "特朗普：芯片是中国台湾制造的",
+          "summary": "当地时间12月18日，美国总统特朗普在回应美国先进半导体出口管制问题时表示，美国不生产芯片，芯片是中国产的，确切来说是…",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E8%8A%AF%E7%89%87%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%88%B6%E9%80%A0%E7%9A%84&sa=fyb_news&rsv_dl=fyb_news",
+          "source": "百度热搜",
+          "publishedAt": "2026-12-19T06:11:49.691Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -108,7 +96,19 @@
           "summary": "12月19日，三部门通报尊界V800制动踏板支架断裂调查结论。经查系支架结构强度设计存问题，江淮汽车已改进设计并制定召…",
           "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E5%B0%8A%E7%95%8C%E4%BA%8B%E4%BB%B6&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2026-12-19T05:45:58.722Z",
+          "publishedAt": "2026-12-19T06:11:49.691Z",
+          "timeLabel": "热搜采集",
+          "linkLabel": "查看相关新闻",
+          "sourceId": "baidu"
+        },
+        {
+          "category": "时事",
+          "topic": "百度热搜",
+          "title": "日本发生8级或以上大地震概率提高",
+          "summary": "日本时间12月18日21时55分左右，日本北海道东方冲附近海域发生里氏7.2级地震。日本气象厅称未来一周内本州岛三陆冲…",
+          "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%91%E7%94%9F8%E7%BA%A7%E6%88%96%E4%BB%A5%E4%B8%8A%E5%A4%A7%E5%9C%B0%E9%9C%87%E6%A6%82%E7%8E%87%E6%8F%90%E9%AB%98&sa=fyb_news&rsv_dl=fyb_news",
+          "source": "百度热搜",
+          "publishedAt": "2026-12-19T06:11:49.691Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -120,40 +120,40 @@
       "name": "网易体育（署名媒体）",
       "url": "https://sports.163.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-19T05:45:58.722Z",
-      "lastSuccess": "2026-12-19T05:45:58.722Z",
+      "lastAttempt": "2026-12-19T06:11:49.691Z",
+      "lastSuccess": "2026-12-19T06:11:49.691Z",
       "items": [
         {
-          "title": "联盟历史第一！东契奇生涯第30次单场贡献至少40分5板10助",
-          "url": "https://www.163.com/dy/article/LEH0ULDP0514R9KQ.html",
+          "title": "NBA｜东契奇再砍高分，湖人客场赢下强强对话继续追击马刺",
+          "url": "https://www.163.com/dy/article/LEH30JAH0514R9KQ.html",
           "source": "北青网-北京青年报 · 网易体育",
-          "publishedAt": "2026-12-19T05:32:01.000Z",
+          "publishedAt": "2026-12-19T06:08:02.000Z",
+          "category": "体育",
+          "topic": "NBA",
+          "sourceId": "sports",
+          "summary": "北京时间12月19日中午，NBA常规赛一场西部强强对话在明尼苏达打响，湖人客场以131比116击败森林狼，三天之内再度…",
+          "number": 1
+        },
+        {
+          "title": "东契奇与里夫斯同场分别贡献35分5板5助5三分 创造湖人队史",
+          "url": "https://www.163.com/dy/article/LEH2HUJH0514R9KQ.html",
+          "source": "北青网-北京青年报 · 网易体育",
+          "publishedAt": "2026-12-19T06:00:02.000Z",
           "category": "体育",
           "topic": "NBA",
           "sourceId": "sports",
           "summary": "北京时间12月19日，洛杉矶湖人在客场以131-116力克明尼苏达森林狼，收获三连胜。",
-          "number": 1
-        },
-        {
-          "title": "NBA｜火力全开！凯尔特人八连胜高居东部第一",
-          "url": "https://www.163.com/dy/article/LEH01CN40514R9KQ.html",
-          "source": "北青网-北京青年报 · 网易体育",
-          "publishedAt": "2026-12-19T05:16:02.000Z",
-          "category": "体育",
-          "topic": "NBA",
-          "sourceId": "sports",
-          "summary": "北京时间12月19日上午，在NBA常规赛一场精彩的对攻大战中，凯尔特人主场以144比129击败爵士，八连胜之后继续稳居…",
           "number": 2
         },
         {
-          "title": "湖人131-116双杀森林狼，东契奇42+7+11，里夫斯35分，鲍尔28分",
-          "url": "https://www.163.com/dy/article/LEGQEAPA0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-19T03:38:14.000Z",
+          "title": "东契奇42+7+11里夫斯35+7+8 湖人客场再胜森林狼",
+          "url": "https://www.163.com/dy/article/LEH2HUKP0514R9KQ.html",
+          "source": "北青网-北京青年报 · 网易体育",
+          "publishedAt": "2026-12-19T06:00:02.000Z",
           "category": "体育",
           "topic": "NBA",
           "sourceId": "sports",
-          "summary": "北京时间12月19日NBA 常规赛，明尼苏达森林狼对阵洛杉矶湖人。半场森林狼60-66湖人，最终森林狼116-131湖…",
+          "summary": "北京时间12月19日，东契奇与里夫斯连续两场合砍77分，率领洛杉矶湖人客场131-116再胜明尼苏达森林狼，东契奇42…",
           "number": 3
         },
         {
@@ -223,6 +223,28 @@
           "number": 9
         },
         {
+          "title": "比朔夫赛季1球6助，创个人拜仁生涯直接参与进球数新高",
+          "url": "https://www.163.com/dy/article/LEH2CID20549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-19T05:57:05.000Z",
+          "category": "体育",
+          "topic": "德甲",
+          "sourceId": "sports",
+          "summary": "北京时间12月19日03:30，2026-27赛季德甲第14轮，拜仁慕尼黑坐镇安联球场2-0击败不莱梅，用一场胜利为2…",
+          "number": 10
+        },
+        {
+          "title": "拜仁官方祝贺穆勒夺得美职联冠军：恭喜你，我们为你感到骄傲",
+          "url": "https://www.163.com/dy/article/LEH1OEBM0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-19T05:46:06.000Z",
+          "category": "体育",
+          "topic": "德甲",
+          "sourceId": "sports",
+          "summary": "拜仁慕尼黑官方在社媒祝贺穆勒夺得美职联冠军：“一次冠军，永远冠军。对托马斯-穆勒来说，又一个冠军，又一个特别的时刻，他…",
+          "number": 11
+        },
+        {
           "title": "拜仁女足谷川萌萌子：我们拿到了想要的结果",
           "url": "https://www.163.com/dy/article/LEGQEBH20549BAP0.html",
           "source": "懂球帝 · 网易体育",
@@ -231,28 +253,6 @@
           "topic": "德甲",
           "sourceId": "sports",
           "summary": "据日本媒体《日刊体育》报道，21岁的日本女足中场谷川萌萌子截至12月19日更新了个人Instagram动态。",
-          "number": 10
-        },
-        {
-          "title": "四大AI分析RB莱比锡vs多特蒙德：两家看平，主客胜各一家",
-          "url": "https://www.163.com/dy/article/LEGO17I60549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-19T02:56:08.000Z",
-          "category": "体育",
-          "topic": "德甲",
-          "sourceId": "sports",
-          "summary": "北京时间12月20日凌晨1点30分，德甲第14轮，RB莱比锡将在红牛竞技场迎战多特蒙德。",
-          "number": 11
-        },
-        {
-          "title": "德甲单场：拜仁战胜不来梅 暂升次席",
-          "url": "https://www.163.com/dy/article/LEGL01L105346RC6.html",
-          "source": "新华社 · 网易体育",
-          "publishedAt": "2026-12-19T02:03:03.000Z",
-          "category": "体育",
-          "topic": "德甲",
-          "sourceId": "sports",
-          "summary": "新华社柏林12月18日电（记者赵建通）在18日进行的德国足球甲级联赛第14轮首场比赛中，卫冕冠军拜仁慕尼黑队在主场以2…",
           "number": 12
         },
         {
@@ -289,6 +289,17 @@
           "number": 15
         },
         {
+          "title": "梅总称德约是催眠典范，阿卡蝉联大奖，张帅进四强，贝雷退澳网",
+          "url": "https://www.163.com/dy/article/LEH1H25905298CTE.html",
+          "source": "网球之家 · 网易体育",
+          "publishedAt": "2026-12-19T05:42:09.000Z",
+          "category": "体育",
+          "topic": "网球",
+          "sourceId": "sports",
+          "summary": "每天三分钟，知晓天下网球事。球迷朋友大家好，今天是2026年12月19日星期六，欢迎收听收看由《网球之家》为您提供的资…",
+          "number": 16
+        },
+        {
           "title": "名宿谈阿卡称大满贯冠军比世界第一重要，WTA要关停中国业务？",
           "url": "https://www.163.com/dy/article/LEH1FCQF05298CTE.html",
           "source": "网球之家 · 网易体育",
@@ -297,7 +308,7 @@
           "topic": "网球",
           "sourceId": "sports",
           "summary": "在WTA年底放出各大奖项让沉寂的网坛变得分外热闹之际，《每日电讯》曝出的一则消息，让人不禁要问：这是虚假繁荣背后的辛酸？",
-          "number": 16
+          "number": 17
         },
         {
           "title": "WTA亏损严重疯狂裁员，郑钦文蝉联福布斯，她们会后悔捧伊埃拉吗",
@@ -308,17 +319,6 @@
           "topic": "网球",
           "sourceId": "sports",
           "summary": "今天有一个新闻挺有意思，都说现在大环境不好，没想到这股风也刮到网球领域了。",
-          "number": 17
-        },
-        {
-          "title": "“这是什么笑话！”ATP 球迷最爱评选引争议，辛纳再压阿尔卡拉斯",
-          "url": "https://www.163.com/dy/article/LEFAE8RU05298CTE.html",
-          "source": "网球之家 · 网易体育",
-          "publishedAt": "2026-12-18T13:39:26.000Z",
-          "category": "体育",
-          "topic": "网球",
-          "sourceId": "sports",
-          "summary": "辛纳又在场外拿下一项荣誉，网球球迷也因此又找到了争论的话题。ATP 宣布，球迷投票将这位意大利球员选为 2026 年度…",
           "number": 18
         }
       ]
@@ -327,8 +327,8 @@
       "id": "eastmoney-us-stock",
       "name": "东方财富 · 美股",
       "url": "https://stock.eastmoney.com/america.html",
-      "status": "ok",
-      "lastAttempt": "2026-12-19T05:45:58.722Z",
+      "status": "error",
+      "lastAttempt": "2026-12-19T06:11:49.691Z",
       "lastSuccess": "2026-12-19T05:45:58.722Z",
       "items": [
         {
@@ -382,8 +382,8 @@
       "name": "东方财富 · A股",
       "url": "https://stock.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-19T05:45:58.722Z",
-      "lastSuccess": "2026-12-19T05:45:58.722Z",
+      "lastAttempt": "2026-12-19T06:11:49.691Z",
+      "lastSuccess": "2026-12-19T06:11:49.691Z",
       "items": [
         {
           "category": "金融",
@@ -546,8 +546,8 @@
       "name": "东方财富 · 中国期货",
       "url": "https://futures.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-19T05:45:58.722Z",
-      "lastSuccess": "2026-12-19T05:45:58.722Z",
+      "lastAttempt": "2026-12-19T06:11:49.691Z",
+      "lastSuccess": "2026-12-19T06:11:49.691Z",
       "items": [
         {
           "category": "金融",
@@ -578,8 +578,8 @@
       "name": "东方财富 · 宏观财经",
       "url": "https://finance.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-19T05:45:58.722Z",
-      "lastSuccess": "2026-12-19T05:45:58.722Z",
+      "lastAttempt": "2026-12-19T06:11:49.691Z",
+      "lastSuccess": "2026-12-19T06:11:49.691Z",
       "items": [
         {
           "category": "金融",
@@ -653,8 +653,8 @@
       "id": "us-stock",
       "name": "新浪财经 · 美股",
       "url": "https://finance.sina.com.cn/stock/usstock/",
-      "status": "ok",
-      "lastAttempt": "2026-12-19T05:45:58.722Z",
+      "status": "error",
+      "lastAttempt": "2026-12-19T06:11:49.691Z",
       "lastSuccess": "2026-12-19T05:45:58.722Z",
       "items": [
         {
@@ -795,8 +795,8 @@
       "id": "cn-stock",
       "name": "新浪财经 · A股",
       "url": "https://finance.sina.com.cn/stock/",
-      "status": "ok",
-      "lastAttempt": "2026-12-19T05:45:58.722Z",
+      "status": "error",
+      "lastAttempt": "2026-12-19T06:11:49.691Z",
       "lastSuccess": "2026-12-19T05:45:58.722Z",
       "items": [
         {
@@ -926,8 +926,8 @@
       "id": "futures-1",
       "name": "新浪财经 · 期货订阅 1",
       "url": "https://finance.sina.com.cn/",
-      "status": "ok",
-      "lastAttempt": "2026-12-19T05:45:58.722Z",
+      "status": "error",
+      "lastAttempt": "2026-12-19T06:11:49.691Z",
       "lastSuccess": "2026-12-19T05:45:58.722Z",
       "items": []
     },
@@ -935,8 +935,8 @@
       "id": "futures-2",
       "name": "新浪财经 · 期货订阅 2",
       "url": "https://finance.sina.com.cn/",
-      "status": "ok",
-      "lastAttempt": "2026-12-19T05:45:58.722Z",
+      "status": "error",
+      "lastAttempt": "2026-12-19T06:11:49.691Z",
       "lastSuccess": "2026-12-19T05:45:58.722Z",
       "items": []
     },
@@ -944,8 +944,8 @@
       "id": "futures-3",
       "name": "新浪财经 · 期货订阅 3",
       "url": "https://finance.sina.com.cn/",
-      "status": "ok",
-      "lastAttempt": "2026-12-19T05:45:58.722Z",
+      "status": "error",
+      "lastAttempt": "2026-12-19T06:11:49.691Z",
       "lastSuccess": "2026-12-19T05:45:58.722Z",
       "items": []
     },
@@ -954,8 +954,8 @@
       "name": "中新网 · 国际",
       "url": "https://www.chinanews.com.cn/rss/world.xml",
       "status": "ok",
-      "lastAttempt": "2026-12-19T05:45:58.722Z",
-      "lastSuccess": "2026-12-19T05:45:58.722Z",
+      "lastAttempt": "2026-12-19T06:11:49.691Z",
+      "lastSuccess": "2026-12-19T06:11:49.691Z",
       "items": [
         {
           "title": "美国一AI染上“大厂病”，一天请示61435次，还招了11个智能体当“文员”走流程，马斯克吐槽：纯属添乱",
@@ -984,8 +984,8 @@
       "name": "中新网 · 国内",
       "url": "https://www.chinanews.com.cn/rss/china.xml",
       "status": "ok",
-      "lastAttempt": "2026-12-19T05:45:58.722Z",
-      "lastSuccess": "2026-12-19T05:45:58.722Z",
+      "lastAttempt": "2026-12-19T06:11:49.691Z",
+      "lastSuccess": "2026-12-19T06:11:49.691Z",
       "items": [
         {
           "title": "中央经济工作会议为何强调“统筹近中远期问题”",
@@ -1074,7 +1074,7 @@
       "name": "AI HOT",
       "url": "https://aihot.news/",
       "status": "error",
-      "lastAttempt": "2026-12-19T05:45:58.722Z",
+      "lastAttempt": "2026-12-19T06:11:49.691Z",
       "lastSuccess": "2026-11-29T16:57:00.598Z",
       "items": [
         {
@@ -1096,11 +1096,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "“尊界V800事件”调查结果发布",
-      "summary": "联合调查组19日通报关于尊界V800汽车制动踏板总成支架断裂问题调查情况。结果显示，断裂发生于销轴孔处，断裂的主要原因…",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%B0%8A%E7%95%8CV800%E4%BA%8B%E4%BB%B6%E2%80%9D%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%8F%91%E5%B8%83&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "江淮汽车交了200亿“学费”",
+      "summary": "12月19日，三部门联合调查组通报尊界V800制动踏板断裂问题，定性为支架结构强度设计缺陷。江淮汽车同日备案召回计划，…",
+      "url": "https://www.baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%E6%B1%BD%E8%BD%A6%E4%BA%A4%E4%BA%86200%E4%BA%BF%E2%80%9C%E5%AD%A6%E8%B4%B9%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-19T05:45:58.722Z",
+      "publishedAt": "2026-12-19T06:11:49.691Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1113,7 +1113,7 @@
       "summary": "12月19日，针对哈尔滨市濒死病猪非法屠宰销售事件，国务院食安办等四部门约谈哈尔滨市政府主要负责人。约谈要求哈尔滨市切…",
       "url": "https://www.baidu.com/s?wd=%E5%9B%9B%E9%83%A8%E9%97%A8%E7%BA%A6%E8%B0%88%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82%E6%94%BF%E5%BA%9C%E4%B8%BB%E8%A6%81%E8%B4%9F%E8%B4%A3%E4%BA%BA&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-19T05:45:58.722Z",
+      "publishedAt": "2026-12-19T06:11:49.691Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1122,11 +1122,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "特朗普：芯片是中国台湾制造的",
-      "summary": "当地时间12月18日，美国总统特朗普在回应美国先进半导体出口管制问题时表示，美国不生产芯片，芯片是中国产的，确切来说是…",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E8%8A%AF%E7%89%87%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%88%B6%E9%80%A0%E7%9A%84&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "吉林：发生重大事故县委书记县长停职",
+      "summary": "12月18日，吉林省委书记黄强主持召开省委常委会会议，专题研究安全生产工作。会议强调压实责任，地方发生重大事故的，县委…",
+      "url": "https://www.baidu.com/s?wd=%E5%90%89%E6%9E%97%EF%BC%9A%E5%8F%91%E7%94%9F%E9%87%8D%E5%A4%A7%E4%BA%8B%E6%95%85%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E5%8E%BF%E9%95%BF%E5%81%9C%E8%81%8C&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-19T05:45:58.722Z",
+      "publishedAt": "2026-12-19T06:11:49.691Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1135,11 +1135,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "江淮汽车交了200亿“学费”",
-      "summary": "12月19日，三部门联合调查组通报尊界V800制动踏板断裂问题，定性为支架结构强度设计缺陷。江淮汽车同日备案召回计划，…",
-      "url": "https://www.baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%E6%B1%BD%E8%BD%A6%E4%BA%A4%E4%BA%86200%E4%BA%BF%E2%80%9C%E5%AD%A6%E8%B4%B9%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "特朗普：芯片是中国台湾制造的",
+      "summary": "当地时间12月18日，美国总统特朗普在回应美国先进半导体出口管制问题时表示，美国不生产芯片，芯片是中国产的，确切来说是…",
+      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E8%8A%AF%E7%89%87%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%88%B6%E9%80%A0%E7%9A%84&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-19T05:45:58.722Z",
+      "publishedAt": "2026-12-19T06:11:49.691Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1148,11 +1148,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "吉林：发生重大事故县委书记县长停职",
-      "summary": "12月18日，吉林省委书记黄强主持召开省委常委会会议，专题研究安全生产工作。会议强调压实责任，地方发生重大事故的，县委…",
-      "url": "https://www.baidu.com/s?wd=%E5%90%89%E6%9E%97%EF%BC%9A%E5%8F%91%E7%94%9F%E9%87%8D%E5%A4%A7%E4%BA%8B%E6%95%85%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E5%8E%BF%E9%95%BF%E5%81%9C%E8%81%8C&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "人民日报评尊界事件",
+      "summary": "12月19日，三部门通报尊界V800制动踏板支架断裂调查结论。经查系支架结构强度设计存问题，江淮汽车已改进设计并制定召…",
+      "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E5%B0%8A%E7%95%8C%E4%BA%8B%E4%BB%B6&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-19T05:45:58.722Z",
+      "publishedAt": "2026-12-19T06:11:49.691Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1161,47 +1161,47 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "人民日报评尊界事件",
-      "summary": "12月19日，三部门通报尊界V800制动踏板支架断裂调查结论。经查系支架结构强度设计存问题，江淮汽车已改进设计并制定召…",
-      "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E5%B0%8A%E7%95%8C%E4%BA%8B%E4%BB%B6&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "日本发生8级或以上大地震概率提高",
+      "summary": "日本时间12月18日21时55分左右，日本北海道东方冲附近海域发生里氏7.2级地震。日本气象厅称未来一周内本州岛三陆冲…",
+      "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%91%E7%94%9F8%E7%BA%A7%E6%88%96%E4%BB%A5%E4%B8%8A%E5%A4%A7%E5%9C%B0%E9%9C%87%E6%A6%82%E7%8E%87%E6%8F%90%E9%AB%98&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-19T05:45:58.722Z",
+      "publishedAt": "2026-12-19T06:11:49.691Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
       "number": 6
     },
     {
-      "title": "联盟历史第一！东契奇生涯第30次单场贡献至少40分5板10助",
-      "url": "https://www.163.com/dy/article/LEH0ULDP0514R9KQ.html",
+      "title": "NBA｜东契奇再砍高分，湖人客场赢下强强对话继续追击马刺",
+      "url": "https://www.163.com/dy/article/LEH30JAH0514R9KQ.html",
       "source": "北青网-北京青年报 · 网易体育",
-      "publishedAt": "2026-12-19T05:32:01.000Z",
+      "publishedAt": "2026-12-19T06:08:02.000Z",
+      "category": "体育",
+      "topic": "NBA",
+      "sourceId": "sports",
+      "summary": "北京时间12月19日中午，NBA常规赛一场西部强强对话在明尼苏达打响，湖人客场以131比116击败森林狼，三天之内再度…",
+      "number": 7
+    },
+    {
+      "title": "东契奇与里夫斯同场分别贡献35分5板5助5三分 创造湖人队史",
+      "url": "https://www.163.com/dy/article/LEH2HUJH0514R9KQ.html",
+      "source": "北青网-北京青年报 · 网易体育",
+      "publishedAt": "2026-12-19T06:00:02.000Z",
       "category": "体育",
       "topic": "NBA",
       "sourceId": "sports",
       "summary": "北京时间12月19日，洛杉矶湖人在客场以131-116力克明尼苏达森林狼，收获三连胜。",
-      "number": 7
-    },
-    {
-      "title": "NBA｜火力全开！凯尔特人八连胜高居东部第一",
-      "url": "https://www.163.com/dy/article/LEH01CN40514R9KQ.html",
-      "source": "北青网-北京青年报 · 网易体育",
-      "publishedAt": "2026-12-19T05:16:02.000Z",
-      "category": "体育",
-      "topic": "NBA",
-      "sourceId": "sports",
-      "summary": "北京时间12月19日上午，在NBA常规赛一场精彩的对攻大战中，凯尔特人主场以144比129击败爵士，八连胜之后继续稳居…",
       "number": 8
     },
     {
-      "title": "湖人131-116双杀森林狼，东契奇42+7+11，里夫斯35分，鲍尔28分",
-      "url": "https://www.163.com/dy/article/LEGQEAPA0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-19T03:38:14.000Z",
+      "title": "东契奇42+7+11里夫斯35+7+8 湖人客场再胜森林狼",
+      "url": "https://www.163.com/dy/article/LEH2HUKP0514R9KQ.html",
+      "source": "北青网-北京青年报 · 网易体育",
+      "publishedAt": "2026-12-19T06:00:02.000Z",
       "category": "体育",
       "topic": "NBA",
       "sourceId": "sports",
-      "summary": "北京时间12月19日NBA 常规赛，明尼苏达森林狼对阵洛杉矶湖人。半场森林狼60-66湖人，最终森林狼116-131湖…",
+      "summary": "北京时间12月19日，东契奇与里夫斯连续两场合砍77分，率领洛杉矶湖人客场131-116再胜明尼苏达森林狼，东契奇42…",
       "number": 9
     },
     {
@@ -1271,6 +1271,28 @@
       "number": 15
     },
     {
+      "title": "比朔夫赛季1球6助，创个人拜仁生涯直接参与进球数新高",
+      "url": "https://www.163.com/dy/article/LEH2CID20549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-19T05:57:05.000Z",
+      "category": "体育",
+      "topic": "德甲",
+      "sourceId": "sports",
+      "summary": "北京时间12月19日03:30，2026-27赛季德甲第14轮，拜仁慕尼黑坐镇安联球场2-0击败不莱梅，用一场胜利为2…",
+      "number": 16
+    },
+    {
+      "title": "拜仁官方祝贺穆勒夺得美职联冠军：恭喜你，我们为你感到骄傲",
+      "url": "https://www.163.com/dy/article/LEH1OEBM0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-19T05:46:06.000Z",
+      "category": "体育",
+      "topic": "德甲",
+      "sourceId": "sports",
+      "summary": "拜仁慕尼黑官方在社媒祝贺穆勒夺得美职联冠军：“一次冠军，永远冠军。对托马斯-穆勒来说，又一个冠军，又一个特别的时刻，他…",
+      "number": 17
+    },
+    {
       "title": "拜仁女足谷川萌萌子：我们拿到了想要的结果",
       "url": "https://www.163.com/dy/article/LEGQEBH20549BAP0.html",
       "source": "懂球帝 · 网易体育",
@@ -1279,28 +1301,6 @@
       "topic": "德甲",
       "sourceId": "sports",
       "summary": "据日本媒体《日刊体育》报道，21岁的日本女足中场谷川萌萌子截至12月19日更新了个人Instagram动态。",
-      "number": 16
-    },
-    {
-      "title": "四大AI分析RB莱比锡vs多特蒙德：两家看平，主客胜各一家",
-      "url": "https://www.163.com/dy/article/LEGO17I60549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-19T02:56:08.000Z",
-      "category": "体育",
-      "topic": "德甲",
-      "sourceId": "sports",
-      "summary": "北京时间12月20日凌晨1点30分，德甲第14轮，RB莱比锡将在红牛竞技场迎战多特蒙德。",
-      "number": 17
-    },
-    {
-      "title": "德甲单场：拜仁战胜不来梅 暂升次席",
-      "url": "https://www.163.com/dy/article/LEGL01L105346RC6.html",
-      "source": "新华社 · 网易体育",
-      "publishedAt": "2026-12-19T02:03:03.000Z",
-      "category": "体育",
-      "topic": "德甲",
-      "sourceId": "sports",
-      "summary": "新华社柏林12月18日电（记者赵建通）在18日进行的德国足球甲级联赛第14轮首场比赛中，卫冕冠军拜仁慕尼黑队在主场以2…",
       "number": 18
     },
     {
@@ -1337,6 +1337,17 @@
       "number": 21
     },
     {
+      "title": "梅总称德约是催眠典范，阿卡蝉联大奖，张帅进四强，贝雷退澳网",
+      "url": "https://www.163.com/dy/article/LEH1H25905298CTE.html",
+      "source": "网球之家 · 网易体育",
+      "publishedAt": "2026-12-19T05:42:09.000Z",
+      "category": "体育",
+      "topic": "网球",
+      "sourceId": "sports",
+      "summary": "每天三分钟，知晓天下网球事。球迷朋友大家好，今天是2026年12月19日星期六，欢迎收听收看由《网球之家》为您提供的资…",
+      "number": 22
+    },
+    {
       "title": "名宿谈阿卡称大满贯冠军比世界第一重要，WTA要关停中国业务？",
       "url": "https://www.163.com/dy/article/LEH1FCQF05298CTE.html",
       "source": "网球之家 · 网易体育",
@@ -1345,7 +1356,7 @@
       "topic": "网球",
       "sourceId": "sports",
       "summary": "在WTA年底放出各大奖项让沉寂的网坛变得分外热闹之际，《每日电讯》曝出的一则消息，让人不禁要问：这是虚假繁荣背后的辛酸？",
-      "number": 22
+      "number": 23
     },
     {
       "title": "WTA亏损严重疯狂裁员，郑钦文蝉联福布斯，她们会后悔捧伊埃拉吗",
@@ -1356,17 +1367,6 @@
       "topic": "网球",
       "sourceId": "sports",
       "summary": "今天有一个新闻挺有意思，都说现在大环境不好，没想到这股风也刮到网球领域了。",
-      "number": 23
-    },
-    {
-      "title": "“这是什么笑话！”ATP 球迷最爱评选引争议，辛纳再压阿尔卡拉斯",
-      "url": "https://www.163.com/dy/article/LEFAE8RU05298CTE.html",
-      "source": "网球之家 · 网易体育",
-      "publishedAt": "2026-12-18T13:39:26.000Z",
-      "category": "体育",
-      "topic": "网球",
-      "sourceId": "sports",
-      "summary": "辛纳又在场外拿下一项荣誉，网球球迷也因此又找到了争论的话题。ATP 宣布，球迷投票将这位意大利球员选为 2026 年度…",
       "number": 24
     },
     {
