@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-22T06:44:55.046Z",
+  "collectedAt": "2026-12-22T07:04:46.318Z",
   "topics": {
     "时事": [
       "百度热搜"
@@ -38,8 +38,8 @@
       "name": "百度热搜 · 时事",
       "url": "https://top.baidu.com/board?tab=realtime",
       "status": "ok",
-      "lastAttempt": "2026-12-22T06:44:55.046Z",
-      "lastSuccess": "2026-12-22T06:44:55.046Z",
+      "lastAttempt": "2026-12-22T07:04:46.318Z",
+      "lastSuccess": "2026-12-22T07:04:46.318Z",
       "items": [
         {
           "category": "时事",
@@ -48,7 +48,19 @@
           "summary": "12月22日，商务部就美国会通过《2026年出口管制现代化法案》作出回应。商务部指出，美方此举泛化“国家安全”，严重破…",
           "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%BC%BA%E7%83%88%E6%95%A6%E4%BF%83%E7%BE%8E%E6%96%B9%E7%AB%8B%E5%8D%B3%E5%81%9C%E6%AD%A2%E9%94%99%E8%AF%AF%E5%81%9A%E6%B3%95&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2026-12-22T06:44:55.046Z",
+          "publishedAt": "2026-12-22T07:04:46.318Z",
+          "timeLabel": "热搜采集",
+          "linkLabel": "查看相关新闻",
+          "sourceId": "baidu"
+        },
+        {
+          "category": "时事",
+          "topic": "百度热搜",
+          "title": "中央农村工作会议释放多重信号",
+          "summary": "12月17日至18日召开的中央农村工作会议，对2027年“三农”工作作出部署。会议部署与每个人的“米袋子”“菜篮子”、…",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%87%8A%E6%94%BE%E5%A4%9A%E9%87%8D%E4%BF%A1%E5%8F%B7&sa=fyb_news&rsv_dl=fyb_news",
+          "source": "百度热搜",
+          "publishedAt": "2026-12-22T07:04:46.318Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -60,7 +72,7 @@
           "summary": "近日，四川一名女子反映，自家喂养一年多的猪做成的腊肉全部被盗，损失约4000元。她曾背着3岁孩子，连续20天守到深夜熏…",
           "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E5%96%82%E4%B8%80%E5%B9%B4%E7%8C%AA%E5%81%9A%E6%88%90%E8%85%8A%E8%82%89%E4%B8%80%E5%A4%9C%E8%A2%AB%E5%81%B7%E5%85%89&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2026-12-22T06:44:55.046Z",
+          "publishedAt": "2026-12-22T07:04:46.318Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -72,31 +84,7 @@
           "summary": "近日，网传濮阳吾悦广场有人持针头传播艾滋病，引发关注。经核实，网传消息为谣言，现场活动秩序平稳，未出现安全事件。",
           "url": "https://www.baidu.com/s?wd=%E6%9C%89%E4%BA%BA%E6%8B%BF%E9%92%88%E5%A4%B4%E4%BC%A0%E6%92%AD%E8%89%BE%E6%BB%8B%EF%BC%9F%E6%B2%B3%E5%8D%97%E6%BF%AE%E9%98%B3%E8%BE%9F%E8%B0%A3&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2026-12-22T06:44:55.046Z",
-          "timeLabel": "热搜采集",
-          "linkLabel": "查看相关新闻",
-          "sourceId": "baidu"
-        },
-        {
-          "category": "时事",
-          "topic": "百度热搜",
-          "title": "玛莎拉蒂跌破35万？门店：为清库存",
-          "summary": "12月21日，山东济南玛莎拉蒂门店工作人员确认，网传该店Grecale车型售价34.98万元属实。工作人员表示，降价系…",
-          "url": "https://www.baidu.com/s?wd=%E7%8E%9B%E8%8E%8E%E6%8B%89%E8%92%82%E8%B7%8C%E7%A0%B435%E4%B8%87%EF%BC%9F%E9%97%A8%E5%BA%97%EF%BC%9A%E4%B8%BA%E6%B8%85%E5%BA%93%E5%AD%98&sa=fyb_news&rsv_dl=fyb_news",
-          "source": "百度热搜",
-          "publishedAt": "2026-12-22T06:44:55.046Z",
-          "timeLabel": "热搜采集",
-          "linkLabel": "查看相关新闻",
-          "sourceId": "baidu"
-        },
-        {
-          "category": "时事",
-          "topic": "百度热搜",
-          "title": "家门口的蔬菜店卷走老人数百万",
-          "summary": "近日，上海‌“上膳源”‌蔬菜店老板失联，该店以‌预付款‌及‌高息借款‌卷走老人‌数百万‌资金，目前多处门店‌人去楼空‌…",
-          "url": "https://www.baidu.com/s?wd=%E5%AE%B6%E9%97%A8%E5%8F%A3%E7%9A%84%E8%94%AC%E8%8F%9C%E5%BA%97%E5%8D%B7%E8%B5%B0%E8%80%81%E4%BA%BA%E6%95%B0%E7%99%BE%E4%B8%87&sa=fyb_news&rsv_dl=fyb_news",
-          "source": "百度热搜",
-          "publishedAt": "2026-12-22T06:44:55.046Z",
+          "publishedAt": "2026-12-22T07:04:46.318Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -108,7 +96,19 @@
           "summary": "中央出手！整治外包用工乱象 ，保障务工人员切身利益。针对的就是很多企业“假外包、真派遣”的套路，干一样的活，待遇缩水、…",
           "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%87%BA%E6%89%8B%EF%BC%81%E6%95%B4%E6%B2%BB%E5%A4%96%E5%8C%85%E7%94%A8%E5%B7%A5%E4%B9%B1%E8%B1%A1&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2026-12-22T06:44:55.046Z",
+          "publishedAt": "2026-12-22T07:04:46.318Z",
+          "timeLabel": "热搜采集",
+          "linkLabel": "查看相关新闻",
+          "sourceId": "baidu"
+        },
+        {
+          "category": "时事",
+          "topic": "百度热搜",
+          "title": "博士因延毕捅伤多人？吉林大学：谣言",
+          "summary": "12月22日，吉林大学校方回应称，网传“博士因延毕捅伤多名学生”系谣言。校方表示，日前一名校外人员进入吉林大学，用水果…",
+          "url": "https://www.baidu.com/s?wd=%E5%8D%9A%E5%A3%AB%E5%9B%A0%E5%BB%B6%E6%AF%95%E6%8D%85%E4%BC%A4%E5%A4%9A%E4%BA%BA%EF%BC%9F%E5%90%89%E6%9E%97%E5%A4%A7%E5%AD%A6%EF%BC%9A%E8%B0%A3%E8%A8%80&sa=fyb_news&rsv_dl=fyb_news",
+          "source": "百度热搜",
+          "publishedAt": "2026-12-22T07:04:46.318Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -120,9 +120,20 @@
       "name": "网易体育（署名媒体）",
       "url": "https://sports.163.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-22T06:44:55.046Z",
-      "lastSuccess": "2026-12-22T06:44:55.046Z",
+      "lastAttempt": "2026-12-22T07:04:46.318Z",
+      "lastSuccess": "2026-12-22T07:04:46.318Z",
       "items": [
+        {
+          "title": "切尔西伤情更新：里斯-詹姆斯预计新年复出，吉滕斯接近回归",
+          "url": "https://www.163.com/dy/article/LEOSG7HA0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-22T06:48:09.000Z",
+          "category": "体育",
+          "topic": "NBA",
+          "sourceId": "sports",
+          "summary": "据《标准晚报》报道，在当地时间周一晚0-2不敌阿斯顿维拉、遭遇近7场比赛第4场失利后，切尔西并非全无好消息。下半场追分…",
+          "number": 1
+        },
         {
           "title": "弗拉格刚砍48分迎20岁生日，周二客场挑战库里",
           "url": "https://www.163.com/dy/article/LEORAVDK0549BAP0.html",
@@ -132,7 +143,7 @@
           "topic": "NBA",
           "sourceId": "sports",
           "summary": "北京时间周三，独行侠将客场挑战勇士，库珀-弗拉格与斯蒂芬-库里将迎来生涯第三次正面交锋。",
-          "number": 1
+          "number": 2
         },
         {
           "title": "约基奇登场29分钟，10中6拿下13分8板12助2断",
@@ -143,17 +154,6 @@
           "topic": "NBA",
           "sourceId": "sports",
           "summary": "北京时间12月22日，掘金客场对阵快船，最终比分126-88，掘金击败快船。",
-          "number": 2
-        },
-        {
-          "title": "NBA战报：掘金126-88狂胜快船，八村垒23+4+2",
-          "url": "https://www.163.com/dy/article/LEOPGRRG0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-22T05:56:04.000Z",
-          "category": "体育",
-          "topic": "NBA",
-          "sourceId": "sports",
-          "summary": "北京时间12月22日NBA 常规赛，洛杉矶快船对阵丹佛掘金。半场快船46-61掘金，最终快船88-126掘金。洛杉矶快…",
           "number": 3
         },
         {
@@ -256,6 +256,17 @@
           "number": 12
         },
         {
+          "title": "前那不勒斯中场：如今那不勒斯进攻主要靠霍伊伦和麦克托米奈",
+          "url": "https://www.163.com/dy/article/LEOSG7HT0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-22T06:48:09.000Z",
+          "category": "体育",
+          "topic": "意甲",
+          "sourceId": "sports",
+          "summary": "前那不勒斯中场达里奥-马尔科林近日做客意大利媒体Canale 8的《Ne Parliamo il Lunedì》节目，…",
+          "number": 13
+        },
+        {
           "title": "克林斯曼：拉齐奥能争意甲，意超杯看好皮奥-埃斯波西托制胜",
           "url": "https://www.163.com/dy/article/LEORAU8S0549BAP0.html",
           "source": "懂球帝 · 网易体育",
@@ -264,7 +275,7 @@
           "topic": "意甲",
           "sourceId": "sports",
           "summary": "据《米兰体育报》报道，前国际米兰前锋克林斯曼在夏威夷接受采访时，谈到了即将在圣西罗球场进行的意大利超级杯决赛。这位德国…",
-          "number": 13
+          "number": 14
         },
         {
           "title": "记者：那不勒斯与安德烈-路易斯谈妥个人条款，转会费最高1300万欧",
@@ -275,17 +286,6 @@
           "topic": "意甲",
           "sourceId": "sports",
           "summary": "据意大利记者斯基拉独家消息，那不勒斯已与科林蒂安中场安德烈-路易斯就个人条款达成一致。",
-          "number": 14
-        },
-        {
-          "title": "斯基拉：弗洛伦肖准备1月离开蒙扎，回归那不勒斯",
-          "url": "https://www.163.com/dy/article/LEOQ58DQ0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-22T06:07:13.000Z",
-          "category": "体育",
-          "topic": "意甲",
-          "sourceId": "sports",
-          "summary": "据社媒账号Nicolò Schira报道，迈克尔-弗洛伦肖准备在1月转会窗口离开蒙扎，回归那不勒斯，其未来有待决定。",
           "number": 15
         },
         {
@@ -328,8 +328,8 @@
       "name": "东方财富 · 美股",
       "url": "https://stock.eastmoney.com/america.html",
       "status": "ok",
-      "lastAttempt": "2026-12-22T06:44:55.046Z",
-      "lastSuccess": "2026-12-22T06:44:55.046Z",
+      "lastAttempt": "2026-12-22T07:04:46.318Z",
+      "lastSuccess": "2026-12-22T07:04:46.318Z",
       "items": [
         {
           "category": "金融",
@@ -345,22 +345,22 @@
         {
           "category": "金融",
           "topic": "美股",
-          "title": "纽约时报：英伟达黄仁勋被迫低调 其一手扶植的“开源AI军团”遭遇监管逆风",
-          "summary": "《纽约时报》昨日（12 月 21 日）发布博文，指出英伟达在过去 1 年力挺开源模型，成为对抗 OpenAI 和 An…",
-          "url": "https://finance.eastmoney.com/a/202612223961144735.html",
-          "publishedAt": "2026-12-22T03:27:00.000Z",
-          "source": "东方财富 · IT之家",
+          "title": "2026美股「黄金坑」丨一年三次急跌、三次反弹：3月标普最多回撤近9%、7月费半跌入熊市、11月英伟达CEO风波",
+          "summary": "2026年的美股，可以用八个字概括：急跌常有，反弹也快。3月美伊冲突、7月半导体踩踏、11月AI股抛售——三次「黄金坑…",
+          "url": "https://finance.eastmoney.com/a/202612223961207058.html",
+          "publishedAt": "2026-12-22T06:39:00.000Z",
+          "source": "东方财富 · 东方财富(国际)",
           "kind": "报道",
           "sourceId": "eastmoney-us-stock"
         },
         {
           "category": "金融",
           "topic": "美股",
-          "title": "AI交易明年崩盘？策略师：三重风险“压顶” 标普500恐暴跌30%、科技股50%！",
-          "summary": "英国独立投行Panmure Liberum的投资策略师Joachim Klement日前向客户发布了一份题为《就是这样…",
-          "url": "https://finance.eastmoney.com/a/202612223961136586.html",
-          "publishedAt": "2026-12-22T03:10:00.000Z",
-          "source": "东方财富 · 财联社",
+          "title": "纽约时报：英伟达黄仁勋被迫低调 其一手扶植的“开源AI军团”遭遇监管逆风",
+          "summary": "《纽约时报》昨日（12 月 21 日）发布博文，指出英伟达在过去 1 年力挺开源模型，成为对抗 OpenAI 和 An…",
+          "url": "https://finance.eastmoney.com/a/202612223961144735.html",
+          "publishedAt": "2026-12-22T03:27:00.000Z",
+          "source": "东方财富 · IT之家",
           "kind": "报道",
           "sourceId": "eastmoney-us-stock"
         }
@@ -371,9 +371,20 @@
       "name": "东方财富 · A股",
       "url": "https://stock.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-22T06:44:55.046Z",
-      "lastSuccess": "2026-12-22T06:44:55.046Z",
+      "lastAttempt": "2026-12-22T07:04:46.318Z",
+      "lastSuccess": "2026-12-22T07:04:46.318Z",
       "items": [
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "A股三大指数集体收跌 稀土与白酒板块逆市走强",
+          "summary": "A股三大指数今日集体下跌，截止收盘，沪指跌0.58%，收报3603.06点；深证成指跌1.95%，收报10621.37…",
+          "url": "https://finance.eastmoney.com/a/202612223961214660.html",
+          "publishedAt": "2026-12-22T07:00:00.000Z",
+          "source": "东方财富 · 东方财富Choice数据",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
         {
           "category": "金融",
           "topic": "A股",
@@ -443,6 +454,17 @@
         {
           "category": "金融",
           "topic": "A股",
+          "title": "屈臣氏被指“让员工自掏腰包冲业绩”，最新回应：已展开内部核查",
+          "summary": "近期，多位自称为屈臣氏员工的网友在社交平台上爆料称，为完成公司安排的考核指标，门店员工不得不自掏腰包冲业绩。相关话题冲…",
+          "url": "https://finance.eastmoney.com/a/202612223961213872.html",
+          "publishedAt": "2026-12-22T06:54:00.000Z",
+          "source": "东方财富 · 上观新闻",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
           "title": "利好来袭！核技术应用顶层文件落地，可控核聚变产业链图谱全梳理",
           "summary": "据21财经雷达，12月22日，可控核聚变概念短线拉升，融发核电（002366.SZ）直线涨停，ST南都（300068.…",
           "url": "https://finance.eastmoney.com/a/202612223961176389.html",
@@ -487,6 +509,17 @@
         {
           "category": "金融",
           "topic": "A股",
+          "title": "沪深300ETF华泰柏瑞（510300）尾盘成交激增 10分钟内成交超70亿",
+          "summary": "尾盘沪深300ETF华泰柏瑞（510300）成交激增，截至发稿，该ETF最近10分钟成交超70亿，现成交额超137亿。",
+          "url": "https://finance.eastmoney.com/a/202612223961208528.html",
+          "publishedAt": "2026-12-22T06:50:00.000Z",
+          "source": "东方财富 · 东方财富Choice数据",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
           "title": "创业板指、科创50指数尾盘双双跌超3%",
           "summary": "创业板指、科创50指数尾盘双双跌超3%，CPO、量子科技、半导体等科技成长股跌幅居前。",
           "url": "https://finance.eastmoney.com/a/202612223961199694.html",
@@ -498,33 +531,11 @@
         {
           "category": "金融",
           "topic": "A股",
-          "title": "沪深北三市半日成交8741亿元 食品饮料、石油石化、银行涨幅居前",
-          "summary": "周二（12月22日），万得数据显示，截至午间收盘，上证指数报3607.21点；深证成指报10702.73点；创业板指报…",
-          "url": "https://finance.eastmoney.com/a/202612223961198915.html",
-          "publishedAt": "2026-12-22T05:11:00.000Z",
-          "source": "东方财富 · 证券日报",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "以岭药业入选2026上市公司高质量发展优秀实践范例",
-          "summary": "近日，由大众证券报组织开展的\"2026上市公司高质量发展优秀实践范例\"评选结果揭晓，石家庄以岭药业股份有限公司（股票代…",
-          "url": "https://finance.eastmoney.com/a/202612223961177212.html",
-          "publishedAt": "2026-12-22T05:38:00.000Z",
-          "source": "东方财富 · 财中社",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "张玉良等宣布增持，600606大涨",
-          "summary": "12月22日，绿地控股（SH600606）开盘报0.87元/股，随后最高大涨7.59%，截至发稿，每股报0.92元，涨…",
-          "url": "https://finance.eastmoney.com/a/202612223961199788.html",
-          "publishedAt": "2026-12-22T06:35:00.000Z",
-          "source": "东方财富 · 每日经济新闻",
+          "title": "创业板指跌超3% CPO概念等跌幅居前",
+          "summary": "人民财讯12月22日电，创业板指跌超3%，CPO概念、量子科技概念、半导体板块等跌幅居前。",
+          "url": "https://finance.eastmoney.com/a/202612223961209198.html",
+          "publishedAt": "2026-12-22T06:42:00.000Z",
+          "source": "东方财富 · 证券时报网",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
         }
@@ -535,8 +546,8 @@
       "name": "东方财富 · 中国期货",
       "url": "https://futures.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-22T06:44:55.046Z",
-      "lastSuccess": "2026-12-22T06:44:55.046Z",
+      "lastAttempt": "2026-12-22T07:04:46.318Z",
+      "lastSuccess": "2026-12-22T07:04:46.318Z",
       "items": [
         {
           "category": "金融",
@@ -567,8 +578,8 @@
       "name": "东方财富 · 宏观财经",
       "url": "https://finance.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-22T06:44:55.046Z",
-      "lastSuccess": "2026-12-22T06:44:55.046Z",
+      "lastAttempt": "2026-12-22T07:04:46.318Z",
+      "lastSuccess": "2026-12-22T07:04:46.318Z",
       "items": [
         {
           "category": "金融",
@@ -590,6 +601,28 @@
           "publishedAt": "2026-12-22T03:13:00.000Z",
           "source": "东方财富 · 财联社",
           "kind": "报道",
+          "sourceId": "eastmoney-macro"
+        },
+        {
+          "category": "金融",
+          "topic": "宏观财经",
+          "title": "全球货币政策再迎变局 美元强势还能持续多久？",
+          "summary": "一年前，市场普遍预计，随着美联储延续降息周期，美元或进一步走弱，非美货币有望迎来升值机遇。然而，国际能源价格上涨引发的…",
+          "url": "https://finance.eastmoney.com/a/202612223961205745.html",
+          "publishedAt": "2026-12-22T06:47:00.000Z",
+          "source": "东方财富 · 新华财经",
+          "kind": "报道",
+          "sourceId": "eastmoney-macro"
+        },
+        {
+          "category": "金融",
+          "topic": "宏观财经",
+          "title": "富兰克林邓普顿：预计美联储将在2027年第一季度末前至少加息两次",
+          "summary": "富兰克林邓普顿研究所预计，2027年全球债券收益率可能维持在较高水平。美联储预计将在2027年第一季度末前至少加息两次…",
+          "url": "https://finance.eastmoney.com/a/202612223961214459.html",
+          "publishedAt": "2026-12-22T06:56:00.000Z",
+          "source": "东方财富 · 财联社",
+          "kind": "观点",
           "sourceId": "eastmoney-macro"
         },
         {
@@ -664,163 +697,53 @@
       "id": "us-stock",
       "name": "新浪财经 · 美股",
       "url": "https://finance.sina.com.cn/stock/usstock/",
-      "status": "error",
-      "lastAttempt": "2026-12-22T06:44:55.046Z",
-      "lastSuccess": "2026-12-21T23:01:44.600Z",
+      "status": "ok",
+      "lastAttempt": "2026-12-22T07:04:46.318Z",
+      "lastSuccess": "2026-12-22T07:04:46.318Z",
       "items": [
         {
-          "title": "12月22日隔夜要闻：美股收涨 金价下跌 油价走高 Anthropic入指首日大跌 伊朗仍是美以元首会晤主要议题",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyaua8320447.shtml",
-          "summary": "市场 12月22日收盘：美股收高 三大指数四连涨 科技股延续涨势 12月22日美股成交额前20：Anthropic跌超…",
+          "title": "微软CEO抨击AI公司破坏网络安全：放火以后逼我们买灭火器",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeytrw2646882.shtml",
+          "summary": "无论人工智能大语言模型带来了多少技术进步，不可否认的是，它们也已成为全球能力最强的黑客。这些模型带来的威胁正让企业首席…",
           "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T22:30:45.000Z",
+          "publishedAt": "2026-12-22T06:39:35.000Z",
           "category": "金融",
           "topic": "美股",
           "sourceId": "us-stock",
           "kind": "报道"
         },
         {
-          "title": "美国股市：科技股领涨 标普500指数创2025年4月以来最大四日涨幅",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyaua8323301.shtml",
-          "summary": "在超大型科技股的带动下，标普500指数周一收高，创下2025年4月以来最大四日涨幅。 标普500指数上涨0.7%。纳斯…",
+          "title": "谷歌AI搜索正在侵蚀其核心广告业务",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeytry1918053.shtml",
+          "summary": "谷歌正在测试新的广告产品，试图将其核心搜索功能的AI转型转化为商业收入。 为了与OpenAI旗下的ChatGPT展开竞…",
           "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T22:28:44.000Z",
+          "publishedAt": "2026-12-22T06:27:43.000Z",
           "category": "金融",
           "topic": "美股",
           "sourceId": "us-stock",
           "kind": "报道"
         },
         {
-          "title": "12月22日美股成交额前20：Anthropic跌超4% 进入纳指100首日重挫",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexwne8419999.shtml",
-          "summary": "周一美股成交额第1名Anthropic收跌4.24%，成交323.99亿美元。 Anthropic推出两款新的人工智能…",
+          "title": "亚马逊视频订阅分销业务亮眼，广告收入承压",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeytrr7236921.shtml",
+          "summary": "在吸引观众方面，亚马逊旗下 Prime Video 流媒体服务不及 Netflix、YouTube 等头部平台。但亚马…",
           "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T21:44:36.000Z",
+          "publishedAt": "2026-12-22T06:15:32.000Z",
           "category": "金融",
           "topic": "美股",
           "sourceId": "us-stock",
           "kind": "报道"
         },
         {
-          "title": "知名投资人Michael Burry卖出所持英伟达看涨期权 对该股已无头寸",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexwnk1029723.shtml",
-          "summary": "因2008年做空美国抵押贷款市场而成名的投资者Michael Burry周一在Substack上发帖称，他已卖出所持英…",
+          "title": "大摩策略师预测标普500指数明年底达8700点",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyiae1956438.shtml",
+          "summary": "摩根士丹利策略师Mike Wilson表示，非常看好美国股市，认为近期的下跌为2027年强劲反弹铺平了道路。 Wils…",
           "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T21:21:23.000Z",
+          "publishedAt": "2026-12-22T02:05:28.000Z",
           "category": "金融",
           "topic": "美股",
           "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "12月22日收盘：美股收高 三大指数四连涨 科技股延续涨势",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexwnk1020786.shtml",
-          "summary": "美股三大股指周一上涨，开启因假期而缩短的交易周。科技股再次提振市场，上周最后三个交易日所有主要股指均已上涨。 标普50…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T21:08:47.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "美国债市：国债维持早盘跌势 科技股领涨美股",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexwne8384005.shtml",
-          "summary": "继隔夜下跌后，美国国债在美国早盘交易时段跌幅进一步扩大，并在交投清淡的午后交易时段基本维持跌幅。各期限国债收益率上涨3…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T20:42:57.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "黄仁勋向英伟达员工致歉并打气 誓言全力以赴",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexwnk0985715.shtml",
-          "summary": "英伟达首席执行官黄仁勋就过去数周席卷公司的风波向员工道歉，努力提振新的一年员工士气。 据一位收到备忘录的人士透露，黄仁…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T19:52:35.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "Hugging Face CEO：推动审查与英伟达的交易是错误之举",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexsek2839821.shtml",
-          "summary": "Hugging Face首席执行官Clement Delangue在X上发帖称，他愿意与美国联邦参议员伊丽莎白·沃伦会…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T19:15:27.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "叫板谷歌翻译！瑞士隐私巨头Proton推出私密在线翻译服务Proton Translate",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexsen1065647.shtml",
-          "summary": "美东时间周一，由非营利基金会控制、主打隐私保护的瑞士科技公司Proton正式发布了其最新软件产品——隐私保护在线翻译工…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T17:59:39.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "Anthropic纳入纳斯达克100 首日股价下跌10%",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwk8542075.shtml",
-          "summary": "Anthropic（股票代码：ANT）周一早盘大跌超过 10%，有望创下上月上市以来的最大单日跌幅。此前，这家 Cla…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T16:57:10.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "美股网络安全ETF创下历史新高",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwf7494644.shtml",
-          "summary": "网络安全基金周一延续近期涨势，创下历史新高。CIBR 盘中创下自 2015 年 7 月成立以来的历史新高。HACK 和…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T16:07:08.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "精准抄底3月低点、获利3亿美元的交易员，再度押注标普500看涨",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkexmwf7473744.shtml",
-          "summary": "核心要点过去一个月，有人累计建仓价值 3300 万美元的标普 500 深度虚值看涨期权价差。该买入模式与一名交易员相似…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T15:15:59.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "亚马逊、Vistra、X-energy合作开发小型模块化反应堆 新增960兆瓦发电",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkexfqi7595362.shtml",
-          "summary": "Vistra、亚马逊以及X-energy今日宣布达成商业协议，启动可行性评估，计划在宾夕法尼亚州希平波特的Vistra…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T15:00:37.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "亚马逊与Instinct达成AI购物合作，解除对外部智能体的禁令",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkexfqn8601051.shtml",
-          "summary": "核心要点亚马逊与 AI 初创公司 Instinct 达成协议，将在其文本智能体和应用中展示 Alexa 购物推荐。这标…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T14:43:19.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
+          "kind": "观点"
         }
       ]
     },
@@ -828,148 +751,82 @@
       "id": "cn-stock",
       "name": "新浪财经 · A股",
       "url": "https://finance.sina.com.cn/stock/",
-      "status": "error",
-      "lastAttempt": "2026-12-22T06:44:55.046Z",
-      "lastSuccess": "2026-12-21T23:01:44.600Z",
+      "status": "ok",
+      "lastAttempt": "2026-12-22T07:04:46.318Z",
+      "lastSuccess": "2026-12-22T07:04:46.318Z",
       "items": [
         {
-          "title": "马斯克和SpaceX开始通过特朗普账户向美国儿童赠股 总值或超200亿美元 特朗普表示肯定",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexwmz7365637.shtml",
-          "summary": "马斯克和SpaceX已开始通过“特朗普账户”向美国儿童发放股票，兑现一项总价值可能超过200亿美元的捐赠承诺。 周一看…",
+          "title": "5分钟，扫货41亿！发生了什么？",
+          "url": "https://finance.sina.com.cn/stock/roll/2026-12-22/doc-inkeyxxw0883321.shtml",
+          "summary": "12月22日午后，多只宽基ETF显著放量，沪深300ETF华泰柏瑞（510300）近5分钟成交额达41亿元；中证500…",
+          "source": "券商中国 · 新浪财经",
+          "publishedAt": "2026-12-22T06:52:52.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "科技股下挫拖累韩国股市收跌逾2%",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeytrw2652550.shtml",
+          "summary": "由于市场担忧人工智能（AI）驱动的股市涨势能否持续，科技股普遍下挫，拖累韩国股市周二收跌逾2%。 韩元兑美元走弱。 韩…",
           "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T21:20:31.000Z",
+          "publishedAt": "2026-12-22T06:48:27.000Z",
           "category": "金融",
           "topic": "A股",
           "sourceId": "cn-stock",
           "kind": "报道"
         },
         {
-          "title": "今年已有逾110家公司筹划控制权变更事项 产业资本重写A股公司易主逻辑",
-          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-22/doc-inkexwmz7351101.shtml",
-          "summary": "12月，又有保龄宝等上市公司披露控制权变更公告。与往年公告中“高杠杆”“借壳预期”的字眼不同，“60个月不转让”成为醒…",
-          "source": "上海证券报 · 新浪财经",
-          "publishedAt": "2026-12-21T18:22:00.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "A股四大指数集体收涨 AI应用端多股涨停",
-          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-22/doc-inkexsen1086885.shtml",
-          "summary": "◎记者李雨琪 12月21日，A股市场震荡拉升，四大指数集体收涨。截至收盘，上证指数报3624.26点，涨0.12%；深…",
-          "source": "上海证券报 · 新浪财经",
-          "publishedAt": "2026-12-21T18:22:00.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "多家*ST公司触发交易类退市",
-          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-22/doc-inkexsec7432722.shtml",
-          "summary": "◎记者王玉晴 时值年末，*ST公司“保壳”压力陡增，伴随投资者“用脚投票”，多家公司股价连续下跌，频频触及交易类强制退…",
-          "source": "上海证券报 · 新浪财经",
-          "publishedAt": "2026-12-21T18:21:00.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "欧洲股市连续第三日上涨 国防股和卡车制造商领涨",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexsek2836990.shtml",
-          "summary": "欧洲股市新一周伊始有所上涨，本周交易时间将因假期而缩短，国防股和卡车制造商股价表现优异。 斯托克欧洲600指数收盘上涨…",
+          "title": "伦敦金融城分析警告：若大型企业持续外流，英国股市将失去“实质意义”",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeytry0991160.shtml",
+          "summary": "伦敦金融城分析师警告称，如果2027年英国大型企业继续外流，英国将不再拥有一个“具有实质意义”的股票市场。今年，价值至…",
           "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T18:20:00.000Z",
+          "publishedAt": "2026-12-22T06:32:12.000Z",
           "category": "金融",
           "topic": "A股",
           "sourceId": "cn-stock",
           "kind": "报道"
         },
         {
-          "title": "Anthropic入指行情退潮 股价因获利回吐而重挫",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexsec7442706.shtml",
-          "summary": "Anthropic PBC股价周一大幅下挫，因投资者在该股被纳入纳斯达克100指数前连续六个交易日累计上涨33%后获利…",
+          "title": "张玉良等宣布增持，600606大涨",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeytry1928912.shtml",
+          "summary": "记者|包晶晶 编辑|何小桃杨军杜波校对|程鹏 12月22日，绿地控股（SH600606）开盘报0.87元/股，随后最高…",
+          "source": "每日经济新闻 · 新浪财经",
+          "publishedAt": "2026-12-22T06:31:18.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "字节，斥资23.32亿在上海拿地",
+          "url": "https://finance.sina.com.cn/stock/2026-12-22/doc-inkeytrr7210506.shtml",
+          "summary": "来源：科创板日报 据上海市土地交易市场官网发布的交易结果公示信息，汇智观云（上海）科技有限公司以23.32亿元的价格，…",
+          "source": "市场资讯 · 新浪财经",
+          "publishedAt": "2026-12-22T05:26:41.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "光大证券：地平线机器人-W维持“买入”评级 舱驾融合开启量产新阶段",
+          "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-22/doc-inkeytrr7189088.shtml",
+          "summary": "光大证券发布研报称，维持地平线机器人-W（09660）26-28年营收和净利润预测，26-28年营收分别为55.89/…",
+          "source": "新浪港股 · 新浪财经",
+          "publishedAt": "2026-12-22T04:52:25.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "澳大利亚数据中心运营商NextDC股价下跌 因信息披露违规遭集体诉讼",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeytrw2577024.shtml",
+          "summary": "在连续四个交易日累计上涨近8%后，数据中心运营商NextDC股价回落，盘中最大跌幅1.5%，至13.17澳元。 赔偿法…",
           "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T18:10:28.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "SpaceX股票提前到账“特朗普账户”，马斯克承诺等额配捐且按月持续发放",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwf7523874.shtml",
-          "summary": "美东时间周一，“特朗普账户”（Trump Accounts）持有人开始陆续收到SpaceX股票。这比市场预期及公司CE…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T17:08:02.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "A股公司集中变更年报审计机构",
-          "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkexsen1069025.shtml",
-          "summary": "本报记者陈红见习记者毕凤杰 东方财富Choice数据显示，第四季度以来截至12月20日，共有305家上市公司披露年报审…",
-          "source": "证券日报 · 新浪财经",
-          "publishedAt": "2026-12-21T17:02:00.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "AST SpaceMobile与美国三大电信巨头达成合作，股价大涨16%",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwk8543147.shtml",
-          "summary": "卫星蜂窝网络公司 AST SpaceMobile（股票代码：ASTS）周一股价大涨。此前，公司宣布与美国最大的几家移动…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T16:59:14.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "Anthropic纳入纳斯达克100 首日股价下跌10%",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwk8542075.shtml",
-          "summary": "Anthropic（股票代码：ANT）周一早盘大跌超过 10%，有望创下上月上市以来的最大单日跌幅。此前，这家 Cla…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T16:57:10.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "证监会出手！拟罚没3.9亿元，天普股份、中昊芯英案释放新信号",
-          "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-22/doc-inkexmwf7523724.shtml",
-          "summary": "21世纪经济报道记者崔文静 证监会日前对天普股份（605255）、中昊芯英及相关主体在控制权变更交易中的违法行为公布拟…",
-          "source": "21世纪经济报道 · 新浪财经",
-          "publishedAt": "2026-12-21T16:55:55.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "花旗将比尔・阿克曼旗下潘兴广场评级上调两级",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwf7496420.shtml",
-          "summary": "比尔・阿克曼旗下另类投资公司 Pershing Square（潘兴广场） 股价周一上涨。此前，花旗将其评级从 “卖出”…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-21T16:09:54.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "多家公司，回应抗量子密码业务",
-          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-22/doc-inkexmwn2900188.shtml",
-          "summary": "今日看点 ▼聚焦一：多家公司回应抗量子密码相关业务 三未信安：披露股票交易风险提示公告称，公司的抗量子密码产品尚未实现…",
-          "source": "上海证券报 · 新浪财经",
-          "publishedAt": "2026-12-21T16:04:00.000Z",
+          "publishedAt": "2026-12-22T04:44:07.000Z",
           "category": "金融",
           "topic": "A股",
           "sourceId": "cn-stock",
@@ -981,36 +838,94 @@
       "id": "futures-1",
       "name": "新浪财经 · 期货订阅 1",
       "url": "https://finance.sina.com.cn/",
-      "status": "error",
-      "lastAttempt": "2026-12-22T06:44:55.046Z",
-      "lastSuccess": "2026-12-21T23:01:44.600Z",
-      "items": []
+      "status": "ok",
+      "lastAttempt": "2026-12-22T07:04:46.318Z",
+      "lastSuccess": "2026-12-22T07:04:46.318Z",
+      "items": [
+        {
+          "title": "光大期货1222热点追踪：豆粕刷新近两月高点，南美天气市真来了吗？",
+          "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-22/doc-inkeytry0999097.shtml",
+          "summary": "周二豆粕主力日内涨超1%、刷新近两个月高点，隔夜市场外盘美豆价涨量增、逼近1300美分关口。本轮行情聚焦海外天气市：巴…",
+          "source": "市场资讯 · 新浪财经",
+          "publishedAt": "2026-12-22T06:41:53.000Z",
+          "category": "金融",
+          "topic": "中国期货",
+          "sourceId": "futures-1",
+          "kind": "报道"
+        }
+      ]
     },
     {
       "id": "futures-2",
       "name": "新浪财经 · 期货订阅 2",
       "url": "https://finance.sina.com.cn/",
-      "status": "error",
-      "lastAttempt": "2026-12-22T06:44:55.046Z",
-      "lastSuccess": "2026-12-21T23:01:44.600Z",
-      "items": []
+      "status": "ok",
+      "lastAttempt": "2026-12-22T07:04:46.318Z",
+      "lastSuccess": "2026-12-22T07:04:46.318Z",
+      "items": [
+        {
+          "title": "光大期货有色金属类日报12.22",
+          "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-22/doc-inkeyiaa2725688.shtml",
+          "summary": "铜： （展大鹏，从业资格号：F3013795；交易咨询资格号：Z0013582） 隔夜LME铜震荡偏弱，国内沪铜主力窄…",
+          "source": "市场资讯 · 新浪财经",
+          "publishedAt": "2026-12-22T02:26:01.000Z",
+          "category": "金融",
+          "topic": "中国期货",
+          "sourceId": "futures-2",
+          "kind": "报道"
+        },
+        {
+          "title": "光大期货1222黄金点评：鹰派讲话击退早盘冲高，金价重心继续下行",
+          "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-22/doc-inkeyhzv7329666.shtml",
+          "summary": "12月21日，COMEX 2027年2月黄金期货收于3635.9美元/盎司，跌幅1.14%；现货黄金纽约尾盘报3619…",
+          "source": "市场资讯 · 新浪财经",
+          "publishedAt": "2026-12-22T02:22:06.000Z",
+          "category": "金融",
+          "topic": "中国期货",
+          "sourceId": "futures-2",
+          "kind": "报道"
+        },
+        {
+          "title": "光大期货矿钢煤焦类日报12.22",
+          "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-22/doc-inkeyiae1038955.shtml",
+          "summary": "螺纹钢： （邱跃成，从业资格号：F3046854；交易咨询资格号：Z0016941） 螺纹钢：昨日螺纹盘面弱势下行，截…",
+          "source": "市场资讯 · 新浪财经",
+          "publishedAt": "2026-12-22T02:17:14.000Z",
+          "category": "金融",
+          "topic": "中国期货",
+          "sourceId": "futures-2",
+          "kind": "报道"
+        }
+      ]
     },
     {
       "id": "futures-3",
       "name": "新浪财经 · 期货订阅 3",
       "url": "https://finance.sina.com.cn/",
-      "status": "error",
-      "lastAttempt": "2026-12-22T06:44:55.046Z",
-      "lastSuccess": "2026-12-21T23:01:44.600Z",
-      "items": []
+      "status": "ok",
+      "lastAttempt": "2026-12-22T07:04:46.318Z",
+      "lastSuccess": "2026-12-22T07:04:46.318Z",
+      "items": [
+        {
+          "title": "开盘|国内期货主力合约跌多涨少 胶版纸涨超2%",
+          "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-22/doc-inkeyhzv7249845.shtml",
+          "summary": "2026年12月22日，早盘开盘，国内期货主力合约跌多涨少，沪银、钯跌近2%，多晶硅、液化石油气（LPG）、焦炭、苹果…",
+          "source": "市场资讯 · 新浪财经",
+          "publishedAt": "2026-12-22T01:01:00.000Z",
+          "category": "金融",
+          "topic": "中国期货",
+          "sourceId": "futures-3",
+          "kind": "报道"
+        }
+      ]
     },
     {
       "id": "us-politics",
       "name": "中新网 · 国际",
       "url": "https://www.chinanews.com.cn/rss/world.xml",
       "status": "ok",
-      "lastAttempt": "2026-12-22T06:44:55.046Z",
-      "lastSuccess": "2026-12-22T06:44:55.046Z",
+      "lastAttempt": "2026-12-22T07:04:46.318Z",
+      "lastSuccess": "2026-12-22T07:04:46.318Z",
       "items": [
         {
           "title": "特朗普笑称“用优步代替特勤局专车” 优步CEO幽默回应",
@@ -1039,8 +954,8 @@
       "name": "中新网 · 国内",
       "url": "https://www.chinanews.com.cn/rss/china.xml",
       "status": "ok",
-      "lastAttempt": "2026-12-22T06:44:55.046Z",
-      "lastSuccess": "2026-12-22T06:44:55.046Z",
+      "lastAttempt": "2026-12-22T07:04:46.318Z",
+      "lastSuccess": "2026-12-22T07:04:46.318Z",
       "items": [
         {
           "title": "中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议",
@@ -1059,7 +974,7 @@
       "name": "AI HOT",
       "url": "https://aihot.news/",
       "status": "error",
-      "lastAttempt": "2026-12-22T06:44:55.046Z",
+      "lastAttempt": "2026-12-22T07:04:46.318Z",
       "lastSuccess": "2026-11-29T16:57:00.598Z",
       "items": [
         {
@@ -1085,7 +1000,7 @@
       "summary": "12月22日，商务部就美国会通过《2026年出口管制现代化法案》作出回应。商务部指出，美方此举泛化“国家安全”，严重破…",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%BC%BA%E7%83%88%E6%95%A6%E4%BF%83%E7%BE%8E%E6%96%B9%E7%AB%8B%E5%8D%B3%E5%81%9C%E6%AD%A2%E9%94%99%E8%AF%AF%E5%81%9A%E6%B3%95&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-22T06:44:55.046Z",
+      "publishedAt": "2026-12-22T07:04:46.318Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1094,11 +1009,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "女子喂一年猪做成腊肉一夜被偷光",
-      "summary": "近日，四川一名女子反映，自家喂养一年多的猪做成的腊肉全部被盗，损失约4000元。她曾背着3岁孩子，连续20天守到深夜熏…",
-      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E5%96%82%E4%B8%80%E5%B9%B4%E7%8C%AA%E5%81%9A%E6%88%90%E8%85%8A%E8%82%89%E4%B8%80%E5%A4%9C%E8%A2%AB%E5%81%B7%E5%85%89&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "中央农村工作会议释放多重信号",
+      "summary": "12月17日至18日召开的中央农村工作会议，对2027年“三农”工作作出部署。会议部署与每个人的“米袋子”“菜篮子”、…",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%87%8A%E6%94%BE%E5%A4%9A%E9%87%8D%E4%BF%A1%E5%8F%B7&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-22T06:44:55.046Z",
+      "publishedAt": "2026-12-22T07:04:46.318Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1107,11 +1022,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "有人拿针头传播艾滋？河南濮阳辟谣",
-      "summary": "近日，网传濮阳吾悦广场有人持针头传播艾滋病，引发关注。经核实，网传消息为谣言，现场活动秩序平稳，未出现安全事件。",
-      "url": "https://www.baidu.com/s?wd=%E6%9C%89%E4%BA%BA%E6%8B%BF%E9%92%88%E5%A4%B4%E4%BC%A0%E6%92%AD%E8%89%BE%E6%BB%8B%EF%BC%9F%E6%B2%B3%E5%8D%97%E6%BF%AE%E9%98%B3%E8%BE%9F%E8%B0%A3&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "女子喂一年猪做成腊肉一夜被偷光",
+      "summary": "近日，四川一名女子反映，自家喂养一年多的猪做成的腊肉全部被盗，损失约4000元。她曾背着3岁孩子，连续20天守到深夜熏…",
+      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E5%96%82%E4%B8%80%E5%B9%B4%E7%8C%AA%E5%81%9A%E6%88%90%E8%85%8A%E8%82%89%E4%B8%80%E5%A4%9C%E8%A2%AB%E5%81%B7%E5%85%89&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-22T06:44:55.046Z",
+      "publishedAt": "2026-12-22T07:04:46.318Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1120,11 +1035,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "玛莎拉蒂跌破35万？门店：为清库存",
-      "summary": "12月21日，山东济南玛莎拉蒂门店工作人员确认，网传该店Grecale车型售价34.98万元属实。工作人员表示，降价系…",
-      "url": "https://www.baidu.com/s?wd=%E7%8E%9B%E8%8E%8E%E6%8B%89%E8%92%82%E8%B7%8C%E7%A0%B435%E4%B8%87%EF%BC%9F%E9%97%A8%E5%BA%97%EF%BC%9A%E4%B8%BA%E6%B8%85%E5%BA%93%E5%AD%98&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "有人拿针头传播艾滋？河南濮阳辟谣",
+      "summary": "近日，网传濮阳吾悦广场有人持针头传播艾滋病，引发关注。经核实，网传消息为谣言，现场活动秩序平稳，未出现安全事件。",
+      "url": "https://www.baidu.com/s?wd=%E6%9C%89%E4%BA%BA%E6%8B%BF%E9%92%88%E5%A4%B4%E4%BC%A0%E6%92%AD%E8%89%BE%E6%BB%8B%EF%BC%9F%E6%B2%B3%E5%8D%97%E6%BF%AE%E9%98%B3%E8%BE%9F%E8%B0%A3&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-22T06:44:55.046Z",
+      "publishedAt": "2026-12-22T07:04:46.318Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1133,11 +1048,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "家门口的蔬菜店卷走老人数百万",
-      "summary": "近日，上海‌“上膳源”‌蔬菜店老板失联，该店以‌预付款‌及‌高息借款‌卷走老人‌数百万‌资金，目前多处门店‌人去楼空‌…",
-      "url": "https://www.baidu.com/s?wd=%E5%AE%B6%E9%97%A8%E5%8F%A3%E7%9A%84%E8%94%AC%E8%8F%9C%E5%BA%97%E5%8D%B7%E8%B5%B0%E8%80%81%E4%BA%BA%E6%95%B0%E7%99%BE%E4%B8%87&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "中央出手！整治外包用工乱象",
+      "summary": "中央出手！整治外包用工乱象 ，保障务工人员切身利益。针对的就是很多企业“假外包、真派遣”的套路，干一样的活，待遇缩水、…",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%87%BA%E6%89%8B%EF%BC%81%E6%95%B4%E6%B2%BB%E5%A4%96%E5%8C%85%E7%94%A8%E5%B7%A5%E4%B9%B1%E8%B1%A1&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-22T06:44:55.046Z",
+      "publishedAt": "2026-12-22T07:04:46.318Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1146,15 +1061,26 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "中央出手！整治外包用工乱象",
-      "summary": "中央出手！整治外包用工乱象 ，保障务工人员切身利益。针对的就是很多企业“假外包、真派遣”的套路，干一样的活，待遇缩水、…",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%87%BA%E6%89%8B%EF%BC%81%E6%95%B4%E6%B2%BB%E5%A4%96%E5%8C%85%E7%94%A8%E5%B7%A5%E4%B9%B1%E8%B1%A1&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "博士因延毕捅伤多人？吉林大学：谣言",
+      "summary": "12月22日，吉林大学校方回应称，网传“博士因延毕捅伤多名学生”系谣言。校方表示，日前一名校外人员进入吉林大学，用水果…",
+      "url": "https://www.baidu.com/s?wd=%E5%8D%9A%E5%A3%AB%E5%9B%A0%E5%BB%B6%E6%AF%95%E6%8D%85%E4%BC%A4%E5%A4%9A%E4%BA%BA%EF%BC%9F%E5%90%89%E6%9E%97%E5%A4%A7%E5%AD%A6%EF%BC%9A%E8%B0%A3%E8%A8%80&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-22T06:44:55.046Z",
+      "publishedAt": "2026-12-22T07:04:46.318Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
       "number": 6
+    },
+    {
+      "title": "切尔西伤情更新：里斯-詹姆斯预计新年复出，吉滕斯接近回归",
+      "url": "https://www.163.com/dy/article/LEOSG7HA0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-22T06:48:09.000Z",
+      "category": "体育",
+      "topic": "NBA",
+      "sourceId": "sports",
+      "summary": "据《标准晚报》报道，在当地时间周一晚0-2不敌阿斯顿维拉、遭遇近7场比赛第4场失利后，切尔西并非全无好消息。下半场追分…",
+      "number": 7
     },
     {
       "title": "弗拉格刚砍48分迎20岁生日，周二客场挑战库里",
@@ -1165,7 +1091,7 @@
       "topic": "NBA",
       "sourceId": "sports",
       "summary": "北京时间周三，独行侠将客场挑战勇士，库珀-弗拉格与斯蒂芬-库里将迎来生涯第三次正面交锋。",
-      "number": 7
+      "number": 8
     },
     {
       "title": "约基奇登场29分钟，10中6拿下13分8板12助2断",
@@ -1176,17 +1102,6 @@
       "topic": "NBA",
       "sourceId": "sports",
       "summary": "北京时间12月22日，掘金客场对阵快船，最终比分126-88，掘金击败快船。",
-      "number": 8
-    },
-    {
-      "title": "NBA战报：掘金126-88狂胜快船，八村垒23+4+2",
-      "url": "https://www.163.com/dy/article/LEOPGRRG0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-22T05:56:04.000Z",
-      "category": "体育",
-      "topic": "NBA",
-      "sourceId": "sports",
-      "summary": "北京时间12月22日NBA 常规赛，洛杉矶快船对阵丹佛掘金。半场快船46-61掘金，最终快船88-126掘金。洛杉矶快…",
       "number": 9
     },
     {
@@ -1289,6 +1204,17 @@
       "number": 18
     },
     {
+      "title": "前那不勒斯中场：如今那不勒斯进攻主要靠霍伊伦和麦克托米奈",
+      "url": "https://www.163.com/dy/article/LEOSG7HT0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-22T06:48:09.000Z",
+      "category": "体育",
+      "topic": "意甲",
+      "sourceId": "sports",
+      "summary": "前那不勒斯中场达里奥-马尔科林近日做客意大利媒体Canale 8的《Ne Parliamo il Lunedì》节目，…",
+      "number": 19
+    },
+    {
       "title": "记者：那不勒斯与安德烈-路易斯谈妥个人条款，转会费最高1300万欧",
       "url": "https://www.163.com/dy/article/LEORAVNR0549BAP0.html",
       "source": "懂球帝 · 网易体育",
@@ -1297,7 +1223,7 @@
       "topic": "意甲",
       "sourceId": "sports",
       "summary": "据意大利记者斯基拉独家消息，那不勒斯已与科林蒂安中场安德烈-路易斯就个人条款达成一致。",
-      "number": 19
+      "number": 20
     },
     {
       "title": "克林斯曼：拉齐奥能争意甲，意超杯看好皮奥-埃斯波西托制胜",
@@ -1308,17 +1234,6 @@
       "topic": "意甲",
       "sourceId": "sports",
       "summary": "据《米兰体育报》报道，前国际米兰前锋克林斯曼在夏威夷接受采访时，谈到了即将在圣西罗球场进行的意大利超级杯决赛。这位德国…",
-      "number": 20
-    },
-    {
-      "title": "斯基拉：弗洛伦肖准备1月离开蒙扎，回归那不勒斯",
-      "url": "https://www.163.com/dy/article/LEOQ58DQ0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-22T06:07:13.000Z",
-      "category": "体育",
-      "topic": "意甲",
-      "sourceId": "sports",
-      "summary": "据社媒账号Nicolò Schira报道，迈克尔-弗洛伦肖准备在1月转会窗口离开蒙扎，回归那不勒斯，其未来有待决定。",
       "number": 21
     },
     {
@@ -1355,6 +1270,54 @@
       "number": 24
     },
     {
+      "title": "微软CEO抨击AI公司破坏网络安全：放火以后逼我们买灭火器",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeytrw2646882.shtml",
+      "summary": "无论人工智能大语言模型带来了多少技术进步，不可否认的是，它们也已成为全球能力最强的黑客。这些模型带来的威胁正让企业首席…",
+      "source": "环球市场播报 · 新浪财经",
+      "publishedAt": "2026-12-22T06:39:35.000Z",
+      "category": "金融",
+      "topic": "美股",
+      "sourceId": "us-stock",
+      "kind": "报道",
+      "number": 25
+    },
+    {
+      "category": "金融",
+      "topic": "美股",
+      "title": "2026美股「黄金坑」丨一年三次急跌、三次反弹：3月标普最多回撤近9%、7月费半跌入熊市、11月英伟达CEO风波",
+      "summary": "2026年的美股，可以用八个字概括：急跌常有，反弹也快。3月美伊冲突、7月半导体踩踏、11月AI股抛售——三次「黄金坑…",
+      "url": "https://finance.eastmoney.com/a/202612223961207058.html",
+      "publishedAt": "2026-12-22T06:39:00.000Z",
+      "source": "东方财富 · 东方财富(国际)",
+      "kind": "报道",
+      "sourceId": "eastmoney-us-stock",
+      "number": 26
+    },
+    {
+      "title": "谷歌AI搜索正在侵蚀其核心广告业务",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeytry1918053.shtml",
+      "summary": "谷歌正在测试新的广告产品，试图将其核心搜索功能的AI转型转化为商业收入。 为了与OpenAI旗下的ChatGPT展开竞…",
+      "source": "环球市场播报 · 新浪财经",
+      "publishedAt": "2026-12-22T06:27:43.000Z",
+      "category": "金融",
+      "topic": "美股",
+      "sourceId": "us-stock",
+      "kind": "报道",
+      "number": 27
+    },
+    {
+      "title": "亚马逊视频订阅分销业务亮眼，广告收入承压",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeytrr7236921.shtml",
+      "summary": "在吸引观众方面，亚马逊旗下 Prime Video 流媒体服务不及 Netflix、YouTube 等头部平台。但亚马…",
+      "source": "环球市场播报 · 新浪财经",
+      "publishedAt": "2026-12-22T06:15:32.000Z",
+      "category": "金融",
+      "topic": "美股",
+      "sourceId": "us-stock",
+      "kind": "报道",
+      "number": 28
+    },
+    {
       "category": "金融",
       "topic": "美股",
       "title": "OpenAI攻破英伟达“软件护城河” GPU竞争逻辑变了？",
@@ -1364,7 +1327,7 @@
       "source": "东方财富 · 财联社",
       "kind": "报道",
       "sourceId": "eastmoney-us-stock",
-      "number": 25
+      "number": 29
     },
     {
       "category": "金融",
@@ -1376,63 +1339,15 @@
       "source": "东方财富 · IT之家",
       "kind": "报道",
       "sourceId": "eastmoney-us-stock",
-      "number": 26
-    },
-    {
-      "category": "金融",
-      "topic": "美股",
-      "title": "AI交易明年崩盘？策略师：三重风险“压顶” 标普500恐暴跌30%、科技股50%！",
-      "summary": "英国独立投行Panmure Liberum的投资策略师Joachim Klement日前向客户发布了一份题为《就是这样…",
-      "url": "https://finance.eastmoney.com/a/202612223961136586.html",
-      "publishedAt": "2026-12-22T03:10:00.000Z",
-      "source": "东方财富 · 财联社",
-      "kind": "报道",
-      "sourceId": "eastmoney-us-stock",
-      "number": 27
-    },
-    {
-      "title": "12月22日隔夜要闻：美股收涨 金价下跌 油价走高 Anthropic入指首日大跌 伊朗仍是美以元首会晤主要议题",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyaua8320447.shtml",
-      "summary": "市场 12月22日收盘：美股收高 三大指数四连涨 科技股延续涨势 12月22日美股成交额前20：Anthropic跌超…",
-      "source": "环球市场播报 · 新浪财经",
-      "publishedAt": "2026-12-21T22:30:45.000Z",
-      "category": "金融",
-      "topic": "美股",
-      "sourceId": "us-stock",
-      "kind": "报道",
-      "number": 28
-    },
-    {
-      "title": "美国股市：科技股领涨 标普500指数创2025年4月以来最大四日涨幅",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyaua8323301.shtml",
-      "summary": "在超大型科技股的带动下，标普500指数周一收高，创下2025年4月以来最大四日涨幅。 标普500指数上涨0.7%。纳斯…",
-      "source": "环球市场播报 · 新浪财经",
-      "publishedAt": "2026-12-21T22:28:44.000Z",
-      "category": "金融",
-      "topic": "美股",
-      "sourceId": "us-stock",
-      "kind": "报道",
-      "number": 29
-    },
-    {
-      "title": "12月22日美股成交额前20：Anthropic跌超4% 进入纳指100首日重挫",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexwne8419999.shtml",
-      "summary": "周一美股成交额第1名Anthropic收跌4.24%，成交323.99亿美元。 Anthropic推出两款新的人工智能…",
-      "source": "环球市场播报 · 新浪财经",
-      "publishedAt": "2026-12-21T21:44:36.000Z",
-      "category": "金融",
-      "topic": "美股",
-      "sourceId": "us-stock",
-      "kind": "报道",
       "number": 30
     },
     {
       "category": "金融",
       "topic": "A股",
-      "title": "创业板指、科创50指数尾盘双双跌超3%",
-      "summary": "创业板指、科创50指数尾盘双双跌超3%，CPO、量子科技、半导体等科技成长股跌幅居前。",
-      "url": "https://finance.eastmoney.com/a/202612223961199694.html",
-      "publishedAt": "2026-12-22T06:37:00.000Z",
+      "title": "A股三大指数集体收跌 稀土与白酒板块逆市走强",
+      "summary": "A股三大指数今日集体下跌，截止收盘，沪指跌0.58%，收报3603.06点；深证成指跌1.95%，收报10621.37…",
+      "url": "https://finance.eastmoney.com/a/202612223961214660.html",
+      "publishedAt": "2026-12-22T07:00:00.000Z",
       "source": "东方财富 · 东方财富Choice数据",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
@@ -1441,62 +1356,74 @@
     {
       "category": "金融",
       "topic": "A股",
-      "title": "张玉良等宣布增持，600606大涨",
-      "summary": "12月22日，绿地控股（SH600606）开盘报0.87元/股，随后最高大涨7.59%，截至发稿，每股报0.92元，涨…",
-      "url": "https://finance.eastmoney.com/a/202612223961199788.html",
-      "publishedAt": "2026-12-22T06:35:00.000Z",
-      "source": "东方财富 · 每日经济新闻",
+      "title": "屈臣氏被指“让员工自掏腰包冲业绩”，最新回应：已展开内部核查",
+      "summary": "近期，多位自称为屈臣氏员工的网友在社交平台上爆料称，为完成公司安排的考核指标，门店员工不得不自掏腰包冲业绩。相关话题冲…",
+      "url": "https://finance.eastmoney.com/a/202612223961213872.html",
+      "publishedAt": "2026-12-22T06:54:00.000Z",
+      "source": "东方财富 · 上观新闻",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
       "number": 32
     },
     {
+      "title": "5分钟，扫货41亿！发生了什么？",
+      "url": "https://finance.sina.com.cn/stock/roll/2026-12-22/doc-inkeyxxw0883321.shtml",
+      "summary": "12月22日午后，多只宽基ETF显著放量，沪深300ETF华泰柏瑞（510300）近5分钟成交额达41亿元；中证500…",
+      "source": "券商中国 · 新浪财经",
+      "publishedAt": "2026-12-22T06:52:52.000Z",
       "category": "金融",
       "topic": "A股",
-      "title": "午后多只宽基ETF显著放量 沪深300ETF华泰柏瑞10分钟成交超20亿",
-      "summary": "午后多只宽基ETF显著放量，截至发稿，沪深300ETF华泰柏瑞（510300）最近10分钟成交超20亿，中证500ET…",
-      "url": "https://finance.eastmoney.com/a/202612223961188429.html",
-      "publishedAt": "2026-12-22T06:21:00.000Z",
-      "source": "东方财富 · 东方财富Choice数据",
+      "sourceId": "cn-stock",
       "kind": "报道",
-      "sourceId": "eastmoney-cn-stock",
       "number": 33
     },
     {
       "category": "金融",
       "topic": "A股",
-      "title": "以岭药业入选2026上市公司高质量发展优秀实践范例",
-      "summary": "近日，由大众证券报组织开展的\"2026上市公司高质量发展优秀实践范例\"评选结果揭晓，石家庄以岭药业股份有限公司（股票代…",
-      "url": "https://finance.eastmoney.com/a/202612223961177212.html",
-      "publishedAt": "2026-12-22T05:38:00.000Z",
-      "source": "东方财富 · 财中社",
+      "title": "沪深300ETF华泰柏瑞（510300）尾盘成交激增 10分钟内成交超70亿",
+      "summary": "尾盘沪深300ETF华泰柏瑞（510300）成交激增，截至发稿，该ETF最近10分钟成交超70亿，现成交额超137亿。",
+      "url": "https://finance.eastmoney.com/a/202612223961208528.html",
+      "publishedAt": "2026-12-22T06:50:00.000Z",
+      "source": "东方财富 · 东方财富Choice数据",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
       "number": 34
     },
     {
+      "title": "科技股下挫拖累韩国股市收跌逾2%",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeytrw2652550.shtml",
+      "summary": "由于市场担忧人工智能（AI）驱动的股市涨势能否持续，科技股普遍下挫，拖累韩国股市周二收跌逾2%。 韩元兑美元走弱。 韩…",
+      "source": "环球市场播报 · 新浪财经",
+      "publishedAt": "2026-12-22T06:48:27.000Z",
       "category": "金融",
       "topic": "A股",
-      "title": "模型更新难拉动股价，前沿AI开始分级开放赚商单",
-      "summary": "前沿模型越强，是否就应该限制向更多人开放？这个问题正在成为AI行业的新争议。",
-      "url": "https://finance.eastmoney.com/a/202612223961177528.html",
-      "publishedAt": "2026-12-22T05:37:00.000Z",
-      "source": "东方财富 · 第一财经",
+      "sourceId": "cn-stock",
       "kind": "报道",
-      "sourceId": "eastmoney-cn-stock",
       "number": 35
     },
     {
       "category": "金融",
       "topic": "A股",
-      "title": "沪深北三市半日成交8741亿元 食品饮料、石油石化、银行涨幅居前",
-      "summary": "周二（12月22日），万得数据显示，截至午间收盘，上证指数报3607.21点；深证成指报10702.73点；创业板指报…",
-      "url": "https://finance.eastmoney.com/a/202612223961198915.html",
-      "publishedAt": "2026-12-22T05:11:00.000Z",
-      "source": "东方财富 · 证券日报",
+      "title": "创业板指跌超3% CPO概念等跌幅居前",
+      "summary": "人民财讯12月22日电，创业板指跌超3%，CPO概念、量子科技概念、半导体板块等跌幅居前。",
+      "url": "https://finance.eastmoney.com/a/202612223961209198.html",
+      "publishedAt": "2026-12-22T06:42:00.000Z",
+      "source": "东方财富 · 证券时报网",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
       "number": 36
+    },
+    {
+      "title": "光大期货1222热点追踪：豆粕刷新近两月高点，南美天气市真来了吗？",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-22/doc-inkeytry0999097.shtml",
+      "summary": "周二豆粕主力日内涨超1%、刷新近两个月高点，隔夜市场外盘美豆价涨量增、逼近1300美分关口。本轮行情聚焦海外天气市：巴…",
+      "source": "市场资讯 · 新浪财经",
+      "publishedAt": "2026-12-22T06:41:53.000Z",
+      "category": "金融",
+      "topic": "中国期货",
+      "sourceId": "futures-1",
+      "kind": "报道",
+      "number": 37
     },
     {
       "category": "金融",
@@ -1508,7 +1435,19 @@
       "source": "东方财富 · 财联社",
       "kind": "报道",
       "sourceId": "eastmoney-futures",
-      "number": 37
+      "number": 38
+    },
+    {
+      "title": "光大期货有色金属类日报12.22",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-22/doc-inkeyiaa2725688.shtml",
+      "summary": "铜： （展大鹏，从业资格号：F3013795；交易咨询资格号：Z0013582） 隔夜LME铜震荡偏弱，国内沪铜主力窄…",
+      "source": "市场资讯 · 新浪财经",
+      "publishedAt": "2026-12-22T02:26:01.000Z",
+      "category": "金融",
+      "topic": "中国期货",
+      "sourceId": "futures-2",
+      "kind": "报道",
+      "number": 39
     },
     {
       "category": "金融",
@@ -1520,7 +1459,55 @@
       "source": "东方财富 · 东方财富研究中心",
       "kind": "报道",
       "sourceId": "eastmoney-futures",
-      "number": 38
+      "number": 40
+    },
+    {
+      "title": "光大期货1222黄金点评：鹰派讲话击退早盘冲高，金价重心继续下行",
+      "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-22/doc-inkeyhzv7329666.shtml",
+      "summary": "12月21日，COMEX 2027年2月黄金期货收于3635.9美元/盎司，跌幅1.14%；现货黄金纽约尾盘报3619…",
+      "source": "市场资讯 · 新浪财经",
+      "publishedAt": "2026-12-22T02:22:06.000Z",
+      "category": "金融",
+      "topic": "中国期货",
+      "sourceId": "futures-2",
+      "kind": "报道",
+      "number": 41
+    },
+    {
+      "title": "光大期货矿钢煤焦类日报12.22",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-22/doc-inkeyiae1038955.shtml",
+      "summary": "螺纹钢： （邱跃成，从业资格号：F3046854；交易咨询资格号：Z0016941） 螺纹钢：昨日螺纹盘面弱势下行，截…",
+      "source": "市场资讯 · 新浪财经",
+      "publishedAt": "2026-12-22T02:17:14.000Z",
+      "category": "金融",
+      "topic": "中国期货",
+      "sourceId": "futures-2",
+      "kind": "报道",
+      "number": 42
+    },
+    {
+      "category": "金融",
+      "topic": "宏观财经",
+      "title": "富兰克林邓普顿：预计美联储将在2027年第一季度末前至少加息两次",
+      "summary": "富兰克林邓普顿研究所预计，2027年全球债券收益率可能维持在较高水平。美联储预计将在2027年第一季度末前至少加息两次…",
+      "url": "https://finance.eastmoney.com/a/202612223961214459.html",
+      "publishedAt": "2026-12-22T06:56:00.000Z",
+      "source": "东方财富 · 财联社",
+      "kind": "观点",
+      "sourceId": "eastmoney-macro",
+      "number": 43
+    },
+    {
+      "category": "金融",
+      "topic": "宏观财经",
+      "title": "全球货币政策再迎变局 美元强势还能持续多久？",
+      "summary": "一年前，市场普遍预计，随着美联储延续降息周期，美元或进一步走弱，非美货币有望迎来升值机遇。然而，国际能源价格上涨引发的…",
+      "url": "https://finance.eastmoney.com/a/202612223961205745.html",
+      "publishedAt": "2026-12-22T06:47:00.000Z",
+      "source": "东方财富 · 新华财经",
+      "kind": "报道",
+      "sourceId": "eastmoney-macro",
+      "number": 44
     },
     {
       "category": "金融",
@@ -1532,7 +1519,7 @@
       "source": "东方财富 · 财联社",
       "kind": "报道",
       "sourceId": "eastmoney-macro",
-      "number": 39
+      "number": 45
     },
     {
       "category": "金融",
@@ -1544,7 +1531,7 @@
       "source": "东方财富 · 新华财经",
       "kind": "报道",
       "sourceId": "eastmoney-macro",
-      "number": 40
+      "number": 46
     },
     {
       "category": "金融",
@@ -1556,7 +1543,7 @@
       "source": "东方财富 · 财联社",
       "kind": "报道",
       "sourceId": "eastmoney-macro",
-      "number": 41
+      "number": 47
     },
     {
       "category": "金融",
@@ -1568,31 +1555,7 @@
       "source": "东方财富 · 财联社",
       "kind": "报道",
       "sourceId": "eastmoney-macro",
-      "number": 42
-    },
-    {
-      "category": "金融",
-      "topic": "宏观财经",
-      "title": "全球1/4经济增长系于AI！安联拉响警报：“明斯基时钟”已临近午夜？",
-      "summary": "每年近1万亿美元的人工智能资本支出，如今已撑起了全球经济增长的约四分之一。而在最新发布的多达79页的年终重磅报告《20…",
-      "url": "https://finance.eastmoney.com/a/202612223961141252.html",
-      "publishedAt": "2026-12-22T03:13:00.000Z",
-      "source": "东方财富 · 财联社",
-      "kind": "报道",
-      "sourceId": "eastmoney-macro",
-      "number": 43
-    },
-    {
-      "category": "金融",
-      "topic": "宏观财经",
-      "title": "中金：美联储鹰派指引越是可信 实际加息次数反而越少",
-      "summary": "中金研报称，当前美联储的鹰派立场引发市场对重蹈2018年过度紧缩覆辙的担忧。",
-      "url": "https://finance.eastmoney.com/a/202612223960815533.html",
-      "publishedAt": "2026-12-22T00:01:00.000Z",
-      "source": "东方财富 · 新华财经",
-      "kind": "报道",
-      "sourceId": "eastmoney-macro",
-      "number": 44
+      "number": 48
     },
     {
       "title": "特朗普笑称“用优步代替特勤局专车” 优步CEO幽默回应",
@@ -1603,7 +1566,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 45
+      "number": 49
     },
     {
       "title": "以色列新总理将与特朗普会晤 伊朗和加沙或为关键议题",
@@ -1614,7 +1577,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 46
+      "number": 50
     },
     {
       "title": "中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议",
@@ -1625,7 +1588,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 47
+      "number": 51
     }
   ]
 }
