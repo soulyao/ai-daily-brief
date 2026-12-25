@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-25T06:02:51.472Z",
+  "collectedAt": "2026-12-25T07:02:26.777Z",
   "topics": {
     "时事": [
       "百度热搜"
@@ -38,9 +38,21 @@
       "name": "百度热搜 · 时事",
       "url": "https://top.baidu.com/board?tab=realtime",
       "status": "ok",
-      "lastAttempt": "2026-12-25T06:02:51.472Z",
-      "lastSuccess": "2026-12-25T06:02:51.472Z",
+      "lastAttempt": "2026-12-25T07:02:26.777Z",
+      "lastSuccess": "2026-12-25T07:02:26.777Z",
       "items": [
+        {
+          "category": "时事",
+          "topic": "百度热搜",
+          "title": "研究生培养新方式来了",
+          "summary": "近日，国务院学位委员会印发管理办法，提出试点实施“学位+专项”研究生培养方式。该方式旨在精准快速响应国家战略需求，以项…",
+          "url": "https://www.baidu.com/s?wd=%E7%A0%94%E7%A9%B6%E7%94%9F%E5%9F%B9%E5%85%BB%E6%96%B0%E6%96%B9%E5%BC%8F%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+          "source": "百度热搜",
+          "publishedAt": "2026-12-25T07:02:26.777Z",
+          "timeLabel": "热搜采集",
+          "linkLabel": "查看相关新闻",
+          "sourceId": "baidu"
+        },
         {
           "category": "时事",
           "topic": "百度热搜",
@@ -48,7 +60,7 @@
           "summary": "这两天，全国住房城乡建设工作会议在京召开。会议预计2026年实施城市更新项目近4.8万个，涵盖改造老旧小区、加装电梯等…",
           "url": "https://www.baidu.com/s?wd=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2026-12-25T06:02:51.472Z",
+          "publishedAt": "2026-12-25T07:02:26.777Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -60,7 +72,19 @@
           "summary": "2026年12月25日，广东医科大学附属医院通报称，已成立专项工作组配合调查，并暂停当班技师临床工作。此前12月21日…",
           "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2026-12-25T06:02:51.472Z",
+          "publishedAt": "2026-12-25T07:02:26.777Z",
+          "timeLabel": "热搜采集",
+          "linkLabel": "查看相关新闻",
+          "sourceId": "baidu"
+        },
+        {
+          "category": "时事",
+          "topic": "百度热搜",
+          "title": "骗了700万人的视频 作者被抓了",
+          "summary": "12月17日，湖南慈利县法院宣判一起AI造谣案：马某某编造“张家界大峡谷玻璃桥垮塌”视频，播放量达701.9万次，因编…",
+          "url": "https://www.baidu.com/s?wd=%E9%AA%97%E4%BA%86700%E4%B8%87%E4%BA%BA%E7%9A%84%E8%A7%86%E9%A2%91+%E4%BD%9C%E8%80%85%E8%A2%AB%E6%8A%93%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+          "source": "百度热搜",
+          "publishedAt": "2026-12-25T07:02:26.777Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -72,7 +96,7 @@
           "summary": "近日，广州高三零模一道描绘“马车制造专业”毕业生面对汽车发明的漫画作文题引发热议。有人担忧加重学生焦虑，也有声音力挺。…",
           "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%A9%AC%E8%BD%A6%E4%B8%93%E4%B8%9A%E5%88%9A%E6%AF%95%E4%B8%9A+%E6%B1%BD%E8%BD%A6%E5%B7%B2%E6%9D%A5%E4%BA%86%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2026-12-25T06:02:51.472Z",
+          "publishedAt": "2026-12-25T07:02:26.777Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -80,35 +104,11 @@
         {
           "category": "时事",
           "topic": "百度热搜",
-          "title": "爱吃甜椒的天塌了",
-          "summary": "12月15日，上海通报地产农产品抽检结果，四团镇一批甜椒农残超标510倍。此前，甜椒因低热量被明星推崇为“身材管理神器…",
-          "url": "https://www.baidu.com/s?wd=%E7%88%B1%E5%90%83%E7%94%9C%E6%A4%92%E7%9A%84%E5%A4%A9%E5%A1%8C%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+          "title": "人社部澄清：这些APP都是骗钱的",
+          "summary": "12月24日，人力资源和社会保障部发布公告澄清：社保部门不会通过APP等方式对接发放社保待遇，更不会要求先行转账缴费。…",
+          "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E7%A4%BE%E9%83%A8%E6%BE%84%E6%B8%85%EF%BC%9A%E8%BF%99%E4%BA%9BAPP%E9%83%BD%E6%98%AF%E9%AA%97%E9%92%B1%E7%9A%84&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2026-12-25T06:02:51.472Z",
-          "timeLabel": "热搜采集",
-          "linkLabel": "查看相关新闻",
-          "sourceId": "baidu"
-        },
-        {
-          "category": "时事",
-          "topic": "百度热搜",
-          "title": "“北京有、首尔无”说明了什么",
-          "summary": "23日，韩国《朝鲜日报》发文反思首尔缺乏北京式的AI产业集群，指出韩国AI产业链各环节“各自为战”，硬件类企业占比近9…",
-          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8C%97%E4%BA%AC%E6%9C%89%E3%80%81%E9%A6%96%E5%B0%94%E6%97%A0%E2%80%9D%E8%AF%B4%E6%98%8E%E4%BA%86%E4%BB%80%E4%B9%88&sa=fyb_news&rsv_dl=fyb_news",
-          "source": "百度热搜",
-          "publishedAt": "2026-12-25T06:02:51.472Z",
-          "timeLabel": "热搜采集",
-          "linkLabel": "查看相关新闻",
-          "sourceId": "baidu"
-        },
-        {
-          "category": "时事",
-          "topic": "百度热搜",
-          "title": "搞好股市也是捂好千家万户的钱袋子",
-          "summary": "近日，浙江宣传发文指出搞好股市本质上也是捂好千家万户的钱袋子。文章强调需完善稳市机制，政府应做好制度建设与公平监管；同…",
-          "url": "https://www.baidu.com/s?wd=%E6%90%9E%E5%A5%BD%E8%82%A1%E5%B8%82%E4%B9%9F%E6%98%AF%E6%8D%82%E5%A5%BD%E5%8D%83%E5%AE%B6%E4%B8%87%E6%88%B7%E7%9A%84%E9%92%B1%E8%A2%8B%E5%AD%90&sa=fyb_news&rsv_dl=fyb_news",
-          "source": "百度热搜",
-          "publishedAt": "2026-12-25T06:02:51.472Z",
+          "publishedAt": "2026-12-25T07:02:26.777Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -120,41 +120,52 @@
       "name": "网易体育（署名媒体）",
       "url": "https://sports.163.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-25T06:02:51.472Z",
-      "lastSuccess": "2026-12-25T06:02:51.472Z",
+      "lastAttempt": "2026-12-25T07:02:26.777Z",
+      "lastSuccess": "2026-12-25T07:02:26.777Z",
       "items": [
         {
-          "title": "马刺26胜6负领跑联盟，圣诞夜再战尼克斯迎复仇战",
-          "url": "https://www.163.com/dy/article/LF0D7ECB0549BAP0.html",
+          "title": "热火vs凯尔特人伤病报告：维金斯复出，阿马里-威廉姆斯缺阵",
+          "url": "https://www.163.com/dy/article/LF0JTUAT0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-25T04:55:08.000Z",
+          "publishedAt": "2026-12-25T06:52:17.000Z",
           "category": "体育",
           "topic": "NBA",
           "sourceId": "sports",
-          "summary": "据美联社报道，NBA总决赛将在圣诞夜重演。北京时间12月26日，马刺将做客麦迪逊广场花园再战尼克斯——六个月前，正是在…",
+          "summary": "北京时间12月26日03:30，NBA常规赛热火客场对阵凯尔特人。赛前官方公布了本场比赛双方的最新伤病报告。",
           "number": 1
         },
         {
-          "title": "约基奇、祖巴茨母队，美媒：国青中锋赵博新加盟塞尔维亚球队",
-          "url": "https://www.163.com/dy/article/LF0D7DKK0549BAP0.html",
+          "title": "76人vs湖人伤病报告：恩比德、东契奇无法出战",
+          "url": "https://www.163.com/dy/article/LF0JTTMK0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-25T04:55:07.000Z",
+          "publishedAt": "2026-12-25T06:52:16.000Z",
           "category": "体育",
           "topic": "NBA",
           "sourceId": "sports",
-          "summary": "北京时间12月25日，据美媒“nbadraftpoint”消息，国青16岁中锋赵博新将加盟塞尔维亚俱乐部梅加（KK M…",
+          "summary": "北京时间12月26日06:00，NBA常规赛76人客场对阵湖人。赛前官方公布了本场比赛双方的最新伤病报告。",
           "number": 2
         },
         {
-          "title": "詹姆斯大概率出战圣诞大战，76人对阵湖人",
-          "url": "https://www.163.com/dy/article/LF09LP4T0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-25T03:53:04.000Z",
+          "title": "Shams：唐斯与尼克斯达成4年2.2亿美元的提前续约合同",
+          "url": "https://www.163.com/dy/article/LF0JTG9V0514R9KQ.html",
+          "source": "北青网-北京青年报 · 网易体育",
+          "publishedAt": "2026-12-25T06:52:03.000Z",
           "category": "体育",
           "topic": "NBA",
           "sourceId": "sports",
-          "summary": "据RotoWire报道，76人前锋詹姆斯因下背部及坐骨神经问题，在圣诞大战对阵湖人的比赛中被列为大概率出战。",
+          "summary": "北京时间12月25日，据记者Shams Charania报道，球员经纪人透露，纽约尼克斯全明星球员卡尔-安东尼-唐斯已…",
           "number": 3
+        },
+        {
+          "title": "韩媒：孙兴慜不仅会进球，英超99次绝佳机会排第7",
+          "url": "https://www.163.com/dy/article/LF0HBB660549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-25T06:07:10.000Z",
+          "category": "体育",
+          "topic": "英超",
+          "sourceId": "sports",
+          "summary": "韩国媒体《FourFourTwo韩国版》援引足球数据统计网站WhoScored于北京时间12月25日公布的榜单报道称，…",
+          "number": 4
         },
         {
           "title": "波切蒂诺强调曼联冬窗引援须具备“斗士精神”",
@@ -165,7 +176,7 @@
           "topic": "英超",
           "sourceId": "sports",
           "summary": "新华社伦敦12月24日电（记者马邦杰）曼联主教练波切蒂诺日前表示，球队在冬季转会窗期间引进的球员不仅要具备出色的竞技能…",
-          "number": 4
+          "number": 5
         },
         {
           "title": "旧将：尼奥尼能为利物浦省下1亿镑资金，他展现了超越年龄的成熟",
@@ -176,18 +187,18 @@
           "topic": "英超",
           "sourceId": "sports",
           "summary": "利物浦网发文报道，前利物浦中场唐-哈钦森认为，特雷-尼奥尼的崛起可能帮助利物浦在1月转会窗口省下约1亿英镑（1.28亿…",
-          "number": 5
+          "number": 6
         },
         {
-          "title": "利物浦战赫尔城！萨顿看好后者，希勒认为红军能获胜",
-          "url": "https://www.163.com/dy/article/LF01QSOQ0549BAP0.html",
+          "title": "马丁内斯单年西甲18球破队史纪录，率阿拉维斯9场不败",
+          "url": "https://www.163.com/dy/article/LF0I5BEF0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-25T01:36:03.000Z",
+          "publishedAt": "2026-12-25T06:21:23.000Z",
           "category": "体育",
-          "topic": "英超",
+          "topic": "西甲",
           "sourceId": "sports",
-          "summary": "利物浦官网发文报道，克里斯-萨顿与阿兰-希勒对利物浦节礼日客场对阵赫尔城的比赛给出截然不同的预测，萨顿看好赫尔城取胜，…",
-          "number": 6
+          "summary": "据《世界体育报》报道，自从在诺坎普1-6惨败给巴塞罗那后，阿拉维斯的反弹势头非常强劲。球队在西甲（6场）和国王杯（3场…",
+          "number": 7
         },
         {
           "title": "韩媒：马竞锋线乏力欲签巴雷拉，或影响李刚仁主力位置",
@@ -198,7 +209,7 @@
           "topic": "西甲",
           "sourceId": "sports",
           "summary": "据韩国媒体援引西班牙媒体报道称，如彗星般崛起的2005年生前锋古斯塔沃-巴雷拉正在成为即将到来的2027年1月冬窗最热…",
-          "number": 7
+          "number": 8
         },
         {
           "title": "联赛8连胜收官2026，西班牙前五级496队仅有巴萨和皇社C做到",
@@ -209,17 +220,6 @@
           "topic": "西甲",
           "sourceId": "sports",
           "summary": "2026年西班牙各级别联赛的比赛均已收官，《巴斯克日报》统计了在2026年收官阶段联赛表现最好的球队。",
-          "number": 8
-        },
-        {
-          "title": "德转西甲2026跌幅榜：维尼修斯、巴尔韦德下跌4000万欧最高",
-          "url": "https://www.163.com/dy/article/LEVMFCQG0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-24T22:17:31.000Z",
-          "category": "体育",
-          "topic": "西甲",
-          "sourceId": "sports",
-          "summary": "德转统计出了西甲球员2026年身价跌幅榜前10，皇家马德里两将维尼修斯和巴尔韦德下跌4000万欧元最高，马德里竞技中卫…",
           "number": 9
         },
         {
@@ -256,6 +256,17 @@
           "number": 12
         },
         {
+          "title": "都体：恩德里克直接拒绝加拉塔萨雷，AC米兰已与其达成协议",
+          "url": "https://www.163.com/dy/article/LF0JTTT50549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2026-12-25T06:52:16.000Z",
+          "category": "体育",
+          "topic": "意甲",
+          "sourceId": "sports",
+          "summary": "据意大利媒体《都灵体育报》报道，加拉塔萨雷此前希望租借皇家马德里前锋恩德里克，但这位20岁的巴西球员没有考虑对方的租借…",
+          "number": 13
+        },
+        {
           "title": "名宿阿戈斯蒂内利：那不勒斯进前四已没戏，但应优先补强防线",
           "url": "https://www.163.com/dy/article/LEVPA4020549BAP0.html",
           "source": "懂球帝 · 网易体育",
@@ -264,7 +275,7 @@
           "topic": "意甲",
           "sourceId": "sports",
           "summary": "那不勒斯需要在冬窗做出改变，以挽救至今令人失望的赛季。在安德烈-路易斯加盟后，球队仍需引援补强，部分球员的离队也可能重…",
-          "number": 13
+          "number": 14
         },
         {
           "title": "意甲12场1球，欧联157分钟1球3助，哈钦森两副面孔",
@@ -275,18 +286,29 @@
           "topic": "意甲",
           "sourceId": "sports",
           "summary": "据意大利媒体MilanNews援引FotMob数据报道，AC米兰本赛季看到的是一位拥有两副面孔的奥马里-哈钦森，他在联…",
-          "number": 14
+          "number": 15
         },
         {
-          "title": "意媒：那不勒斯有意尤文小将利契纳，与国米尤文争瓦雷拉",
-          "url": "https://www.163.com/dy/article/LEVO3M9F0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-24T22:46:05.000Z",
+          "title": "2027谁将重返前十？官方看好郑钦文！",
+          "url": "https://www.163.com/dy/article/LF0IE7L105298CTE.html",
+          "source": "网球之家 · 网易体育",
+          "publishedAt": "2026-12-25T06:26:19.000Z",
           "category": "体育",
-          "topic": "意甲",
+          "topic": "网球",
           "sourceId": "sports",
-          "summary": "据意大利媒体《晨报》报道，那不勒斯的引援目标中还包括一名尤文图斯旗下的年轻球员。俱乐部正重点关注19岁的边路攻击手利契…",
-          "number": 15
+          "summary": "“没有人愿意在自己所在的半区抽到她，进入 2027 年，她的实际状态要高于当前排名所反映的水平。” 这是WTA官网头条…",
+          "number": 16
+        },
+        {
+          "title": "希望像德约那样一直保持求胜欲，不想像24年那样只高光一瞬",
+          "url": "https://www.163.com/dy/article/LF0IDIR205298CTE.html",
+          "source": "网球之家 · 网易体育",
+          "publishedAt": "2026-12-25T06:25:58.000Z",
+          "category": "体育",
+          "topic": "网球",
+          "sourceId": "sports",
+          "summary": "最近，中国一姐郑钦文接受了《南华早报》的专访，在这篇专访中，她主要是提到了自己对于新赛季的期待就是保持稳定、保持求胜欲…",
+          "number": 17
         },
         {
           "title": "德雷珀宣布退出2027澳网：不是放弃，而是选择更稳的复出路线",
@@ -297,28 +319,6 @@
           "topic": "网球",
           "sourceId": "sports",
           "summary": "继辛纳、贝雷蒂尼之后，又一位名将宣布退出2027年澳网。",
-          "number": 16
-        },
-        {
-          "title": "锦织圭：德约科维奇是最难对付的对手，想拿一分都难",
-          "url": "https://www.163.com/dy/article/LEVPABIM0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-24T23:07:12.000Z",
-          "category": "体育",
-          "topic": "网球",
-          "sourceId": "sports",
-          "summary": "已于10月1日正式退役的锦织圭近日做客播客节目《Courtside Cafe》，回顾了自己的职业生涯。在谈到费德勒和纳…",
-          "number": 17
-        },
-        {
-          "title": "德雷珀宣布退出澳网，将逐步恢复状态",
-          "url": "https://www.163.com/dy/article/LEVONNQS0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-24T22:57:02.000Z",
-          "category": "体育",
-          "topic": "网球",
-          "sourceId": "sports",
-          "summary": "英国选手德雷珀宣布退出明年1月的澳网。这位25岁的左手将此前因手臂伤势无缘正赛，周二曾出现在资格赛名单中，但考虑到漫长…",
           "number": 18
         }
       ]
@@ -328,28 +328,28 @@
       "name": "东方财富 · 美股",
       "url": "https://stock.eastmoney.com/america.html",
       "status": "ok",
-      "lastAttempt": "2026-12-25T06:02:51.472Z",
-      "lastSuccess": "2026-12-25T06:02:51.472Z",
+      "lastAttempt": "2026-12-25T07:02:26.777Z",
+      "lastSuccess": "2026-12-25T07:02:26.777Z",
       "items": [
         {
           "category": "金融",
           "topic": "美股",
-          "title": "今日焦點丨朗普稱將簽署芯片管制法案；美股三大指數收漲，Anthropic創上市以來新高;英偉達和SpaceX加入前沿模型論壇",
-          "summary": "美股三大指數集體上漲，道指漲0.86%領跑，Anthropic股價創上市新高市值達2.08萬億，特朗普確認將簽署芯片管…",
-          "url": "https://finance.eastmoney.com/a/202612253964194547.html",
-          "publishedAt": "2026-12-25T01:57:00.000Z",
-          "source": "东方财富 · 东方财富(国际)",
+          "title": "黄仁勋放话：英伟达将成为一家前沿AI模型公司",
+          "summary": "当地时间 22 日，英伟达 CEO 黄仁勋在参加《No Priors》播客节目时透露，英伟达将成为一家前沿 AI 模型…",
+          "url": "https://finance.eastmoney.com/a/202612253964300644.html",
+          "publishedAt": "2026-12-25T06:43:00.000Z",
+          "source": "东方财富 · IT之家",
           "kind": "报道",
           "sourceId": "eastmoney-us-stock"
         },
         {
           "category": "金融",
           "topic": "美股",
-          "title": "深夜直线飙升！暴涨近100%！一则消息引爆这只美股",
-          "summary": "北京时间25日凌晨，美股三大指数集体收涨，道指涨0.86%，标普500指数涨0.71%，纳指涨0.63%。AI巨头An…",
-          "url": "https://finance.eastmoney.com/a/202612253963740981.html",
-          "publishedAt": "2026-12-24T23:18:00.000Z",
-          "source": "东方财富 · 券商中国",
+          "title": "黄仁勋发声！披露英伟达AI战略及“继任者”安排",
+          "summary": "据多家外媒报道，英伟达首席执行官黄仁勋接受美国播客节目“No Priors”的采访内容日前发布，这是他重新担任CEO职…",
+          "url": "https://finance.eastmoney.com/a/202612253964302379.html",
+          "publishedAt": "2026-12-25T06:43:00.000Z",
+          "source": "东方财富 · 科技日报",
           "kind": "报道",
           "sourceId": "eastmoney-us-stock"
         }
@@ -360,9 +360,20 @@
       "name": "东方财富 · A股",
       "url": "https://stock.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-25T06:02:51.472Z",
-      "lastSuccess": "2026-12-25T06:02:51.472Z",
+      "lastAttempt": "2026-12-25T07:02:26.777Z",
+      "lastSuccess": "2026-12-25T07:02:26.777Z",
       "items": [
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "A股三大指数收跌 成交额仅1.23万亿 稀土板块逆市大涨",
+          "summary": "A股三大指数今日集体回调，截止收盘，沪指跌0.72%，深证成指跌1.60%，创业板指跌2.18%。沪深京三市成交额仅1…",
+          "url": "https://finance.eastmoney.com/a/202612253964307781.html",
+          "publishedAt": "2026-12-25T07:00:00.000Z",
+          "source": "东方财富 · 东方财富Choice数据",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
         {
           "category": "金融",
           "topic": "A股",
@@ -388,11 +399,22 @@
         {
           "category": "金融",
           "topic": "A股",
-          "title": "A股热点前瞻丨住建部部署明年努力稳住房地产市场；全国发电装机容量突破42亿千瓦",
-          "summary": "（1）住建部部署明年努力稳住房地产市场，政策预期再升温；",
-          "url": "https://finance.eastmoney.com/a/202612253963965057.html",
-          "publishedAt": "2026-12-25T00:35:00.000Z",
-          "source": "东方财富 · 东方财富研究中心",
+          "title": "成都酒业集团战略发布 2030年建成世界酒类全产业链综合运营商",
+          "summary": "今年正值“十五五”开局之年，酒业仍在深度调整中寻找增量。12月24日下午，“聚千酿·成万象”成都酒业集团战略发布大会在…",
+          "url": "https://finance.eastmoney.com/a/202612253964299810.html",
+          "publishedAt": "2026-12-25T06:34:00.000Z",
+          "source": "东方财富 · 每日经济新闻",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "昨日涨停潮，今日现分化！人形机器人概念股000678、603370双双跌停",
+          "summary": "12月25日，A股人形机器人概念板块早盘走势出现分化，襄阳轴承（000678.SZ）、华新精科（603370.SH）双…",
+          "url": "https://finance.eastmoney.com/a/202612253964303483.html",
+          "publishedAt": "2026-12-25T06:48:00.000Z",
+          "source": "东方财富 · 中国经营报",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
         },
@@ -421,17 +443,6 @@
         {
           "category": "金融",
           "topic": "A股",
-          "title": "今天上午，A股“大象起舞”",
-          "summary": "12月25日上午，上证指数下跌0.42%，深证成指下跌1.14%，创业板指下跌1.52%，科创综指下跌2.54%。全市…",
-          "url": "https://finance.eastmoney.com/a/202612253964251513.html",
-          "publishedAt": "2026-12-25T04:04:00.000Z",
-          "source": "东方财富 · 中国证券报",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
           "title": "A股成交额创今年以来新低 市场演绎结构性行情",
           "summary": "在连日震荡后，12月24日，A股市场再度迎来缩量震荡的结构性行情，上证指数、深证成指、创业板指均小幅上涨，盘中深证成指…",
           "url": "https://finance.eastmoney.com/a/202612253963809859.html",
@@ -443,10 +454,32 @@
         {
           "category": "金融",
           "topic": "A股",
-          "title": "创业板指跌逾1% 下跌个股近4600只",
-          "summary": "指数走弱，创业板指下挫跌逾1%，沪指跌0.21%，深成指跌0.90%。影视传媒、房地产、机器人、算力硬件等方向跌幅居前…",
-          "url": "https://finance.eastmoney.com/a/202612253964219156.html",
-          "publishedAt": "2026-12-25T02:43:00.000Z",
+          "title": "兴业证券全球首席经济学家王涵：对A股走出独立行情有信心",
+          "summary": "近日，在2026南方财经论坛年会期间，一场以“在全球再平衡中寻找确定性”为主题的首席经济学家圆桌对话展开。中国银河证券…",
+          "url": "https://finance.eastmoney.com/a/202612253964189862.html",
+          "publishedAt": "2026-12-25T06:28:00.000Z",
+          "source": "东方财富 · 21世纪经济报道",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "沪深京三市成交额超1万亿元，较上日此时放量201亿元",
+          "summary": "12月25日，据数据，沪深京三市成交额超1万亿元，较上日此时放量201亿元，预计全天成交金额约1.2万亿元。截至目前，…",
+          "url": "https://finance.eastmoney.com/a/202612253964293034.html",
+          "publishedAt": "2026-12-25T06:11:00.000Z",
+          "source": "东方财富 · 财闻",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "沪深两市成交额突破1万亿元 较上一个交易日此时放量近200亿元",
+          "summary": "沪深两市成交额突破1万亿元，较上一个交易日此时放量近200亿元。",
+          "url": "https://finance.eastmoney.com/a/202612253964288580.html",
+          "publishedAt": "2026-12-25T06:06:00.000Z",
           "source": "东方财富 · 东方财富Choice数据",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
@@ -454,66 +487,22 @@
         {
           "category": "金融",
           "topic": "A股",
-          "title": "超70亿，借ETF“抄底”！科创50ETF易方达、沪深300ETF华泰柏瑞、中证1000ETF华夏等，“吸金”居前",
-          "summary": "【导读】12月24日全市场ETF合计净流入超70亿元，宽基ETF净流入高达83.77亿元，近5日超436亿元资金“加仓…",
-          "url": "https://finance.eastmoney.com/a/202612253964282242.html",
-          "publishedAt": "2026-12-25T05:44:00.000Z",
-          "source": "东方财富 · 中国基金报",
-          "kind": "报道",
+          "title": "A股利好！外资机构发布2027年展望 看好中国股市",
+          "summary": "临近年末，摩根大通、高盛、摩根士丹利陆续发布2027年中国股市展望，3家机构均看好中国股市反弹。",
+          "url": "https://finance.eastmoney.com/a/202612253964287240.html",
+          "publishedAt": "2026-12-25T06:04:00.000Z",
+          "source": "东方财富 · 中国商报",
+          "kind": "观点",
           "sourceId": "eastmoney-cn-stock"
         },
         {
           "category": "金融",
           "topic": "A股",
-          "title": "羲禾科技登陆科创板首日开盘涨263% 硅光芯片龙头获产业链资本集体加持",
-          "summary": "《科创板日报》12月25日讯（记者王楚凡）今日（12月25日），上海羲禾科技股份有限公司（下称“羲禾科技”）正式在上交…",
-          "url": "https://finance.eastmoney.com/a/202612253964263650.html",
-          "publishedAt": "2026-12-25T05:13:00.000Z",
-          "source": "东方财富 · 科创板日报",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "三大股指集体下挫，沪指半日收跌0.42%",
-          "summary": "12月25日，A股三大指数集体下跌，截至上午收盘，沪指下跌0.42%，报3568.51点；深成指下跌1.14%，报10…",
-          "url": "https://finance.eastmoney.com/a/202612253964263986.html",
-          "publishedAt": "2026-12-25T05:10:00.000Z",
-          "source": "东方财富 · 每日经济新闻",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "涨停、炸板、涨停！002104，5天4板",
-          "summary": "12月25日早盘，A股市场震荡调整。截至午间收盘，上证指数报3568.51点，跌0.42%，深证成指跌1.14%，创业…",
-          "url": "https://finance.eastmoney.com/a/202612253964256879.html",
-          "publishedAt": "2026-12-25T04:49:00.000Z",
-          "source": "东方财富 · 上海证券报",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "【午报】深成指、创业板指均跌超1%，全市场超4600股飘绿，固态电池、大金融板块逆势活跃",
-          "summary": "财联社12月25日讯，市场早盘震荡走弱，科创50指数跌超2%，创业板指跌超1%。黄白线分化明显，中小盘股走势较弱。沪深…",
-          "url": "https://finance.eastmoney.com/a/202612253964253121.html",
-          "publishedAt": "2026-12-25T04:21:00.000Z",
-          "source": "东方财富 · 财联社",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "市场早盘震荡走弱，上证50指数下跌0.12%，2只相关ETF半日成交超1亿元",
-          "summary": "市场早盘震荡走弱，科创50指数跌超2%，创业板指跌超1%。盘面上，量子科技反复活跃，大金融板块表现活跃；下跌方面，AI…",
-          "url": "https://finance.eastmoney.com/a/202612253964272362.html",
-          "publishedAt": "2026-12-25T04:18:00.000Z",
-          "source": "东方财富 · 每日经济新闻",
+          "title": "朱一明施财技：高位减持兆易创新44亿后 10亿增持",
+          "summary": "12月24日晚间，兆易创新（603986.SH）一纸公告为实控人朱一明本轮增持画上句号：12月14日至24日，朱一明以…",
+          "url": "https://finance.eastmoney.com/a/202612253964287017.html",
+          "publishedAt": "2026-12-25T06:08:00.000Z",
+          "source": "东方财富 · 21世纪经济报道",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
         }
@@ -524,20 +513,9 @@
       "name": "东方财富 · 中国期货",
       "url": "https://futures.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-25T06:02:51.472Z",
-      "lastSuccess": "2026-12-25T06:02:51.472Z",
+      "lastAttempt": "2026-12-25T07:02:26.777Z",
+      "lastSuccess": "2026-12-25T07:02:26.777Z",
       "items": [
-        {
-          "category": "金融",
-          "topic": "中国期货",
-          "title": "午盘播报 12月25日 周五",
-          "summary": "国内商品期货早盘收盘，主力合约多数下跌。跌幅方面，欧线集运跌超5%，低硫燃油跌超4%，氢氧化锂跌超3%，棉花、碳酸锂跌…",
-          "url": "https://finance.eastmoney.com/a/202612253964239146.html",
-          "publishedAt": "2026-12-25T03:30:00.000Z",
-          "source": "东方财富 · 东方财富研究中心",
-          "kind": "报道",
-          "sourceId": "eastmoney-futures"
-        },
         {
           "category": "金融",
           "topic": "中国期货",
@@ -578,8 +556,8 @@
       "name": "东方财富 · 宏观财经",
       "url": "https://finance.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-25T06:02:51.472Z",
-      "lastSuccess": "2026-12-25T06:02:51.472Z",
+      "lastAttempt": "2026-12-25T07:02:26.777Z",
+      "lastSuccess": "2026-12-25T07:02:26.777Z",
       "items": [
         {
           "category": "金融",
@@ -595,22 +573,11 @@
         {
           "category": "金融",
           "topic": "宏观财经",
-          "title": "财政部：2027年财政政策更加积极有效 要扩大支出规模",
-          "summary": "财政部12月25日消息，12月24日至25日，全国财政工作会议在北京召开。会议全面贯彻党的二十大和二十届历次全会以及中…",
-          "url": "https://finance.eastmoney.com/a/202612253964286192.html",
-          "publishedAt": "2026-12-25T05:54:00.000Z",
-          "source": "东方财富 · 中国证券报·中证金牛座",
-          "kind": "报道",
-          "sourceId": "eastmoney-macro"
-        },
-        {
-          "category": "金融",
-          "topic": "宏观财经",
-          "title": "精密工业机柜、动力设备底座热销，上海对东盟进出口规模首超欧盟",
-          "summary": "记者刚刚从上海海关获悉，今年前11个月，上海对东盟进出口额达8084.7亿元，同比增长38.2%，规模首次超过欧盟，东…",
-          "url": "https://finance.eastmoney.com/a/202612253964284184.html",
-          "publishedAt": "2026-12-25T05:49:00.000Z",
-          "source": "东方财富 · 上观新闻",
+          "title": "存款争夺战正酣 大行非银存款单月流失约1.1万亿 中小行年末降息、大额存单上新",
+          "summary": "财联社据券商相关研报数据，11月大行非银存款流失约1.1万亿元，大行和中小行个人定存同比多增约1万亿元，其中中小行多增…",
+          "url": "https://finance.eastmoney.com/a/202612253964294942.html",
+          "publishedAt": "2026-12-25T06:30:00.000Z",
+          "source": "东方财富 · 财联社",
           "kind": "报道",
           "sourceId": "eastmoney-macro"
         }
@@ -621,9 +588,20 @@
       "name": "新浪财经 · 美股",
       "url": "https://finance.sina.com.cn/stock/usstock/",
       "status": "ok",
-      "lastAttempt": "2026-12-25T06:02:51.472Z",
-      "lastSuccess": "2026-12-25T06:02:51.472Z",
+      "lastAttempt": "2026-12-25T07:02:26.777Z",
+      "lastSuccess": "2026-12-25T07:02:26.777Z",
       "items": [
+        {
+          "title": "特斯拉柏林工厂拟增聘数千员工，为Cybercab生产做准备",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfirci6507130.shtml",
+          "summary": "据特斯拉柏林超级工厂经理安德烈·蒂里格（André Thierig）近日透露，特斯拉计划在该厂增聘数千名员工，以扩大其…",
+          "source": "环球市场播报 · 新浪财经",
+          "publishedAt": "2026-12-25T06:06:17.000Z",
+          "category": "金融",
+          "topic": "美股",
+          "sourceId": "us-stock",
+          "kind": "报道"
+        },
         {
           "title": "圣诞节来临 美股周五休市一天",
           "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfiepp6602482.shtml",
@@ -667,17 +645,6 @@
           "topic": "美股",
           "sourceId": "us-stock",
           "kind": "报道"
-        },
-        {
-          "title": "12月25日收盘：美股平安夜提前收涨，道指涨逾430点，特朗普证实将签芯片出口管制法案",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhprx7342849.shtml",
-          "summary": "美东时间周四，在圣诞节假期前的提前休市交易日中，美股三大指数集体收高，延续了本周以来的反弹势头，并正式拉开华尔街传统的…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-24T19:30:39.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
         }
       ]
     },
@@ -686,9 +653,86 @@
       "name": "新浪财经 · A股",
       "url": "https://finance.sina.com.cn/stock/",
       "status": "ok",
-      "lastAttempt": "2026-12-25T06:02:51.472Z",
-      "lastSuccess": "2026-12-25T06:02:51.472Z",
+      "lastAttempt": "2026-12-25T07:02:26.777Z",
+      "lastSuccess": "2026-12-25T07:02:26.777Z",
       "items": [
+        {
+          "title": "高位套现44亿元后，朱一明10亿元买回兆易创新",
+          "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfirca7083228.shtml",
+          "summary": "记者丨张赛男编辑丨郑世凤,陈晶晶12月24日晚间，兆易创新（603986.SH）一纸公告为实控人朱一明本轮增持画上句号…",
+          "source": "21世纪经济报道 · 新浪财经",
+          "publishedAt": "2026-12-25T06:52:45.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "大客户依赖研究|中导光电IPO：前五大客户收入占比超80%远超同行均值 应收账款两年增三倍",
+          "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-25/doc-inkfircm7106733.shtml",
+          "summary": "截至11月20日，A股IPO在审企业数量为376家（以交易所受理为准，不包括已注册及已终止企业）。 根据wind数据统…",
+          "source": "新浪证券 · 新浪财经",
+          "publishedAt": "2026-12-25T06:37:48.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "大客户依赖研究|永志股份IPO：前五大客户收入占比超80% 远超同行均值",
+          "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-25/doc-inkfirau0877449.shtml",
+          "summary": "截至11月20日，A股IPO在审企业数量为376家（以交易所受理为准，不包括已注册及已终止企业）。 根据wind数据统…",
+          "source": "新浪证券 · 新浪财经",
+          "publishedAt": "2026-12-25T06:24:23.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "A股利好！外资机构发布2027年展望 看好中国股市",
+          "url": "https://finance.sina.com.cn/stock/roll/2026-12-25/doc-inkfirau0877050.shtml",
+          "summary": "来源：中国商报 临近年末，摩根大通、高盛、摩根士丹利陆续发布2027年中国股市展望，3家机构均看好中国股市反弹。 以本…",
+          "source": "市场资讯 · 新浪财经",
+          "publishedAt": "2026-12-25T06:23:17.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "观点"
+        },
+        {
+          "title": "博杰股份定增“瘦身”：环评产能与申报文件相差五倍 控股子公司净利润“打架”、被告到限高",
+          "url": "https://finance.sina.com.cn/stock/observe/2026-12-25/doc-inkfirci6516114.shtml",
+          "summary": "出品：新浪财经上市公司研究院 作者：渚 12月9日晚，珠海博杰电子股份有限公司一口气挂出十余份公告。排在最前面的不是市…",
+          "source": "新浪证券 · 新浪财经",
+          "publishedAt": "2026-12-25T06:21:27.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "扬州最大A股IPO来了：神州半导体科创板IPO注册生效，拟募资21.83亿元",
+          "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfirau0870251.shtml",
+          "summary": "来源：融中财经 导读 THECAPITAL 在国产化率不足7%的市场，做到本土第一。 从维修DVD生产设备的电源起家，…",
+          "source": "市场资讯 · 新浪财经",
+          "publishedAt": "2026-12-25T06:09:19.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "晶丰明源原有业务盈利能力持续改善 三季度剔除并表影响后毛利率升至45.37%",
+          "url": "https://finance.sina.com.cn/stock/observe/2026-12-25/doc-inkfirci6506231.shtml",
+          "summary": "出品：新浪财经上市公司研究院 作者：杳 2026年，随着四川易冲科技有限公司（以下简称四川易冲）完成并表，晶丰明源的业…",
+          "source": "新浪证券 · 新浪财经",
+          "publishedAt": "2026-12-25T06:04:44.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
         {
           "title": "大客户依赖研究|映日科技IPO：前五大客户收入占比超80% 远超同行均值",
           "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-25/doc-inkfirca7041225.shtml",
@@ -732,72 +776,6 @@
           "topic": "A股",
           "sourceId": "cn-stock",
           "kind": "报道"
-        },
-        {
-          "title": "京东发布年终奖计划：绩效A+员工将获12倍月薪，采销员工全年平均26薪，上不封顶",
-          "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfikve7084276.shtml",
-          "summary": "据《科创板日报》，京东已在内部发放年终奖公告，O序列同事2月3日（腊月二十七）到账年终奖，P序列同事2月25日到账。 …",
-          "source": "21世纪经济报道 · 新浪财经",
-          "publishedAt": "2026-12-25T03:53:14.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "460亿元稀土龙头中国稀土，涨停9分钟炸板",
-          "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfikve7081737.shtml",
-          "summary": "据21财经雷达，12月25日早盘，稀土永磁概念强势走高，龙头股中国稀土开盘直线拉涨停，9分钟后涨停板打开，截至午间收盘…",
-          "source": "21世纪经济报道 · 新浪财经",
-          "publishedAt": "2026-12-25T03:47:17.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "603221，急速封板！已5天4涨停",
-          "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfikve7062130.shtml",
-          "summary": "12月25日，爱丽家居（603221）迅速拉升，再次涨停，斩获5天4板。 12月24日晚间，爱丽家居公告，公司股票可能…",
-          "source": "证券时报 · 新浪财经",
-          "publishedAt": "2026-12-25T03:30:46.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "股价破 1 元、11.56 亿占用款待偿：海王生物站上面值退市与内控整改的双重关口",
-          "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-25/doc-inkfieny0996143.shtml",
-          "summary": "12 月 24 日，ST 海王收报 0.77 元 / 股，这已是其收盘价连续第 6 个交易日低于 1 元。按照深交所规…",
-          "source": "新浪证券 · 新浪财经",
-          "publishedAt": "2026-12-25T03:12:30.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "实控人涉内幕交易罪被批捕、连亏四年：南卫股份 82% 负债率下的流动性困局",
-          "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-25/doc-inkfieph7174060.shtml",
-          "summary": "近日，南卫股份披露进展公告，实际控制人李平因 2023 年在公开市场的减持行为，被公安机关以涉嫌内幕交易罪侦查，近日已…",
-          "source": "新浪证券 · 新浪财经",
-          "publishedAt": "2026-12-25T03:11:30.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "虚增收入被罚、股东减持套现 4713 万：ST 南新亏损收窄背后的合规与治理旧账",
-          "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-25/doc-inkfieph7173607.shtml",
-          "summary": "近日，南新制药公告股东广州乾元投资合伙企业完成减持，合计抛售 818.49 万股、占总股本 3%，减持价格区间 4.4…",
-          "source": "新浪证券 · 新浪财经",
-          "publishedAt": "2026-12-25T03:11:05.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
         }
       ]
     },
@@ -806,8 +784,17 @@
       "name": "新浪财经 · 期货订阅 1",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-12-25T06:02:51.472Z",
-      "lastSuccess": "2026-12-25T06:02:51.472Z",
+      "lastAttempt": "2026-12-25T07:02:26.777Z",
+      "lastSuccess": "2026-12-25T07:02:26.777Z",
+      "items": []
+    },
+    {
+      "id": "futures-2",
+      "name": "新浪财经 · 期货订阅 2",
+      "url": "https://finance.sina.com.cn/",
+      "status": "ok",
+      "lastAttempt": "2026-12-25T07:02:26.777Z",
+      "lastSuccess": "2026-12-25T07:02:26.777Z",
       "items": [
         {
           "title": "光大期货：12月25日有色金属日报",
@@ -817,7 +804,7 @@
           "publishedAt": "2026-12-25T02:42:18.000Z",
           "category": "金融",
           "topic": "中国期货",
-          "sourceId": "futures-1",
+          "sourceId": "futures-2",
           "kind": "报道"
         },
         {
@@ -828,19 +815,9 @@
           "publishedAt": "2026-12-25T02:40:07.000Z",
           "category": "金融",
           "topic": "中国期货",
-          "sourceId": "futures-1",
+          "sourceId": "futures-2",
           "kind": "报道"
-        }
-      ]
-    },
-    {
-      "id": "futures-2",
-      "name": "新浪财经 · 期货订阅 2",
-      "url": "https://finance.sina.com.cn/",
-      "status": "ok",
-      "lastAttempt": "2026-12-25T06:02:51.472Z",
-      "lastSuccess": "2026-12-25T06:02:51.472Z",
-      "items": [
+        },
         {
           "title": "光大期货1225黄金点评：核心PCE坐实鹰派定价，海外休市黄金温和企稳",
           "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-25/doc-inkfiepr7142163.shtml",
@@ -870,8 +847,8 @@
       "name": "新浪财经 · 期货订阅 3",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-12-25T06:02:51.472Z",
-      "lastSuccess": "2026-12-25T06:02:51.472Z",
+      "lastAttempt": "2026-12-25T07:02:26.777Z",
+      "lastSuccess": "2026-12-25T07:02:26.777Z",
       "items": [
         {
           "title": "巴西B16生柴新政来袭，大豆压榨扩容反成豆粕升贴水“噩梦”？",
@@ -891,8 +868,8 @@
       "name": "中新网 · 国际",
       "url": "https://www.chinanews.com.cn/rss/world.xml",
       "status": "ok",
-      "lastAttempt": "2026-12-25T06:02:51.472Z",
-      "lastSuccess": "2026-12-25T06:02:51.472Z",
+      "lastAttempt": "2026-12-25T07:02:26.777Z",
+      "lastSuccess": "2026-12-25T07:02:26.777Z",
       "items": [
         {
           "title": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹",
@@ -951,8 +928,8 @@
       "name": "中新网 · 国内",
       "url": "https://www.chinanews.com.cn/rss/china.xml",
       "status": "ok",
-      "lastAttempt": "2026-12-25T06:02:51.472Z",
-      "lastSuccess": "2026-12-25T06:02:51.472Z",
+      "lastAttempt": "2026-12-25T07:02:26.777Z",
+      "lastSuccess": "2026-12-25T07:02:26.777Z",
       "items": [
         {
           "title": "国家卫健委等17部门发布《国家职业健康保护“十五五”规划》",
@@ -993,16 +970,6 @@
           "topic": "中国",
           "source": "中国新闻网",
           "sourceId": "cn-politics"
-        },
-        {
-          "title": "元首外交引领中美建设性战略稳定关系新进程",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754524.shtml",
-          "summary": "元首外交引领中美建设性战略稳定关系新进程(大使随笔·大国外交·2026年度回眸)",
-          "publishedAt": "2026-12-25T01:24:43.000Z",
-          "category": "政治",
-          "topic": "中国",
-          "source": "中国新闻网",
-          "sourceId": "cn-politics"
         }
       ]
     },
@@ -1011,7 +978,7 @@
       "name": "AI HOT",
       "url": "https://aihot.news/",
       "status": "error",
-      "lastAttempt": "2026-12-25T06:02:51.472Z",
+      "lastAttempt": "2026-12-25T07:02:26.777Z",
       "lastSuccess": "2026-11-29T16:57:00.598Z",
       "items": [
         {
@@ -1033,11 +1000,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "城市更新近4.8万个项目落地",
-      "summary": "这两天，全国住房城乡建设工作会议在京召开。会议预计2026年实施城市更新项目近4.8万个，涵盖改造老旧小区、加装电梯等…",
-      "url": "https://www.baidu.com/s?wd=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "研究生培养新方式来了",
+      "summary": "近日，国务院学位委员会印发管理办法，提出试点实施“学位+专项”研究生培养方式。该方式旨在精准快速响应国家战略需求，以项…",
+      "url": "https://www.baidu.com/s?wd=%E7%A0%94%E7%A9%B6%E7%94%9F%E5%9F%B9%E5%85%BB%E6%96%B0%E6%96%B9%E5%BC%8F%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-25T06:02:51.472Z",
+      "publishedAt": "2026-12-25T07:02:26.777Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1046,11 +1013,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "医院通报15岁少年做CT摔落后身亡",
-      "summary": "2026年12月25日，广东医科大学附属医院通报称，已成立专项工作组配合调查，并暂停当班技师临床工作。此前12月21日…",
-      "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "城市更新近4.8万个项目落地",
+      "summary": "这两天，全国住房城乡建设工作会议在京召开。会议预计2026年实施城市更新项目近4.8万个，涵盖改造老旧小区、加装电梯等…",
+      "url": "https://www.baidu.com/s?wd=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-25T06:02:51.472Z",
+      "publishedAt": "2026-12-25T07:02:26.777Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1059,11 +1026,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "“马车专业刚毕业 汽车已来了”",
-      "summary": "近日，广州高三零模一道描绘“马车制造专业”毕业生面对汽车发明的漫画作文题引发热议。有人担忧加重学生焦虑，也有声音力挺。…",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%A9%AC%E8%BD%A6%E4%B8%93%E4%B8%9A%E5%88%9A%E6%AF%95%E4%B8%9A+%E6%B1%BD%E8%BD%A6%E5%B7%B2%E6%9D%A5%E4%BA%86%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "医院通报15岁少年做CT摔落后身亡",
+      "summary": "2026年12月25日，广东医科大学附属医院通报称，已成立专项工作组配合调查，并暂停当班技师临床工作。此前12月21日…",
+      "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-25T06:02:51.472Z",
+      "publishedAt": "2026-12-25T07:02:26.777Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1072,11 +1039,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "爱吃甜椒的天塌了",
-      "summary": "12月15日，上海通报地产农产品抽检结果，四团镇一批甜椒农残超标510倍。此前，甜椒因低热量被明星推崇为“身材管理神器…",
-      "url": "https://www.baidu.com/s?wd=%E7%88%B1%E5%90%83%E7%94%9C%E6%A4%92%E7%9A%84%E5%A4%A9%E5%A1%8C%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "骗了700万人的视频 作者被抓了",
+      "summary": "12月17日，湖南慈利县法院宣判一起AI造谣案：马某某编造“张家界大峡谷玻璃桥垮塌”视频，播放量达701.9万次，因编…",
+      "url": "https://www.baidu.com/s?wd=%E9%AA%97%E4%BA%86700%E4%B8%87%E4%BA%BA%E7%9A%84%E8%A7%86%E9%A2%91+%E4%BD%9C%E8%80%85%E8%A2%AB%E6%8A%93%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-25T06:02:51.472Z",
+      "publishedAt": "2026-12-25T07:02:26.777Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1085,11 +1052,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "“北京有、首尔无”说明了什么",
-      "summary": "23日，韩国《朝鲜日报》发文反思首尔缺乏北京式的AI产业集群，指出韩国AI产业链各环节“各自为战”，硬件类企业占比近9…",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8C%97%E4%BA%AC%E6%9C%89%E3%80%81%E9%A6%96%E5%B0%94%E6%97%A0%E2%80%9D%E8%AF%B4%E6%98%8E%E4%BA%86%E4%BB%80%E4%B9%88&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "“马车专业刚毕业 汽车已来了”",
+      "summary": "近日，广州高三零模一道描绘“马车制造专业”毕业生面对汽车发明的漫画作文题引发热议。有人担忧加重学生焦虑，也有声音力挺。…",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%A9%AC%E8%BD%A6%E4%B8%93%E4%B8%9A%E5%88%9A%E6%AF%95%E4%B8%9A+%E6%B1%BD%E8%BD%A6%E5%B7%B2%E6%9D%A5%E4%BA%86%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-25T06:02:51.472Z",
+      "publishedAt": "2026-12-25T07:02:26.777Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1098,48 +1065,59 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "搞好股市也是捂好千家万户的钱袋子",
-      "summary": "近日，浙江宣传发文指出搞好股市本质上也是捂好千家万户的钱袋子。文章强调需完善稳市机制，政府应做好制度建设与公平监管；同…",
-      "url": "https://www.baidu.com/s?wd=%E6%90%9E%E5%A5%BD%E8%82%A1%E5%B8%82%E4%B9%9F%E6%98%AF%E6%8D%82%E5%A5%BD%E5%8D%83%E5%AE%B6%E4%B8%87%E6%88%B7%E7%9A%84%E9%92%B1%E8%A2%8B%E5%AD%90&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "人社部澄清：这些APP都是骗钱的",
+      "summary": "12月24日，人力资源和社会保障部发布公告澄清：社保部门不会通过APP等方式对接发放社保待遇，更不会要求先行转账缴费。…",
+      "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E7%A4%BE%E9%83%A8%E6%BE%84%E6%B8%85%EF%BC%9A%E8%BF%99%E4%BA%9BAPP%E9%83%BD%E6%98%AF%E9%AA%97%E9%92%B1%E7%9A%84&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-25T06:02:51.472Z",
+      "publishedAt": "2026-12-25T07:02:26.777Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
       "number": 6
     },
     {
-      "title": "马刺26胜6负领跑联盟，圣诞夜再战尼克斯迎复仇战",
-      "url": "https://www.163.com/dy/article/LF0D7ECB0549BAP0.html",
+      "title": "热火vs凯尔特人伤病报告：维金斯复出，阿马里-威廉姆斯缺阵",
+      "url": "https://www.163.com/dy/article/LF0JTUAT0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-25T04:55:08.000Z",
+      "publishedAt": "2026-12-25T06:52:17.000Z",
       "category": "体育",
       "topic": "NBA",
       "sourceId": "sports",
-      "summary": "据美联社报道，NBA总决赛将在圣诞夜重演。北京时间12月26日，马刺将做客麦迪逊广场花园再战尼克斯——六个月前，正是在…",
+      "summary": "北京时间12月26日03:30，NBA常规赛热火客场对阵凯尔特人。赛前官方公布了本场比赛双方的最新伤病报告。",
       "number": 7
     },
     {
-      "title": "约基奇、祖巴茨母队，美媒：国青中锋赵博新加盟塞尔维亚球队",
-      "url": "https://www.163.com/dy/article/LF0D7DKK0549BAP0.html",
+      "title": "76人vs湖人伤病报告：恩比德、东契奇无法出战",
+      "url": "https://www.163.com/dy/article/LF0JTTMK0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-25T04:55:07.000Z",
+      "publishedAt": "2026-12-25T06:52:16.000Z",
       "category": "体育",
       "topic": "NBA",
       "sourceId": "sports",
-      "summary": "北京时间12月25日，据美媒“nbadraftpoint”消息，国青16岁中锋赵博新将加盟塞尔维亚俱乐部梅加（KK M…",
+      "summary": "北京时间12月26日06:00，NBA常规赛76人客场对阵湖人。赛前官方公布了本场比赛双方的最新伤病报告。",
       "number": 8
     },
     {
-      "title": "詹姆斯大概率出战圣诞大战，76人对阵湖人",
-      "url": "https://www.163.com/dy/article/LF09LP4T0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-25T03:53:04.000Z",
+      "title": "Shams：唐斯与尼克斯达成4年2.2亿美元的提前续约合同",
+      "url": "https://www.163.com/dy/article/LF0JTG9V0514R9KQ.html",
+      "source": "北青网-北京青年报 · 网易体育",
+      "publishedAt": "2026-12-25T06:52:03.000Z",
       "category": "体育",
       "topic": "NBA",
       "sourceId": "sports",
-      "summary": "据RotoWire报道，76人前锋詹姆斯因下背部及坐骨神经问题，在圣诞大战对阵湖人的比赛中被列为大概率出战。",
+      "summary": "北京时间12月25日，据记者Shams Charania报道，球员经纪人透露，纽约尼克斯全明星球员卡尔-安东尼-唐斯已…",
       "number": 9
+    },
+    {
+      "title": "韩媒：孙兴慜不仅会进球，英超99次绝佳机会排第7",
+      "url": "https://www.163.com/dy/article/LF0HBB660549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-25T06:07:10.000Z",
+      "category": "体育",
+      "topic": "英超",
+      "sourceId": "sports",
+      "summary": "韩国媒体《FourFourTwo韩国版》援引足球数据统计网站WhoScored于北京时间12月25日公布的榜单报道称，…",
+      "number": 10
     },
     {
       "title": "波切蒂诺强调曼联冬窗引援须具备“斗士精神”",
@@ -1150,7 +1128,7 @@
       "topic": "英超",
       "sourceId": "sports",
       "summary": "新华社伦敦12月24日电（记者马邦杰）曼联主教练波切蒂诺日前表示，球队在冬季转会窗期间引进的球员不仅要具备出色的竞技能…",
-      "number": 10
+      "number": 11
     },
     {
       "title": "旧将：尼奥尼能为利物浦省下1亿镑资金，他展现了超越年龄的成熟",
@@ -1161,18 +1139,18 @@
       "topic": "英超",
       "sourceId": "sports",
       "summary": "利物浦网发文报道，前利物浦中场唐-哈钦森认为，特雷-尼奥尼的崛起可能帮助利物浦在1月转会窗口省下约1亿英镑（1.28亿…",
-      "number": 11
+      "number": 12
     },
     {
-      "title": "利物浦战赫尔城！萨顿看好后者，希勒认为红军能获胜",
-      "url": "https://www.163.com/dy/article/LF01QSOQ0549BAP0.html",
+      "title": "马丁内斯单年西甲18球破队史纪录，率阿拉维斯9场不败",
+      "url": "https://www.163.com/dy/article/LF0I5BEF0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-25T01:36:03.000Z",
+      "publishedAt": "2026-12-25T06:21:23.000Z",
       "category": "体育",
-      "topic": "英超",
+      "topic": "西甲",
       "sourceId": "sports",
-      "summary": "利物浦官网发文报道，克里斯-萨顿与阿兰-希勒对利物浦节礼日客场对阵赫尔城的比赛给出截然不同的预测，萨顿看好赫尔城取胜，…",
-      "number": 12
+      "summary": "据《世界体育报》报道，自从在诺坎普1-6惨败给巴塞罗那后，阿拉维斯的反弹势头非常强劲。球队在西甲（6场）和国王杯（3场…",
+      "number": 13
     },
     {
       "title": "韩媒：马竞锋线乏力欲签巴雷拉，或影响李刚仁主力位置",
@@ -1183,7 +1161,7 @@
       "topic": "西甲",
       "sourceId": "sports",
       "summary": "据韩国媒体援引西班牙媒体报道称，如彗星般崛起的2005年生前锋古斯塔沃-巴雷拉正在成为即将到来的2027年1月冬窗最热…",
-      "number": 13
+      "number": 14
     },
     {
       "title": "联赛8连胜收官2026，西班牙前五级496队仅有巴萨和皇社C做到",
@@ -1194,17 +1172,6 @@
       "topic": "西甲",
       "sourceId": "sports",
       "summary": "2026年西班牙各级别联赛的比赛均已收官，《巴斯克日报》统计了在2026年收官阶段联赛表现最好的球队。",
-      "number": 14
-    },
-    {
-      "title": "德转西甲2026跌幅榜：维尼修斯、巴尔韦德下跌4000万欧最高",
-      "url": "https://www.163.com/dy/article/LEVMFCQG0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-24T22:17:31.000Z",
-      "category": "体育",
-      "topic": "西甲",
-      "sourceId": "sports",
-      "summary": "德转统计出了西甲球员2026年身价跌幅榜前10，皇家马德里两将维尼修斯和巴尔韦德下跌4000万欧元最高，马德里竞技中卫…",
       "number": 15
     },
     {
@@ -1241,6 +1208,17 @@
       "number": 18
     },
     {
+      "title": "都体：恩德里克直接拒绝加拉塔萨雷，AC米兰已与其达成协议",
+      "url": "https://www.163.com/dy/article/LF0JTTT50549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2026-12-25T06:52:16.000Z",
+      "category": "体育",
+      "topic": "意甲",
+      "sourceId": "sports",
+      "summary": "据意大利媒体《都灵体育报》报道，加拉塔萨雷此前希望租借皇家马德里前锋恩德里克，但这位20岁的巴西球员没有考虑对方的租借…",
+      "number": 19
+    },
+    {
       "title": "名宿阿戈斯蒂内利：那不勒斯进前四已没戏，但应优先补强防线",
       "url": "https://www.163.com/dy/article/LEVPA4020549BAP0.html",
       "source": "懂球帝 · 网易体育",
@@ -1249,7 +1227,7 @@
       "topic": "意甲",
       "sourceId": "sports",
       "summary": "那不勒斯需要在冬窗做出改变，以挽救至今令人失望的赛季。在安德烈-路易斯加盟后，球队仍需引援补强，部分球员的离队也可能重…",
-      "number": 19
+      "number": 20
     },
     {
       "title": "意甲12场1球，欧联157分钟1球3助，哈钦森两副面孔",
@@ -1260,18 +1238,29 @@
       "topic": "意甲",
       "sourceId": "sports",
       "summary": "据意大利媒体MilanNews援引FotMob数据报道，AC米兰本赛季看到的是一位拥有两副面孔的奥马里-哈钦森，他在联…",
-      "number": 20
+      "number": 21
     },
     {
-      "title": "意媒：那不勒斯有意尤文小将利契纳，与国米尤文争瓦雷拉",
-      "url": "https://www.163.com/dy/article/LEVO3M9F0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-24T22:46:05.000Z",
+      "title": "2027谁将重返前十？官方看好郑钦文！",
+      "url": "https://www.163.com/dy/article/LF0IE7L105298CTE.html",
+      "source": "网球之家 · 网易体育",
+      "publishedAt": "2026-12-25T06:26:19.000Z",
       "category": "体育",
-      "topic": "意甲",
+      "topic": "网球",
       "sourceId": "sports",
-      "summary": "据意大利媒体《晨报》报道，那不勒斯的引援目标中还包括一名尤文图斯旗下的年轻球员。俱乐部正重点关注19岁的边路攻击手利契…",
-      "number": 21
+      "summary": "“没有人愿意在自己所在的半区抽到她，进入 2027 年，她的实际状态要高于当前排名所反映的水平。” 这是WTA官网头条…",
+      "number": 22
+    },
+    {
+      "title": "希望像德约那样一直保持求胜欲，不想像24年那样只高光一瞬",
+      "url": "https://www.163.com/dy/article/LF0IDIR205298CTE.html",
+      "source": "网球之家 · 网易体育",
+      "publishedAt": "2026-12-25T06:25:58.000Z",
+      "category": "体育",
+      "topic": "网球",
+      "sourceId": "sports",
+      "summary": "最近，中国一姐郑钦文接受了《南华早报》的专访，在这篇专访中，她主要是提到了自己对于新赛季的期待就是保持稳定、保持求胜欲…",
+      "number": 23
     },
     {
       "title": "德雷珀宣布退出2027澳网：不是放弃，而是选择更稳的复出路线",
@@ -1282,29 +1271,43 @@
       "topic": "网球",
       "sourceId": "sports",
       "summary": "继辛纳、贝雷蒂尼之后，又一位名将宣布退出2027年澳网。",
-      "number": 22
-    },
-    {
-      "title": "锦织圭：德约科维奇是最难对付的对手，想拿一分都难",
-      "url": "https://www.163.com/dy/article/LEVPABIM0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-24T23:07:12.000Z",
-      "category": "体育",
-      "topic": "网球",
-      "sourceId": "sports",
-      "summary": "已于10月1日正式退役的锦织圭近日做客播客节目《Courtside Cafe》，回顾了自己的职业生涯。在谈到费德勒和纳…",
-      "number": 23
-    },
-    {
-      "title": "德雷珀宣布退出澳网，将逐步恢复状态",
-      "url": "https://www.163.com/dy/article/LEVONNQS0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-24T22:57:02.000Z",
-      "category": "体育",
-      "topic": "网球",
-      "sourceId": "sports",
-      "summary": "英国选手德雷珀宣布退出明年1月的澳网。这位25岁的左手将此前因手臂伤势无缘正赛，周二曾出现在资格赛名单中，但考虑到漫长…",
       "number": 24
+    },
+    {
+      "category": "金融",
+      "topic": "美股",
+      "title": "黄仁勋放话：英伟达将成为一家前沿AI模型公司",
+      "summary": "当地时间 22 日，英伟达 CEO 黄仁勋在参加《No Priors》播客节目时透露，英伟达将成为一家前沿 AI 模型…",
+      "url": "https://finance.eastmoney.com/a/202612253964300644.html",
+      "publishedAt": "2026-12-25T06:43:00.000Z",
+      "source": "东方财富 · IT之家",
+      "kind": "报道",
+      "sourceId": "eastmoney-us-stock",
+      "number": 25
+    },
+    {
+      "category": "金融",
+      "topic": "美股",
+      "title": "黄仁勋发声！披露英伟达AI战略及“继任者”安排",
+      "summary": "据多家外媒报道，英伟达首席执行官黄仁勋接受美国播客节目“No Priors”的采访内容日前发布，这是他重新担任CEO职…",
+      "url": "https://finance.eastmoney.com/a/202612253964302379.html",
+      "publishedAt": "2026-12-25T06:43:00.000Z",
+      "source": "东方财富 · 科技日报",
+      "kind": "报道",
+      "sourceId": "eastmoney-us-stock",
+      "number": 26
+    },
+    {
+      "title": "特斯拉柏林工厂拟增聘数千员工，为Cybercab生产做准备",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfirci6507130.shtml",
+      "summary": "据特斯拉柏林超级工厂经理安德烈·蒂里格（André Thierig）近日透露，特斯拉计划在该厂增聘数千名员工，以扩大其…",
+      "source": "环球市场播报 · 新浪财经",
+      "publishedAt": "2026-12-25T06:06:17.000Z",
+      "category": "金融",
+      "topic": "美股",
+      "sourceId": "us-stock",
+      "kind": "报道",
+      "number": 27
     },
     {
       "title": "圣诞节来临 美股周五休市一天",
@@ -1316,19 +1319,7 @@
       "topic": "美股",
       "sourceId": "us-stock",
       "kind": "报道",
-      "number": 25
-    },
-    {
-      "category": "金融",
-      "topic": "美股",
-      "title": "今日焦點丨朗普稱將簽署芯片管制法案；美股三大指數收漲，Anthropic創上市以來新高;英偉達和SpaceX加入前沿模型論壇",
-      "summary": "美股三大指數集體上漲，道指漲0.86%領跑，Anthropic股價創上市新高市值達2.08萬億，特朗普確認將簽署芯片管…",
-      "url": "https://finance.eastmoney.com/a/202612253964194547.html",
-      "publishedAt": "2026-12-25T01:57:00.000Z",
-      "source": "东方财富 · 东方财富(国际)",
-      "kind": "报道",
-      "sourceId": "eastmoney-us-stock",
-      "number": 26
+      "number": 28
     },
     {
       "title": "美股三大指数集体收涨：存储芯片承压，中国资产走强",
@@ -1340,7 +1331,7 @@
       "topic": "美股",
       "sourceId": "us-stock",
       "kind": "报道",
-      "number": 27
+      "number": 29
     },
     {
       "title": "优步创始人大赞特斯拉Cybercab：“已成为我在奥斯汀的日常交通工具”",
@@ -1352,50 +1343,26 @@
       "topic": "美股",
       "sourceId": "us-stock",
       "kind": "报道",
-      "number": 28
-    },
-    {
-      "category": "金融",
-      "topic": "美股",
-      "title": "深夜直线飙升！暴涨近100%！一则消息引爆这只美股",
-      "summary": "北京时间25日凌晨，美股三大指数集体收涨，道指涨0.86%，标普500指数涨0.71%，纳指涨0.63%。AI巨头An…",
-      "url": "https://finance.eastmoney.com/a/202612253963740981.html",
-      "publishedAt": "2026-12-24T23:18:00.000Z",
-      "source": "东方财富 · 券商中国",
-      "kind": "报道",
-      "sourceId": "eastmoney-us-stock",
-      "number": 29
-    },
-    {
-      "title": "12月25日隔夜要闻：美股收涨 油价持稳 铝价跌 以色列据称正筹划对伊军事行动",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhtxe1024640.shtml",
-      "summary": "市场 12月25日收盘：美股平安夜提前收涨，道指涨逾430点，特朗普证实将签芯片出口管制法案 12月25日热门中概股多…",
-      "source": "环球市场播报 · 新浪财经",
-      "publishedAt": "2026-12-24T22:42:03.000Z",
-      "category": "金融",
-      "topic": "美股",
-      "sourceId": "us-stock",
-      "kind": "报道",
       "number": 30
     },
     {
-      "title": "大客户依赖研究|映日科技IPO：前五大客户收入占比超80% 远超同行均值",
-      "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-25/doc-inkfirca7041225.shtml",
-      "summary": "截至11月20日，A股IPO在审企业数量为376家（以交易所受理为准，不包括已注册及已终止企业）。 根据wind数据统…",
-      "source": "新浪证券 · 新浪财经",
-      "publishedAt": "2026-12-25T06:01:44.000Z",
       "category": "金融",
       "topic": "A股",
-      "sourceId": "cn-stock",
+      "title": "A股三大指数收跌 成交额仅1.23万亿 稀土板块逆市大涨",
+      "summary": "A股三大指数今日集体回调，截止收盘，沪指跌0.72%，深证成指跌1.60%，创业板指跌2.18%。沪深京三市成交额仅1…",
+      "url": "https://finance.eastmoney.com/a/202612253964307781.html",
+      "publishedAt": "2026-12-25T07:00:00.000Z",
+      "source": "东方财富 · 东方财富Choice数据",
       "kind": "报道",
+      "sourceId": "eastmoney-cn-stock",
       "number": 31
     },
     {
-      "title": "大客户依赖研究|永康防务IPO：前五大客户收入占比接近100% 第四季度收入占比超八成",
-      "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-25/doc-inkfirci6500845.shtml",
-      "summary": "截至11月20日，A股IPO在审企业数量为376家（以交易所受理为准，不包括已注册及已终止企业）。 根据wind数据统…",
-      "source": "新浪证券 · 新浪财经",
-      "publishedAt": "2026-12-25T05:53:50.000Z",
+      "title": "高位套现44亿元后，朱一明10亿元买回兆易创新",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfirca7083228.shtml",
+      "summary": "记者丨张赛男编辑丨郑世凤,陈晶晶12月24日晚间，兆易创新（603986.SH）一纸公告为实控人朱一明本轮增持画上句号…",
+      "source": "21世纪经济报道 · 新浪财经",
+      "publishedAt": "2026-12-25T06:52:45.000Z",
       "category": "金融",
       "topic": "A股",
       "sourceId": "cn-stock",
@@ -1405,35 +1372,35 @@
     {
       "category": "金融",
       "topic": "A股",
-      "title": "【涨停直击】直线拉升，“20CM”涨停",
-      "summary": "12月25日早盘，固态电池概念局部活跃，科恒股份股价直线拉升“20CM”涨停，维科技术、金龙羽、龙蟠科技涨停。此外，厦…",
-      "url": "https://finance.eastmoney.com/a/202612253964284916.html",
-      "publishedAt": "2026-12-25T05:52:00.000Z",
-      "source": "东方财富 · 中国证券报·中证金牛座",
+      "title": "昨日涨停潮，今日现分化！人形机器人概念股000678、603370双双跌停",
+      "summary": "12月25日，A股人形机器人概念板块早盘走势出现分化，襄阳轴承（000678.SZ）、华新精科（603370.SH）双…",
+      "url": "https://finance.eastmoney.com/a/202612253964303483.html",
+      "publishedAt": "2026-12-25T06:48:00.000Z",
+      "source": "东方财富 · 中国经营报",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
       "number": 33
     },
     {
+      "title": "大客户依赖研究|中导光电IPO：前五大客户收入占比超80%远超同行均值 应收账款两年增三倍",
+      "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-25/doc-inkfircm7106733.shtml",
+      "summary": "截至11月20日，A股IPO在审企业数量为376家（以交易所受理为准，不包括已注册及已终止企业）。 根据wind数据统…",
+      "source": "新浪证券 · 新浪财经",
+      "publishedAt": "2026-12-25T06:37:48.000Z",
       "category": "金融",
       "topic": "A股",
-      "title": "超70亿，借ETF“抄底”！科创50ETF易方达、沪深300ETF华泰柏瑞、中证1000ETF华夏等，“吸金”居前",
-      "summary": "【导读】12月24日全市场ETF合计净流入超70亿元，宽基ETF净流入高达83.77亿元，近5日超436亿元资金“加仓…",
-      "url": "https://finance.eastmoney.com/a/202612253964282242.html",
-      "publishedAt": "2026-12-25T05:44:00.000Z",
-      "source": "东方财富 · 中国基金报",
+      "sourceId": "cn-stock",
       "kind": "报道",
-      "sourceId": "eastmoney-cn-stock",
       "number": 34
     },
     {
       "category": "金融",
       "topic": "A股",
-      "title": "羲禾科技登陆科创板首日开盘涨263% 硅光芯片龙头获产业链资本集体加持",
-      "summary": "《科创板日报》12月25日讯（记者王楚凡）今日（12月25日），上海羲禾科技股份有限公司（下称“羲禾科技”）正式在上交…",
-      "url": "https://finance.eastmoney.com/a/202612253964263650.html",
-      "publishedAt": "2026-12-25T05:13:00.000Z",
-      "source": "东方财富 · 科创板日报",
+      "title": "成都酒业集团战略发布 2030年建成世界酒类全产业链综合运营商",
+      "summary": "今年正值“十五五”开局之年，酒业仍在深度调整中寻找增量。12月24日下午，“聚千酿·成万象”成都酒业集团战略发布大会在…",
+      "url": "https://finance.eastmoney.com/a/202612253964299810.html",
+      "publishedAt": "2026-12-25T06:34:00.000Z",
+      "source": "东方财富 · 每日经济新闻",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
       "number": 35
@@ -1441,26 +1408,14 @@
     {
       "category": "金融",
       "topic": "A股",
-      "title": "三大股指集体下挫，沪指半日收跌0.42%",
-      "summary": "12月25日，A股三大指数集体下跌，截至上午收盘，沪指下跌0.42%，报3568.51点；深成指下跌1.14%，报10…",
-      "url": "https://finance.eastmoney.com/a/202612253964263986.html",
-      "publishedAt": "2026-12-25T05:10:00.000Z",
-      "source": "东方财富 · 每日经济新闻",
+      "title": "兴业证券全球首席经济学家王涵：对A股走出独立行情有信心",
+      "summary": "近日，在2026南方财经论坛年会期间，一场以“在全球再平衡中寻找确定性”为主题的首席经济学家圆桌对话展开。中国银河证券…",
+      "url": "https://finance.eastmoney.com/a/202612253964189862.html",
+      "publishedAt": "2026-12-25T06:28:00.000Z",
+      "source": "东方财富 · 21世纪经济报道",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
       "number": 36
-    },
-    {
-      "category": "金融",
-      "topic": "中国期货",
-      "title": "午盘播报 12月25日 周五",
-      "summary": "国内商品期货早盘收盘，主力合约多数下跌。跌幅方面，欧线集运跌超5%，低硫燃油跌超4%，氢氧化锂跌超3%，棉花、碳酸锂跌…",
-      "url": "https://finance.eastmoney.com/a/202612253964239146.html",
-      "publishedAt": "2026-12-25T03:30:00.000Z",
-      "source": "东方财富 · 东方财富研究中心",
-      "kind": "报道",
-      "sourceId": "eastmoney-futures",
-      "number": 37
     },
     {
       "title": "光大期货：12月25日有色金属日报",
@@ -1470,9 +1425,9 @@
       "publishedAt": "2026-12-25T02:42:18.000Z",
       "category": "金融",
       "topic": "中国期货",
-      "sourceId": "futures-1",
+      "sourceId": "futures-2",
       "kind": "报道",
-      "number": 38
+      "number": 37
     },
     {
       "title": "光大期货：12月25日矿钢煤焦日报",
@@ -1482,9 +1437,9 @@
       "publishedAt": "2026-12-25T02:40:07.000Z",
       "category": "金融",
       "topic": "中国期货",
-      "sourceId": "futures-1",
+      "sourceId": "futures-2",
       "kind": "报道",
-      "number": 39
+      "number": 38
     },
     {
       "category": "金融",
@@ -1496,7 +1451,7 @@
       "source": "东方财富 · 东方财富研究中心",
       "kind": "报道",
       "sourceId": "eastmoney-futures",
-      "number": 40
+      "number": 39
     },
     {
       "title": "光大期货1225黄金点评：核心PCE坐实鹰派定价，海外休市黄金温和企稳",
@@ -1508,7 +1463,7 @@
       "topic": "中国期货",
       "sourceId": "futures-2",
       "kind": "报道",
-      "number": 41
+      "number": 40
     },
     {
       "category": "金融",
@@ -1520,31 +1475,31 @@
       "source": "东方财富 · 期货日报",
       "kind": "报道",
       "sourceId": "eastmoney-futures",
+      "number": 41
+    },
+    {
+      "title": "开盘|国内期货主力合约跌多涨少 合成橡胶涨超3%",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfiepp6544380.shtml",
+      "summary": "2026年12月25日，早盘开盘，国内期货主力合约跌多涨少，集运欧线跌超3%，碳酸锂、焦煤跌近3%，低硫燃料油（LU）…",
+      "source": "市场资讯 · 新浪财经",
+      "publishedAt": "2026-12-25T01:00:40.000Z",
+      "category": "金融",
+      "topic": "中国期货",
+      "sourceId": "futures-2",
+      "kind": "报道",
       "number": 42
     },
     {
       "category": "金融",
       "topic": "宏观财经",
-      "title": "财政部：2027年财政政策更加积极有效 要扩大支出规模",
-      "summary": "财政部12月25日消息，12月24日至25日，全国财政工作会议在北京召开。会议全面贯彻党的二十大和二十届历次全会以及中…",
-      "url": "https://finance.eastmoney.com/a/202612253964286192.html",
-      "publishedAt": "2026-12-25T05:54:00.000Z",
-      "source": "东方财富 · 中国证券报·中证金牛座",
+      "title": "存款争夺战正酣 大行非银存款单月流失约1.1万亿 中小行年末降息、大额存单上新",
+      "summary": "财联社据券商相关研报数据，11月大行非银存款流失约1.1万亿元，大行和中小行个人定存同比多增约1万亿元，其中中小行多增…",
+      "url": "https://finance.eastmoney.com/a/202612253964294942.html",
+      "publishedAt": "2026-12-25T06:30:00.000Z",
+      "source": "东方财富 · 财联社",
       "kind": "报道",
       "sourceId": "eastmoney-macro",
       "number": 43
-    },
-    {
-      "category": "金融",
-      "topic": "宏观财经",
-      "title": "精密工业机柜、动力设备底座热销，上海对东盟进出口规模首超欧盟",
-      "summary": "记者刚刚从上海海关获悉，今年前11个月，上海对东盟进出口额达8084.7亿元，同比增长38.2%，规模首次超过欧盟，东…",
-      "url": "https://finance.eastmoney.com/a/202612253964284184.html",
-      "publishedAt": "2026-12-25T05:49:00.000Z",
-      "source": "东方财富 · 上观新闻",
-      "kind": "报道",
-      "sourceId": "eastmoney-macro",
-      "number": 44
     },
     {
       "category": "金融",
@@ -1556,7 +1511,7 @@
       "source": "东方财富 · 券商中国",
       "kind": "观点",
       "sourceId": "eastmoney-macro",
-      "number": 45
+      "number": 44
     },
     {
       "title": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹",
@@ -1567,7 +1522,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 46
+      "number": 45
     },
     {
       "title": "古巴称准备好应对美国任何可能的军事行动",
@@ -1578,7 +1533,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 47
+      "number": 46
     },
     {
       "title": "特朗普：将在几周内决定是否对古巴采取军事行动",
@@ -1589,7 +1544,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 48
+      "number": 47
     },
     {
       "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
@@ -1600,7 +1555,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 49
+      "number": 48
     },
     {
       "title": "美国30年期贷款利率升至7.21%",
@@ -1611,7 +1566,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 50
+      "number": 49
     },
     {
       "title": "国家卫健委等17部门发布《国家职业健康保护“十五五”规划》",
@@ -1622,7 +1577,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 51
+      "number": 50
     },
     {
       "title": "最高人民法院印发《人民法院工作发展“十五五”规划（2026—2030年）》",
@@ -1633,7 +1588,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 52
+      "number": 51
     },
     {
       "title": "石谋军同志任黑龙江省委副书记、省政府党组书记",
@@ -1644,7 +1599,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 53
+      "number": 52
     },
     {
       "title": "最高人民法院发布《人民法院工作发展“十五五”规划（2026—2030年）》",
@@ -1655,18 +1610,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 54
-    },
-    {
-      "title": "元首外交引领中美建设性战略稳定关系新进程",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754524.shtml",
-      "summary": "元首外交引领中美建设性战略稳定关系新进程(大使随笔·大国外交·2026年度回眸)",
-      "publishedAt": "2026-12-25T01:24:43.000Z",
-      "category": "政治",
-      "topic": "中国",
-      "source": "中国新闻网",
-      "sourceId": "cn-politics",
-      "number": 55
+      "number": 53
     }
   ]
 }
