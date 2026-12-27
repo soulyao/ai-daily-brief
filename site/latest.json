@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-27T06:38:13.495Z",
+  "collectedAt": "2026-12-27T07:13:59.536Z",
   "topics": {
     "时事": [
       "百度热搜"
@@ -38,8 +38,8 @@
       "name": "百度热搜 · 时事",
       "url": "https://top.baidu.com/board?tab=realtime",
       "status": "ok",
-      "lastAttempt": "2026-12-27T06:38:13.495Z",
-      "lastSuccess": "2026-12-27T06:38:13.495Z",
+      "lastAttempt": "2026-12-27T07:13:59.536Z",
+      "lastSuccess": "2026-12-27T07:13:59.536Z",
       "items": [
         {
           "category": "时事",
@@ -48,7 +48,7 @@
           "summary": "回望2026年习近平主席的外交足迹，穿越山海阻隔，也穿越分歧与迷雾，贯穿其中的，是对历史大势的把握，对和平发展的担当，…",
           "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%842026%E5%A4%96%E4%BA%A4%E8%B6%B3%E8%BF%B9&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2026-12-27T06:38:13.495Z",
+          "publishedAt": "2026-12-27T07:13:59.536Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -56,11 +56,23 @@
         {
           "category": "时事",
           "topic": "百度热搜",
-          "title": "古巴已进入备战状态",
-          "summary": "美国国会多名议员称古巴对美国国家安全不构成威胁，并警告特朗普政府不要对古巴发动军事打击。美国媒体近日披露称，美国政府正…",
-          "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%A4%87%E6%88%98%E7%8A%B6%E6%80%81&sa=fyb_news&rsv_dl=fyb_news",
+          "title": "缠斗近200年 美国为何死咬古巴不放",
+          "summary": "近日，美古关系再度紧张，特朗普政府被曝考虑复制委内瑞拉模式，推动古巴政权更迭。美国长期觊觎古巴地缘与经济利益，革命后因…",
+          "url": "https://www.baidu.com/s?wd=%E7%BC%A0%E6%96%97%E8%BF%91200%E5%B9%B4+%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E6%AD%BB%E5%92%AC%E5%8F%A4%E5%B7%B4%E4%B8%8D%E6%94%BE&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2026-12-27T06:38:13.495Z",
+          "publishedAt": "2026-12-27T07:13:59.536Z",
+          "timeLabel": "热搜采集",
+          "linkLabel": "查看相关新闻",
+          "sourceId": "baidu"
+        },
+        {
+          "category": "时事",
+          "topic": "百度热搜",
+          "title": "A股下周迎来红包雨",
+          "summary": "12月27日消息，A股下周将迎来分红派息：古井贡酒每10股派10元、合计约5.29亿元，12月28日发放；汉朔科技、国…",
+          "url": "https://www.baidu.com/s?wd=A%E8%82%A1%E4%B8%8B%E5%91%A8%E8%BF%8E%E6%9D%A5%E7%BA%A2%E5%8C%85%E9%9B%A8&sa=fyb_news&rsv_dl=fyb_news",
+          "source": "百度热搜",
+          "publishedAt": "2026-12-27T07:13:59.536Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -72,7 +84,7 @@
           "summary": "本周，多领域发布最新数据，2026年粮食丰产托稳民生，2000亿件快递串起城乡烟火，2600多万充电桩支撑绿色出行，日…",
           "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B2026%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%8A%E7%9A%84%E8%BD%A8%E8%BF%B9&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2026-12-27T06:38:13.495Z",
+          "publishedAt": "2026-12-27T07:13:59.536Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -80,23 +92,11 @@
         {
           "category": "时事",
           "topic": "百度热搜",
-          "title": "“血观音”的香火为何越烧越旺",
-          "summary": "近日，日本高市早苗政府通过新版“安保三文件”，拟大幅提升防卫预算并探讨引进核潜艇。此前，日本右翼势力借经济困顿兜售“军…",
-          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%A1%80%E8%A7%82%E9%9F%B3%E2%80%9D%E7%9A%84%E9%A6%99%E7%81%AB%E4%B8%BA%E4%BD%95%E8%B6%8A%E7%83%A7%E8%B6%8A%E6%97%BA&sa=fyb_news&rsv_dl=fyb_news",
+          "title": "古巴已进入备战状态",
+          "summary": "美国国会多名议员称古巴对美国国家安全不构成威胁，并警告特朗普政府不要对古巴发动军事打击。美国媒体近日披露称，美国政府正…",
+          "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%A4%87%E6%88%98%E7%8A%B6%E6%80%81&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2026-12-27T06:38:13.495Z",
-          "timeLabel": "热搜采集",
-          "linkLabel": "查看相关新闻",
-          "sourceId": "baidu"
-        },
-        {
-          "category": "时事",
-          "topic": "百度热搜",
-          "title": "瑞幸香港门店设计被嘲不懂本地文化",
-          "summary": "近日，瑞幸咖啡香港旺角新店招牌采用深蓝底白字设计，被网友吐槽像殡仪馆招牌，批评其不懂本地文化。26日凌晨，工人用红布遮…",
-          "url": "https://www.baidu.com/s?wd=%E7%91%9E%E5%B9%B8%E9%A6%99%E6%B8%AF%E9%97%A8%E5%BA%97%E8%AE%BE%E8%AE%A1%E8%A2%AB%E5%98%B2%E4%B8%8D%E6%87%82%E6%9C%AC%E5%9C%B0%E6%96%87%E5%8C%96&sa=fyb_news&rsv_dl=fyb_news",
-          "source": "百度热搜",
-          "publishedAt": "2026-12-27T06:38:13.495Z",
+          "publishedAt": "2026-12-27T07:13:59.536Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -108,7 +108,7 @@
           "summary": "近日，新能源汽车付费项目不断增加，从智驾、远程车控到座椅加热，部分功能需额外付费或到期续费，引发车主质疑一辆车被反复收…",
           "url": "https://www.baidu.com/s?wd=%E4%B8%80%E8%BE%86%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6%E5%88%B0%E5%BA%95%E5%8F%AF%E4%BB%A5%E8%A2%AB%E2%80%9C%E5%8D%96%E2%80%9D%E5%87%A0%E6%AC%A1&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2026-12-27T06:38:13.495Z",
+          "publishedAt": "2026-12-27T07:13:59.536Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -120,8 +120,8 @@
       "name": "网易体育（署名媒体）",
       "url": "https://sports.163.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-27T06:38:13.495Z",
-      "lastSuccess": "2026-12-27T06:38:13.495Z",
+      "lastAttempt": "2026-12-27T07:13:59.536Z",
+      "lastSuccess": "2026-12-27T07:13:59.536Z",
       "items": [
         {
           "title": "NBA圣诞大战迎第79年，最早可追溯至1947年",
@@ -316,8 +316,8 @@
       "id": "eastmoney-us-stock",
       "name": "东方财富 · 美股",
       "url": "https://stock.eastmoney.com/america.html",
-      "status": "ok",
-      "lastAttempt": "2026-12-27T06:38:13.495Z",
+      "status": "error",
+      "lastAttempt": "2026-12-27T07:13:59.536Z",
       "lastSuccess": "2026-12-27T06:38:13.495Z",
       "items": [
         {
@@ -382,8 +382,8 @@
       "name": "东方财富 · A股",
       "url": "https://stock.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-27T06:38:13.495Z",
-      "lastSuccess": "2026-12-27T06:38:13.495Z",
+      "lastAttempt": "2026-12-27T07:13:59.536Z",
+      "lastSuccess": "2026-12-27T07:13:59.536Z",
       "items": [
         {
           "category": "金融",
@@ -426,17 +426,6 @@
           "url": "https://finance.eastmoney.com/a/202612273965181889.html",
           "publishedAt": "2026-12-27T03:29:00.000Z",
           "source": "东方财富 · ETF风向标",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "8天4板！天融信回应股价异动：公司暂未形成后量子密码相关产品收入",
-          "summary": "日前，8天走出4板的天融信（002212）发布股价异动公告称，公司暂未形成后量子密码相关产品收入，公司AI安全业务处于…",
-          "url": "https://finance.eastmoney.com/a/202612273965166339.html",
-          "publishedAt": "2026-12-27T01:23:00.000Z",
-          "source": "东方财富 · 深圳商报·读创",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
         },
@@ -509,17 +498,6 @@
         {
           "category": "金融",
           "topic": "A股",
-          "title": "“转战”主板！德斯泰IPO获受理，曾两度冲击创业板未果",
-          "summary": "北京商报讯（记者马换换李佳雪）两度闯关创业板折戟的浙江德斯泰新材料股份有限公司（以下简称“德斯泰”），如今“转战”深交…",
-          "url": "https://finance.eastmoney.com/a/202612273965176777.html",
-          "publishedAt": "2026-12-27T02:35:00.000Z",
-          "source": "东方财富 · 北京商报",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
           "title": "全年突破2.5万亿元！A股年末掀起分红潮",
           "summary": "2026年最后一周，又一批上市公司将完成分红派息。",
           "url": "https://finance.eastmoney.com/a/202612273965189810.html",
@@ -538,6 +516,28 @@
           "source": "东方财富 · 红星资本局",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "A股有大手笔分红，10派10元",
+          "summary": "据21财经雷达，古井贡酒此前发布的2026年中期分红派息实施公告显示，公司向全体股东每10股派发现金红利10.00元（…",
+          "url": "https://finance.eastmoney.com/a/202612273965175579.html",
+          "publishedAt": "2026-12-27T02:33:00.000Z",
+          "source": "东方财富 · 21世纪经济报道",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "8天4板！天融信回应股价异动：公司暂未形成后量子密码相关产品收入",
+          "summary": "日前，8天走出4板的天融信（002212）发布股价异动公告称，公司暂未形成后量子密码相关产品收入，公司AI安全业务处于…",
+          "url": "https://finance.eastmoney.com/a/202612273965166339.html",
+          "publishedAt": "2026-12-27T01:23:00.000Z",
+          "source": "东方财富 · 深圳商报·读创",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
         }
       ]
     },
@@ -545,8 +545,8 @@
       "id": "eastmoney-futures",
       "name": "东方财富 · 中国期货",
       "url": "https://futures.eastmoney.com/",
-      "status": "ok",
-      "lastAttempt": "2026-12-27T06:38:13.495Z",
+      "status": "error",
+      "lastAttempt": "2026-12-27T07:13:59.536Z",
       "lastSuccess": "2026-12-27T06:38:13.495Z",
       "items": [
         {
@@ -567,8 +567,8 @@
       "name": "东方财富 · 宏观财经",
       "url": "https://finance.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-27T06:38:13.495Z",
-      "lastSuccess": "2026-12-27T06:38:13.495Z",
+      "lastAttempt": "2026-12-27T07:13:59.536Z",
+      "lastSuccess": "2026-12-27T07:13:59.536Z",
       "items": [
         {
           "category": "金融",
@@ -599,8 +599,8 @@
       "name": "新浪财经 · 美股",
       "url": "https://finance.sina.com.cn/stock/usstock/",
       "status": "ok",
-      "lastAttempt": "2026-12-27T06:38:13.495Z",
-      "lastSuccess": "2026-12-27T06:38:13.495Z",
+      "lastAttempt": "2026-12-27T07:13:59.536Z",
+      "lastSuccess": "2026-12-27T07:13:59.536Z",
       "items": [
         {
           "title": "机构：HBM需求不再高度依赖英伟达 三星、海力士竞争将加剧",
@@ -664,8 +664,8 @@
       "name": "新浪财经 · A股",
       "url": "https://finance.sina.com.cn/stock/",
       "status": "ok",
-      "lastAttempt": "2026-12-27T06:38:13.495Z",
-      "lastSuccess": "2026-12-27T06:38:13.495Z",
+      "lastAttempt": "2026-12-27T07:13:59.536Z",
+      "lastSuccess": "2026-12-27T07:13:59.536Z",
       "items": [
         {
           "title": "全年突破2.5万亿元！A股年末掀起分红潮",
@@ -710,17 +710,6 @@
           "topic": "A股",
           "sourceId": "cn-stock",
           "kind": "报道"
-        },
-        {
-          "title": "因信披违规将收百万“罚单”，300亿“零食大王”管理层生变",
-          "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-26/doc-inkfnrfx5743004.shtml",
-          "summary": "雷达财经出品 文|周慧 编|孟帅 11月2日，因涉嫌信息披露违法违规事项，“零食大王”万辰集团被证监会立案。一个多月后…",
-          "source": "雷达财经 · 新浪财经",
-          "publishedAt": "2026-12-26T13:36:01.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
         }
       ]
     },
@@ -729,8 +718,8 @@
       "name": "新浪财经 · 期货订阅 1",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-12-27T06:38:13.495Z",
-      "lastSuccess": "2026-12-27T06:38:13.495Z",
+      "lastAttempt": "2026-12-27T07:13:59.536Z",
+      "lastSuccess": "2026-12-27T07:13:59.536Z",
       "items": []
     },
     {
@@ -738,8 +727,8 @@
       "name": "新浪财经 · 期货订阅 2",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-12-27T06:38:13.495Z",
-      "lastSuccess": "2026-12-27T06:38:13.495Z",
+      "lastAttempt": "2026-12-27T07:13:59.536Z",
+      "lastSuccess": "2026-12-27T07:13:59.536Z",
       "items": [
         {
           "title": "降本增效出实招！上期所及上期能源、郑商所、大商所、中金所，同日发布通知",
@@ -747,17 +736,6 @@
           "summary": "期货日报 12月25日，上期所及上期能源、郑商所、大商所分别发布关于有价证券作为保证金业务有关事项的通知。 上期所通知…",
           "source": "市场资讯 · 新浪财经",
           "publishedAt": "2026-12-25T09:45:08.000Z",
-          "category": "金融",
-          "topic": "中国期货",
-          "sourceId": "futures-2",
-          "kind": "报道"
-        },
-        {
-          "title": "华泰期货：供应偏紧格局未变，顺丁橡胶再度上涨",
-          "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfivmf6524885.shtml",
-          "summary": "来源：华泰期货 作者： 化工组 今天丁二烯橡胶期货价格大幅上涨，其中主力合约BR2702下午收盘涨幅达4%。 推动今天…",
-          "source": "市场资讯 · 新浪财经",
-          "publishedAt": "2026-12-25T09:29:29.000Z",
           "category": "金融",
           "topic": "中国期货",
           "sourceId": "futures-2",
@@ -770,17 +748,29 @@
       "name": "新浪财经 · 期货订阅 3",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2026-12-27T06:38:13.495Z",
-      "lastSuccess": "2026-12-27T06:38:13.495Z",
-      "items": []
+      "lastAttempt": "2026-12-27T07:13:59.536Z",
+      "lastSuccess": "2026-12-27T07:13:59.536Z",
+      "items": [
+        {
+          "title": "华泰期货：供应偏紧格局未变，顺丁橡胶再度上涨",
+          "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfivmf6524885.shtml",
+          "summary": "来源：华泰期货 作者： 化工组 今天丁二烯橡胶期货价格大幅上涨，其中主力合约BR2702下午收盘涨幅达4%。 推动今天…",
+          "source": "市场资讯 · 新浪财经",
+          "publishedAt": "2026-12-25T09:29:29.000Z",
+          "category": "金融",
+          "topic": "中国期货",
+          "sourceId": "futures-3",
+          "kind": "报道"
+        }
+      ]
     },
     {
       "id": "us-politics",
       "name": "中新网 · 国际",
       "url": "https://www.chinanews.com.cn/rss/world.xml",
       "status": "ok",
-      "lastAttempt": "2026-12-27T06:38:13.495Z",
-      "lastSuccess": "2026-12-27T06:38:13.495Z",
+      "lastAttempt": "2026-12-27T07:13:59.536Z",
+      "lastSuccess": "2026-12-27T07:13:59.536Z",
       "items": [
         {
           "title": "俄媒称约20架美国军机向佛罗里达州集结 古巴国家主席称不会投降",
@@ -809,8 +799,8 @@
       "name": "中新网 · 国内",
       "url": "https://www.chinanews.com.cn/rss/china.xml",
       "status": "ok",
-      "lastAttempt": "2026-12-27T06:38:13.495Z",
-      "lastSuccess": "2026-12-27T06:38:13.495Z",
+      "lastAttempt": "2026-12-27T07:13:59.536Z",
+      "lastSuccess": "2026-12-27T07:13:59.536Z",
       "items": [
         {
           "title": "习近平2026外交足迹",
@@ -859,7 +849,7 @@
       "name": "AI HOT",
       "url": "https://aihot.news/",
       "status": "error",
-      "lastAttempt": "2026-12-27T06:38:13.495Z",
+      "lastAttempt": "2026-12-27T07:13:59.536Z",
       "lastSuccess": "2026-11-29T16:57:00.598Z",
       "items": [
         {
@@ -885,7 +875,7 @@
       "summary": "回望2026年习近平主席的外交足迹，穿越山海阻隔，也穿越分歧与迷雾，贯穿其中的，是对历史大势的把握，对和平发展的担当，…",
       "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%842026%E5%A4%96%E4%BA%A4%E8%B6%B3%E8%BF%B9&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-27T06:38:13.495Z",
+      "publishedAt": "2026-12-27T07:13:59.536Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -894,11 +884,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "古巴已进入备战状态",
-      "summary": "美国国会多名议员称古巴对美国国家安全不构成威胁，并警告特朗普政府不要对古巴发动军事打击。美国媒体近日披露称，美国政府正…",
-      "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%A4%87%E6%88%98%E7%8A%B6%E6%80%81&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "缠斗近200年 美国为何死咬古巴不放",
+      "summary": "近日，美古关系再度紧张，特朗普政府被曝考虑复制委内瑞拉模式，推动古巴政权更迭。美国长期觊觎古巴地缘与经济利益，革命后因…",
+      "url": "https://www.baidu.com/s?wd=%E7%BC%A0%E6%96%97%E8%BF%91200%E5%B9%B4+%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E6%AD%BB%E5%92%AC%E5%8F%A4%E5%B7%B4%E4%B8%8D%E6%94%BE&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-27T06:38:13.495Z",
+      "publishedAt": "2026-12-27T07:13:59.536Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -907,11 +897,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "一组数据看2026中国向上的轨迹",
-      "summary": "本周，多领域发布最新数据，2026年粮食丰产托稳民生，2000亿件快递串起城乡烟火，2600多万充电桩支撑绿色出行，日…",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B2026%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%8A%E7%9A%84%E8%BD%A8%E8%BF%B9&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "A股下周迎来红包雨",
+      "summary": "12月27日消息，A股下周将迎来分红派息：古井贡酒每10股派10元、合计约5.29亿元，12月28日发放；汉朔科技、国…",
+      "url": "https://www.baidu.com/s?wd=A%E8%82%A1%E4%B8%8B%E5%91%A8%E8%BF%8E%E6%9D%A5%E7%BA%A2%E5%8C%85%E9%9B%A8&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-27T06:38:13.495Z",
+      "publishedAt": "2026-12-27T07:13:59.536Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -920,11 +910,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "“血观音”的香火为何越烧越旺",
-      "summary": "近日，日本高市早苗政府通过新版“安保三文件”，拟大幅提升防卫预算并探讨引进核潜艇。此前，日本右翼势力借经济困顿兜售“军…",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%A1%80%E8%A7%82%E9%9F%B3%E2%80%9D%E7%9A%84%E9%A6%99%E7%81%AB%E4%B8%BA%E4%BD%95%E8%B6%8A%E7%83%A7%E8%B6%8A%E6%97%BA&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "一组数据看2026中国向上的轨迹",
+      "summary": "本周，多领域发布最新数据，2026年粮食丰产托稳民生，2000亿件快递串起城乡烟火，2600多万充电桩支撑绿色出行，日…",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B2026%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%8A%E7%9A%84%E8%BD%A8%E8%BF%B9&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-27T06:38:13.495Z",
+      "publishedAt": "2026-12-27T07:13:59.536Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -933,11 +923,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "瑞幸香港门店设计被嘲不懂本地文化",
-      "summary": "近日，瑞幸咖啡香港旺角新店招牌采用深蓝底白字设计，被网友吐槽像殡仪馆招牌，批评其不懂本地文化。26日凌晨，工人用红布遮…",
-      "url": "https://www.baidu.com/s?wd=%E7%91%9E%E5%B9%B8%E9%A6%99%E6%B8%AF%E9%97%A8%E5%BA%97%E8%AE%BE%E8%AE%A1%E8%A2%AB%E5%98%B2%E4%B8%8D%E6%87%82%E6%9C%AC%E5%9C%B0%E6%96%87%E5%8C%96&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "古巴已进入备战状态",
+      "summary": "美国国会多名议员称古巴对美国国家安全不构成威胁，并警告特朗普政府不要对古巴发动军事打击。美国媒体近日披露称，美国政府正…",
+      "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%A4%87%E6%88%98%E7%8A%B6%E6%80%81&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-27T06:38:13.495Z",
+      "publishedAt": "2026-12-27T07:13:59.536Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -950,7 +940,7 @@
       "summary": "近日，新能源汽车付费项目不断增加，从智驾、远程车控到座椅加热，部分功能需额外付费或到期续费，引发车主质疑一辆车被反复收…",
       "url": "https://www.baidu.com/s?wd=%E4%B8%80%E8%BE%86%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6%E5%88%B0%E5%BA%95%E5%8F%AF%E4%BB%A5%E8%A2%AB%E2%80%9C%E5%8D%96%E2%80%9D%E5%87%A0%E6%AC%A1&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2026-12-27T06:38:13.495Z",
+      "publishedAt": "2026-12-27T07:13:59.536Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1319,7 +1309,7 @@
       "publishedAt": "2026-12-25T09:29:29.000Z",
       "category": "金融",
       "topic": "中国期货",
-      "sourceId": "futures-2",
+      "sourceId": "futures-3",
       "kind": "报道",
       "number": 38
     },
