@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2027-01-01T07:41:35.961Z",
+  "collectedAt": "2027-01-01T08:18:07.671Z",
   "topics": {
     "时事": [
       "百度热搜"
@@ -38,8 +38,8 @@
       "name": "百度热搜 · 时事",
       "url": "https://top.baidu.com/board?tab=realtime",
       "status": "ok",
-      "lastAttempt": "2027-01-01T07:41:35.961Z",
-      "lastSuccess": "2027-01-01T07:41:35.961Z",
+      "lastAttempt": "2027-01-01T08:18:07.671Z",
+      "lastSuccess": "2027-01-01T08:18:07.671Z",
       "items": [
         {
           "category": "时事",
@@ -48,7 +48,7 @@
           "summary": "12月31日，iVerify等机构的研究人员警告，黑客正加速开发串联两个iOS漏洞的工具包“d0wnp0ur”，用户即…",
           "url": "https://www.baidu.com/s?wd=3.5%E4%BA%BF%E5%8F%B0iPhone%E6%9C%89%E5%8D%B1%E9%99%A9%EF%BC%9F%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98%E8%AD%A6%E5%91%8A&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2027-01-01T07:41:35.961Z",
+          "publishedAt": "2027-01-01T08:18:07.671Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -60,7 +60,19 @@
           "summary": "针对美方12月30日签署的《2026年网联汽车安全法案》，商务部新闻发言人1月1日表示，该法案禁止中国汽车进入美国市场…",
           "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%AF%B9%E7%BE%8E%E6%B1%BD%E8%BD%A6%E6%B3%95%E6%A1%88+%E5%B0%86%E5%8F%8D%E5%88%B6&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2027-01-01T07:41:35.961Z",
+          "publishedAt": "2027-01-01T08:18:07.671Z",
+          "timeLabel": "热搜采集",
+          "linkLabel": "查看相关新闻",
+          "sourceId": "baidu"
+        },
+        {
+          "category": "时事",
+          "topic": "百度热搜",
+          "title": "我们追逐时代 也创造时代",
+          "summary": "2026你还记得什么？文章回顾了推人迈入新时代的浪潮。其中包含算力与芯片较量、中俄美元首会晤、霍尔木兹海峡炸船及黎巴嫩…",
+          "url": "https://www.baidu.com/s?wd=%E6%88%91%E4%BB%AC%E8%BF%BD%E9%80%90%E6%97%B6%E4%BB%A3+%E4%B9%9F%E5%88%9B%E9%80%A0%E6%97%B6%E4%BB%A3&sa=fyb_news&rsv_dl=fyb_news",
+          "source": "百度热搜",
+          "publishedAt": "2027-01-01T08:18:07.671Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -72,7 +84,7 @@
           "summary": "2026网络空间热闹的同时，部分虚假信息也伺机冒头。伪造车企召回短信骗局、P图编造骑手封号热搜、社保断缴清零……这些谣…",
           "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B+%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2027-01-01T07:41:35.961Z",
+          "publishedAt": "2027-01-01T08:18:07.671Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -84,7 +96,7 @@
           "summary": "2026年12月30日，四川省纪委监委通报青川县委原书记李方甫摊派费用等问题。其因个人爱好要求全县天天有篮球赛并向企业…",
           "url": "https://www.baidu.com/s?wd=%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E7%9A%84%E7%88%B1%E5%A5%BD%E5%88%AB%E8%AE%A9%E5%85%A8%E5%8E%BF%E4%B9%B0%E5%8D%95&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2027-01-01T07:41:35.961Z",
+          "publishedAt": "2027-01-01T08:18:07.671Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -96,19 +108,7 @@
           "summary": "近日，山东一名小朋友在路上遇到红灯时立即停下脚步，当时离路口还很远，父母看了哭笑不得；网友调侃“你说是红灯，但你没说这…",
           "url": "https://www.baidu.com/s?wd=%E6%9C%80%E9%81%B5%E5%AE%88%E4%BA%A4%E9%80%9A%E8%A7%84%E5%88%99%E7%9A%84%E5%B0%8F%E6%9C%8B%E5%8F%8B%E5%87%BA%E7%8E%B0%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2027-01-01T07:41:35.961Z",
-          "timeLabel": "热搜采集",
-          "linkLabel": "查看相关新闻",
-          "sourceId": "baidu"
-        },
-        {
-          "category": "时事",
-          "topic": "百度热搜",
-          "title": "129万抗癌针进医保 降价超100万",
-          "summary": "2027年1月1日，25岁重庆患者张女士在湖北同济医院完成CAR-T治疗前外周血采集，成为该疗法纳入医保的首位获益者。…",
-          "url": "https://www.baidu.com/s?wd=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E8%BF%9B%E5%8C%BB%E4%BF%9D+%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87&sa=fyb_news&rsv_dl=fyb_news",
-          "source": "百度热搜",
-          "publishedAt": "2027-01-01T07:41:35.961Z",
+          "publishedAt": "2027-01-01T08:18:07.671Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -120,8 +120,8 @@
       "name": "网易体育（署名媒体）",
       "url": "https://sports.163.com/",
       "status": "ok",
-      "lastAttempt": "2027-01-01T07:41:35.961Z",
-      "lastSuccess": "2027-01-01T07:41:35.961Z",
+      "lastAttempt": "2027-01-01T08:18:07.671Z",
+      "lastSuccess": "2027-01-01T08:18:07.671Z",
       "items": [
         {
           "title": "卡森-库珀：为里夫斯和东契奇提供掩护能让比赛变得简单",
@@ -157,36 +157,36 @@
           "number": 3
         },
         {
-          "title": "这场还得靠你，近3次英超对阵布莱顿，B费2球1助直接参与3球",
-          "url": "https://www.163.com/dy/article/LFIMT0I30549BAP0.html",
+          "title": "阿什利-科尔：想问杰拉德为何没去切尔西；希望成为顶级主帅",
+          "url": "https://www.163.com/dy/article/LFIO0TQ30549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2027-01-01T07:30:32.000Z",
+          "publishedAt": "2027-01-01T07:50:09.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "北京时间1月2日20:30，2026-27赛季英超第19轮，曼联将客场挑战布莱顿。曼联队长B费近3次英超面对海鸥贡献2…",
+          "summary": "近日，英格兰足坛名宿阿什利-科尔接受了Stadium Astro的专访。在本次专访的第二部分，他谈到了自己最看重的评价…",
           "number": 4
         },
         {
-          "title": "视阿扎尔为偶像，切尔西18岁外租小将卡武马-麦奎因崛起",
-          "url": "https://www.163.com/dy/article/LFIM8B440549BAP0.html",
+          "title": "碾压局，10胜2平+8次零封，阿森纳英超12次对阵伊镇保持不败",
+          "url": "https://www.163.com/dy/article/LFIO0U0C0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2027-01-01T07:19:15.000Z",
+          "publishedAt": "2027-01-01T07:50:09.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "据GOAL报道，北京时间2026年10月15日，朴茨茅斯在主场3-2击败谢菲尔德联。尽管面对下半场全员少打一人的对手一…",
+          "summary": "北京时间1月2日23:00，2026-27赛季英超第19轮，卫冕冠军阿森纳坐镇酋长球场迎战伊普斯维奇。翻看两队英超交锋…",
           "number": 5
         },
         {
-          "title": "胜率仅33%，曼联近9次对阵布莱顿3胜6负",
-          "url": "https://www.163.com/dy/article/LFIM8BG80549BAP0.html",
+          "title": "人物志：狼队后卫特里皮尔，免签英冠后成曼联备选",
+          "url": "https://www.163.com/dy/article/LFINCUO70549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2027-01-01T07:19:15.000Z",
+          "publishedAt": "2027-01-01T07:39:14.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "北京时间1月2日20:30，2026-27赛季英超第19轮，布莱顿坐镇主场迎战曼联，波切蒂诺的球队能否全身而退备受关注。",
+          "summary": "北京时间1月1日20点30分，英冠第25轮，米尔沃尔迎战狼队。",
           "number": 6
         },
         {
@@ -256,36 +256,36 @@
           "number": 12
         },
         {
-          "title": "2027欧洲冬窗时间一览，意甲已开五大联赛2月1日关窗",
-          "url": "https://www.163.com/dy/article/LFIEV78C0549BAP0.html",
+          "title": "达米安：一度想过退役；国米仍是意甲夺冠最大热门",
+          "url": "https://www.163.com/dy/article/LFIOL1O70549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2027-01-01T05:11:56.000Z",
+          "publishedAt": "2027-01-01T08:01:08.000Z",
           "category": "体育",
           "topic": "意甲",
           "sourceId": "sports",
-          "summary": "据巴西媒体《环球体育》报道，2027年1月冬季转会窗将于1月1日至1月4日期间在欧洲各主要联赛陆续开启，其中英格兰、德…",
+          "summary": "此前一度无球可踢甚至考虑退役的37岁意大利后卫达米安，如今在博洛尼亚迎来了职业生涯的又一春。在此之前，他曾效力于曼联，…",
           "number": 13
         },
         {
-          "title": "佛罗伦萨16轮积12分排倒数第四，德拉古辛评分全意甲最低",
-          "url": "https://www.163.com/dy/article/LFIBT40C0549BAP0.html",
+          "title": "意媒记者：那不勒斯引援若只租马斯坦托诺半年没有意义",
+          "url": "https://www.163.com/dy/article/LFIOL1LK0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2027-01-01T04:18:21.000Z",
+          "publishedAt": "2027-01-01T08:01:08.000Z",
           "category": "体育",
           "topic": "意甲",
           "sourceId": "sports",
-          "summary": "据罗马尼亚媒体Fanatik援引意大利媒体TMW的报道，本赛季至今，24岁的德拉古辛在佛罗伦萨一直是绝对主力，踢满了意…",
+          "summary": "据意大利媒体TuttoNapoli报道，记者保罗-德尔杰尼奥在电台节目中谈到了马斯坦托诺的潜在加盟、安德烈-路易斯的特…",
           "number": 14
         },
         {
-          "title": "恩昆库半程已打进9球，超过上赛季在AC米兰全年进球数",
-          "url": "https://www.163.com/dy/article/LFHSQJ9C0549BAP0.html",
+          "title": "从跌入谷底到领跑意甲，加图索的2026经历大起大落",
+          "url": "https://www.163.com/dy/article/LFIO0TON0549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-31T23:54:50.000Z",
+          "publishedAt": "2027-01-01T07:50:09.000Z",
           "category": "体育",
           "topic": "意甲",
           "sourceId": "sports",
-          "summary": "据意大利媒体米兰新闻网报道，几乎所有离开AC米兰的前锋都能在其他球队重新找回进球感觉。菲尔克鲁格在云达不莱梅15场比赛…",
+          "summary": "“我向意大利道歉，我没能做到。”2026年3月31日，加图索彻底跌入谷底。在泽尼察，他没能带领意大利队跨越最后一道障碍…",
           "number": 15
         },
         {
@@ -300,6 +300,28 @@
           "number": 16
         },
         {
+          "title": "张帅光速下班晋级布里斯班资格赛次轮，郑钦文签表网友称又要翻山",
+          "url": "https://www.163.com/dy/article/LFIND6NQ05298CTE.html",
+          "source": "网球之家 · 网易体育",
+          "publishedAt": "2027-01-01T07:39:28.000Z",
+          "category": "体育",
+          "topic": "网球",
+          "sourceId": "sports",
+          "summary": "新赛季今天正式拉开大幕，首站WTA巡回赛布里斯班资格赛也正式开打，在女单焦点大战中，迎来个人职业生涯第25个赛季的中国…",
+          "number": 17
+        },
+        {
+          "title": "首站郑钦文硬刚“双巴”，联合杯今开打，德约老爸又为儿子吹牛",
+          "url": "https://www.163.com/dy/article/LFINEAB505298CTE.html",
+          "source": "网球之家 · 网易体育",
+          "publishedAt": "2027-01-01T07:40:04.000Z",
+          "category": "体育",
+          "topic": "网球",
+          "sourceId": "sports",
+          "summary": "每天三分钟，知晓天下网球事。球迷朋友大家好，今天是2027年1月1日星期五，祝各位球友元旦快乐！在新的一年里平安健康、…",
+          "number": 18
+        },
+        {
           "title": "WTA布里斯班签表：郑钦文首轮轮空，若晋级8强可能连战萨巴莱巴",
           "url": "https://www.163.com/dy/article/LFIBFUBH0549BAP0.html",
           "source": "懂球帝 · 网易体育",
@@ -308,28 +330,6 @@
           "topic": "网球",
           "sourceId": "sports",
           "summary": "北京时间1月1日，WTA500布里斯班站签表公布，郑钦文以11号种子出战，她首轮轮空，如果晋级1/4决赛或以后，可能要…",
-          "number": 17
-        },
-        {
-          "title": "德约父亲受访暗示德约会搬回塞尔维亚",
-          "url": "https://www.163.com/dy/article/LFI6O8CB05298CTE.html",
-          "source": "网球之家 · 网易体育",
-          "publishedAt": "2027-01-01T02:48:24.000Z",
-          "category": "体育",
-          "topic": "网球",
-          "sourceId": "sports",
-          "summary": "在N1电视台新年特别节目《KIDA Show》中，德约科维奇的父亲斯尔詹·德约科维奇敞开心扉，一番发言牵动网坛视线：他…",
-          "number": 18
-        },
-        {
-          "title": "赛前找德约练球，阿尔卡拉斯状态逆袭，还透露膝盖最新情况",
-          "url": "https://www.163.com/dy/article/LFI6P76B05298CTE.html",
-          "source": "网球之家 · 网易体育",
-          "publishedAt": "2027-01-01T02:48:58.000Z",
-          "category": "体育",
-          "topic": "网球",
-          "sourceId": "sports",
-          "summary": "阿尔卡拉斯输给了穆塞蒂，尽管他与对手的交手战绩为 7 胜 1 负；但面对兹维列夫，他只用 49 分钟便轻松取胜，而此前…",
           "number": 19
         }
       ]
@@ -339,8 +339,8 @@
       "name": "东方财富 · 美股",
       "url": "https://stock.eastmoney.com/america.html",
       "status": "ok",
-      "lastAttempt": "2027-01-01T07:41:35.961Z",
-      "lastSuccess": "2027-01-01T07:41:35.961Z",
+      "lastAttempt": "2027-01-01T08:18:07.671Z",
+      "lastSuccess": "2027-01-01T08:18:07.671Z",
       "items": [
         {
           "category": "金融",
@@ -352,6 +352,17 @@
           "source": "东方财富 · 财闻",
           "kind": "报道",
           "sourceId": "eastmoney-us-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "美股",
+          "title": "两大利好！特斯拉，重大发布",
+          "summary": "当地时间2026年12月31日（周四），特斯拉正式发布第三代人形机器人Optimus Gen 3（V3）的首支官方演示…",
+          "url": "https://finance.eastmoney.com/a/202701013969844052.html",
+          "publishedAt": "2027-01-01T08:00:00.000Z",
+          "source": "东方财富 · 证券时报",
+          "kind": "报道",
+          "sourceId": "eastmoney-us-stock"
         }
       ]
     },
@@ -360,8 +371,8 @@
       "name": "东方财富 · A股",
       "url": "https://stock.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2027-01-01T07:41:35.961Z",
-      "lastSuccess": "2027-01-01T07:41:35.961Z",
+      "lastAttempt": "2027-01-01T08:18:07.671Z",
+      "lastSuccess": "2027-01-01T08:18:07.671Z",
       "items": [
         {
           "category": "金融",
@@ -535,7 +546,7 @@
       "name": "东方财富 · 中国期货",
       "url": "https://futures.eastmoney.com/",
       "status": "error",
-      "lastAttempt": "2027-01-01T07:41:35.961Z",
+      "lastAttempt": "2027-01-01T08:18:07.671Z",
       "lastSuccess": "2026-12-31T23:37:57.688Z",
       "items": [
         {
@@ -556,8 +567,8 @@
       "name": "东方财富 · 宏观财经",
       "url": "https://finance.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2027-01-01T07:41:35.961Z",
-      "lastSuccess": "2027-01-01T07:41:35.961Z",
+      "lastAttempt": "2027-01-01T08:18:07.671Z",
+      "lastSuccess": "2027-01-01T08:18:07.671Z",
       "items": [
         {
           "category": "金融",
@@ -578,6 +589,17 @@
           "url": "https://finance.eastmoney.com/a/202701013969808698.html",
           "publishedAt": "2027-01-01T00:41:00.000Z",
           "source": "东方财富 · 澎湃新闻",
+          "kind": "报道",
+          "sourceId": "eastmoney-macro"
+        },
+        {
+          "category": "金融",
+          "topic": "宏观财经",
+          "title": "中国机电产品进出口商会回应美方将《2026年网联汽车安全法案》签署成法：严重关切和坚决反对",
+          "summary": "1月1日，中国机电产品进出口商会发布关于美国《2026年网联汽车安全法案》签署成法的立场文件：12月30日，美方将《2…",
+          "url": "https://finance.eastmoney.com/a/202701013969843930.html",
+          "publishedAt": "2027-01-01T08:10:00.000Z",
+          "source": "东方财富 · 界面新闻",
           "kind": "报道",
           "sourceId": "eastmoney-macro"
         },
@@ -610,8 +632,8 @@
       "name": "新浪财经 · 美股",
       "url": "https://finance.sina.com.cn/stock/usstock/",
       "status": "ok",
-      "lastAttempt": "2027-01-01T07:41:35.961Z",
-      "lastSuccess": "2027-01-01T07:41:35.961Z",
+      "lastAttempt": "2027-01-01T08:18:07.671Z",
+      "lastSuccess": "2027-01-01T08:18:07.671Z",
       "items": [
         {
           "title": "罕见四连阴却逆势收红！标普500指数2026年全年收涨6.14% 创历史独特纪录",
@@ -678,28 +700,6 @@
           "topic": "美股",
           "sourceId": "us-stock",
           "kind": "报道"
-        },
-        {
-          "title": "10年期美债收益率年末飙升至5.2%创26年纪录，美股“四连跌”黯然收官2026",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakq0557094.shtml",
-          "summary": "在通胀幽灵重现与地缘政治阴云的双重夹击下，美国金融市场以剧烈的“股债双杀”为2026年画上了句号。 12月31日，基准…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2027-01-01T02:57:27.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "特斯拉首次公开展示第三代人形机器人Optimus实际运行画面",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawas0627275.shtml",
-          "summary": "美国当地时间12月31日（周四），特斯拉正式发布第三代人形机器人 Optimus Gen 3（V3）的首支官方演示视频…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2027-01-01T01:18:21.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
         }
       ]
     },
@@ -708,8 +708,8 @@
       "name": "新浪财经 · A股",
       "url": "https://finance.sina.com.cn/stock/",
       "status": "ok",
-      "lastAttempt": "2027-01-01T07:41:35.961Z",
-      "lastSuccess": "2027-01-01T07:41:35.961Z",
+      "lastAttempt": "2027-01-01T08:18:07.671Z",
+      "lastSuccess": "2027-01-01T08:18:07.671Z",
       "items": [
         {
           "title": "2026年，金银史诗级暴跌",
@@ -754,17 +754,6 @@
           "topic": "A股",
           "sourceId": "cn-stock",
           "kind": "报道"
-        },
-        {
-          "title": "2026年A股收官：40股翻倍，九州一轨成“涨幅王”，贵州茅台仍是唯一千元股",
-          "url": "https://finance.sina.com.cn/stock/relnews/cn/2027-01-01/doc-inkhchsi9924658.shtml",
-          "summary": "红星资本局1月1日消息，2026年A股收官，全年总成交额达561.82万亿元，历史首次突破500万亿元；日均成交2.3…",
-          "source": "新浪财经",
-          "publishedAt": "2027-01-01T05:09:00.000Z",
-          "category": "金融",
-          "topic": "A股",
-          "sourceId": "cn-stock",
-          "kind": "报道"
         }
       ]
     },
@@ -773,8 +762,8 @@
       "name": "新浪财经 · 期货订阅 1",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2027-01-01T07:41:35.961Z",
-      "lastSuccess": "2027-01-01T07:41:35.961Z",
+      "lastAttempt": "2027-01-01T08:18:07.671Z",
+      "lastSuccess": "2027-01-01T08:18:07.671Z",
       "items": []
     },
     {
@@ -782,8 +771,8 @@
       "name": "新浪财经 · 期货订阅 2",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2027-01-01T07:41:35.961Z",
-      "lastSuccess": "2027-01-01T07:41:35.961Z",
+      "lastAttempt": "2027-01-01T08:18:07.671Z",
+      "lastSuccess": "2027-01-01T08:18:07.671Z",
       "items": [
         {
           "title": "全球主要金融市场元旦假期休市安排一览",
@@ -803,8 +792,8 @@
       "name": "新浪财经 · 期货订阅 3",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2027-01-01T07:41:35.961Z",
-      "lastSuccess": "2027-01-01T07:41:35.961Z",
+      "lastAttempt": "2027-01-01T08:18:07.671Z",
+      "lastSuccess": "2027-01-01T08:18:07.671Z",
       "items": []
     },
     {
@@ -812,8 +801,8 @@
       "name": "中新网 · 国际",
       "url": "https://www.chinanews.com.cn/rss/world.xml",
       "status": "ok",
-      "lastAttempt": "2027-01-01T07:41:35.961Z",
-      "lastSuccess": "2027-01-01T07:41:35.961Z",
+      "lastAttempt": "2027-01-01T08:18:07.671Z",
+      "lastSuccess": "2027-01-01T08:18:07.671Z",
       "items": [
         {
           "title": "特朗普：正努力帮助滞留在古巴的美国公民离开",
@@ -882,9 +871,29 @@
       "name": "中新网 · 国内",
       "url": "https://www.chinanews.com.cn/rss/china.xml",
       "status": "ok",
-      "lastAttempt": "2027-01-01T07:41:35.961Z",
-      "lastSuccess": "2027-01-01T07:41:35.961Z",
+      "lastAttempt": "2027-01-01T08:18:07.671Z",
+      "lastSuccess": "2027-01-01T08:18:07.671Z",
       "items": [
+        {
+          "title": "海南算力券政策今起施行：买智能算力补20%",
+          "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758480.shtml",
+          "summary": "中新网海口1月1日电 (记者 王晓斌)1月1日，海南省算力券政策正式施行。根据《海南省算力券管理办法(试行)》，企业购…",
+          "publishedAt": "2027-01-01T07:59:39.000Z",
+          "category": "政治",
+          "topic": "中国",
+          "source": "中国新闻网",
+          "sourceId": "cn-politics"
+        },
+        {
+          "title": "香港、澳门特区行政长官：习近平主席新年贺词激励港澳更好融入和服务国家发展大局",
+          "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758468.shtml",
+          "summary": "中新社香港1月1日电 新年前夕，国家主席习近平在发表的二〇二七年新年贺词中表示，“祖国是港澳长期繁荣稳定的坚实依托”。…",
+          "publishedAt": "2027-01-01T07:46:09.000Z",
+          "category": "政治",
+          "topic": "中国",
+          "source": "中国新闻网",
+          "sourceId": "cn-politics"
+        },
         {
           "title": "退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》",
           "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758453.shtml",
@@ -964,36 +973,6 @@
           "topic": "中国",
           "source": "中国新闻网",
           "sourceId": "cn-politics"
-        },
-        {
-          "title": "习近平：让我们带着热爱和期许，一起奔赴2027",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758218.shtml",
-          "summary": "新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。他指出——",
-          "publishedAt": "2026-12-31T14:31:14.000Z",
-          "category": "政治",
-          "topic": "中国",
-          "source": "中国新闻网",
-          "sourceId": "cn-politics"
-        },
-        {
-          "title": "全国人大常委会举行宪法宣誓仪式",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758221.shtml",
-          "summary": "新华社北京12月31日电 十四届全国人大常委会31日下午在北京人民大会堂举行宪法宣誓仪式。全国人大常委会副委员长蔡达峰…",
-          "publishedAt": "2026-12-31T13:16:33.000Z",
-          "category": "政治",
-          "topic": "中国",
-          "source": "中国新闻网",
-          "sourceId": "cn-politics"
-        },
-        {
-          "title": "赵乐际主持十四届全国人大常委会第二十六次会议闭幕会并作讲话强调 贯彻党中央决策部署 立足人大职能职责抓好落实",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758220.shtml",
-          "summary": "12月31日下午，十四届全国人大常委会第二十六次会议在北京人民大会堂闭幕。赵乐际委员长主持闭幕会。新华社记者 张领 摄…",
-          "publishedAt": "2026-12-31T13:14:51.000Z",
-          "category": "政治",
-          "topic": "中国",
-          "source": "中国新闻网",
-          "sourceId": "cn-politics"
         }
       ]
     },
@@ -1002,7 +981,7 @@
       "name": "AI HOT",
       "url": "https://aihot.news/",
       "status": "error",
-      "lastAttempt": "2027-01-01T07:41:35.961Z",
+      "lastAttempt": "2027-01-01T08:18:07.671Z",
       "lastSuccess": "2026-11-29T16:57:00.598Z",
       "items": [
         {
@@ -1028,7 +1007,7 @@
       "summary": "12月31日，iVerify等机构的研究人员警告，黑客正加速开发串联两个iOS漏洞的工具包“d0wnp0ur”，用户即…",
       "url": "https://www.baidu.com/s?wd=3.5%E4%BA%BF%E5%8F%B0iPhone%E6%9C%89%E5%8D%B1%E9%99%A9%EF%BC%9F%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98%E8%AD%A6%E5%91%8A&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2027-01-01T07:41:35.961Z",
+      "publishedAt": "2027-01-01T08:18:07.671Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1041,7 +1020,7 @@
       "summary": "针对美方12月30日签署的《2026年网联汽车安全法案》，商务部新闻发言人1月1日表示，该法案禁止中国汽车进入美国市场…",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%AF%B9%E7%BE%8E%E6%B1%BD%E8%BD%A6%E6%B3%95%E6%A1%88+%E5%B0%86%E5%8F%8D%E5%88%B6&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2027-01-01T07:41:35.961Z",
+      "publishedAt": "2027-01-01T08:18:07.671Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1050,11 +1029,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "新年启新程 开篇先清朗",
-      "summary": "2026网络空间热闹的同时，部分虚假信息也伺机冒头。伪造车企召回短信骗局、P图编造骑手封号热搜、社保断缴清零……这些谣…",
-      "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B+%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "我们追逐时代 也创造时代",
+      "summary": "2026你还记得什么？文章回顾了推人迈入新时代的浪潮。其中包含算力与芯片较量、中俄美元首会晤、霍尔木兹海峡炸船及黎巴嫩…",
+      "url": "https://www.baidu.com/s?wd=%E6%88%91%E4%BB%AC%E8%BF%BD%E9%80%90%E6%97%B6%E4%BB%A3+%E4%B9%9F%E5%88%9B%E9%80%A0%E6%97%B6%E4%BB%A3&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2027-01-01T07:41:35.961Z",
+      "publishedAt": "2027-01-01T08:18:07.671Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1063,11 +1042,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "县委书记的爱好别让全县买单",
-      "summary": "2026年12月30日，四川省纪委监委通报青川县委原书记李方甫摊派费用等问题。其因个人爱好要求全县天天有篮球赛并向企业…",
-      "url": "https://www.baidu.com/s?wd=%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E7%9A%84%E7%88%B1%E5%A5%BD%E5%88%AB%E8%AE%A9%E5%85%A8%E5%8E%BF%E4%B9%B0%E5%8D%95&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "新年启新程 开篇先清朗",
+      "summary": "2026网络空间热闹的同时，部分虚假信息也伺机冒头。伪造车企召回短信骗局、P图编造骑手封号热搜、社保断缴清零……这些谣…",
+      "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B+%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2027-01-01T07:41:35.961Z",
+      "publishedAt": "2027-01-01T08:18:07.671Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1076,11 +1055,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "最遵守交通规则的小朋友出现了",
-      "summary": "近日，山东一名小朋友在路上遇到红灯时立即停下脚步，当时离路口还很远，父母看了哭笑不得；网友调侃“你说是红灯，但你没说这…",
-      "url": "https://www.baidu.com/s?wd=%E6%9C%80%E9%81%B5%E5%AE%88%E4%BA%A4%E9%80%9A%E8%A7%84%E5%88%99%E7%9A%84%E5%B0%8F%E6%9C%8B%E5%8F%8B%E5%87%BA%E7%8E%B0%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "县委书记的爱好别让全县买单",
+      "summary": "2026年12月30日，四川省纪委监委通报青川县委原书记李方甫摊派费用等问题。其因个人爱好要求全县天天有篮球赛并向企业…",
+      "url": "https://www.baidu.com/s?wd=%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E7%9A%84%E7%88%B1%E5%A5%BD%E5%88%AB%E8%AE%A9%E5%85%A8%E5%8E%BF%E4%B9%B0%E5%8D%95&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2027-01-01T07:41:35.961Z",
+      "publishedAt": "2027-01-01T08:18:07.671Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1089,11 +1068,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "129万抗癌针进医保 降价超100万",
-      "summary": "2027年1月1日，25岁重庆患者张女士在湖北同济医院完成CAR-T治疗前外周血采集，成为该疗法纳入医保的首位获益者。…",
-      "url": "https://www.baidu.com/s?wd=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E8%BF%9B%E5%8C%BB%E4%BF%9D+%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "最遵守交通规则的小朋友出现了",
+      "summary": "近日，山东一名小朋友在路上遇到红灯时立即停下脚步，当时离路口还很远，父母看了哭笑不得；网友调侃“你说是红灯，但你没说这…",
+      "url": "https://www.baidu.com/s?wd=%E6%9C%80%E9%81%B5%E5%AE%88%E4%BA%A4%E9%80%9A%E8%A7%84%E5%88%99%E7%9A%84%E5%B0%8F%E6%9C%8B%E5%8F%8B%E5%87%BA%E7%8E%B0%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2027-01-01T07:41:35.961Z",
+      "publishedAt": "2027-01-01T08:18:07.671Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1133,36 +1112,36 @@
       "number": 9
     },
     {
-      "title": "这场还得靠你，近3次英超对阵布莱顿，B费2球1助直接参与3球",
-      "url": "https://www.163.com/dy/article/LFIMT0I30549BAP0.html",
+      "title": "阿什利-科尔：想问杰拉德为何没去切尔西；希望成为顶级主帅",
+      "url": "https://www.163.com/dy/article/LFIO0TQ30549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2027-01-01T07:30:32.000Z",
+      "publishedAt": "2027-01-01T07:50:09.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "北京时间1月2日20:30，2026-27赛季英超第19轮，曼联将客场挑战布莱顿。曼联队长B费近3次英超面对海鸥贡献2…",
+      "summary": "近日，英格兰足坛名宿阿什利-科尔接受了Stadium Astro的专访。在本次专访的第二部分，他谈到了自己最看重的评价…",
       "number": 10
     },
     {
-      "title": "视阿扎尔为偶像，切尔西18岁外租小将卡武马-麦奎因崛起",
-      "url": "https://www.163.com/dy/article/LFIM8B440549BAP0.html",
+      "title": "碾压局，10胜2平+8次零封，阿森纳英超12次对阵伊镇保持不败",
+      "url": "https://www.163.com/dy/article/LFIO0U0C0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2027-01-01T07:19:15.000Z",
+      "publishedAt": "2027-01-01T07:50:09.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "据GOAL报道，北京时间2026年10月15日，朴茨茅斯在主场3-2击败谢菲尔德联。尽管面对下半场全员少打一人的对手一…",
+      "summary": "北京时间1月2日23:00，2026-27赛季英超第19轮，卫冕冠军阿森纳坐镇酋长球场迎战伊普斯维奇。翻看两队英超交锋…",
       "number": 11
     },
     {
-      "title": "胜率仅33%，曼联近9次对阵布莱顿3胜6负",
-      "url": "https://www.163.com/dy/article/LFIM8BG80549BAP0.html",
+      "title": "人物志：狼队后卫特里皮尔，免签英冠后成曼联备选",
+      "url": "https://www.163.com/dy/article/LFINCUO70549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2027-01-01T07:19:15.000Z",
+      "publishedAt": "2027-01-01T07:39:14.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "北京时间1月2日20:30，2026-27赛季英超第19轮，布莱顿坐镇主场迎战曼联，波切蒂诺的球队能否全身而退备受关注。",
+      "summary": "北京时间1月1日20点30分，英冠第25轮，米尔沃尔迎战狼队。",
       "number": 12
     },
     {
@@ -1232,36 +1211,36 @@
       "number": 18
     },
     {
-      "title": "2027欧洲冬窗时间一览，意甲已开五大联赛2月1日关窗",
-      "url": "https://www.163.com/dy/article/LFIEV78C0549BAP0.html",
+      "title": "达米安：一度想过退役；国米仍是意甲夺冠最大热门",
+      "url": "https://www.163.com/dy/article/LFIOL1O70549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2027-01-01T05:11:56.000Z",
+      "publishedAt": "2027-01-01T08:01:08.000Z",
       "category": "体育",
       "topic": "意甲",
       "sourceId": "sports",
-      "summary": "据巴西媒体《环球体育》报道，2027年1月冬季转会窗将于1月1日至1月4日期间在欧洲各主要联赛陆续开启，其中英格兰、德…",
+      "summary": "此前一度无球可踢甚至考虑退役的37岁意大利后卫达米安，如今在博洛尼亚迎来了职业生涯的又一春。在此之前，他曾效力于曼联，…",
       "number": 19
     },
     {
-      "title": "佛罗伦萨16轮积12分排倒数第四，德拉古辛评分全意甲最低",
-      "url": "https://www.163.com/dy/article/LFIBT40C0549BAP0.html",
+      "title": "意媒记者：那不勒斯引援若只租马斯坦托诺半年没有意义",
+      "url": "https://www.163.com/dy/article/LFIOL1LK0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2027-01-01T04:18:21.000Z",
+      "publishedAt": "2027-01-01T08:01:08.000Z",
       "category": "体育",
       "topic": "意甲",
       "sourceId": "sports",
-      "summary": "据罗马尼亚媒体Fanatik援引意大利媒体TMW的报道，本赛季至今，24岁的德拉古辛在佛罗伦萨一直是绝对主力，踢满了意…",
+      "summary": "据意大利媒体TuttoNapoli报道，记者保罗-德尔杰尼奥在电台节目中谈到了马斯坦托诺的潜在加盟、安德烈-路易斯的特…",
       "number": 20
     },
     {
-      "title": "恩昆库半程已打进9球，超过上赛季在AC米兰全年进球数",
-      "url": "https://www.163.com/dy/article/LFHSQJ9C0549BAP0.html",
+      "title": "从跌入谷底到领跑意甲，加图索的2026经历大起大落",
+      "url": "https://www.163.com/dy/article/LFIO0TON0549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-31T23:54:50.000Z",
+      "publishedAt": "2027-01-01T07:50:09.000Z",
       "category": "体育",
       "topic": "意甲",
       "sourceId": "sports",
-      "summary": "据意大利媒体米兰新闻网报道，几乎所有离开AC米兰的前锋都能在其他球队重新找回进球感觉。菲尔克鲁格在云达不莱梅15场比赛…",
+      "summary": "“我向意大利道歉，我没能做到。”2026年3月31日，加图索彻底跌入谷底。在泽尼察，他没能带领意大利队跨越最后一道障碍…",
       "number": 21
     },
     {
@@ -1276,6 +1255,28 @@
       "number": 22
     },
     {
+      "title": "首站郑钦文硬刚“双巴”，联合杯今开打，德约老爸又为儿子吹牛",
+      "url": "https://www.163.com/dy/article/LFINEAB505298CTE.html",
+      "source": "网球之家 · 网易体育",
+      "publishedAt": "2027-01-01T07:40:04.000Z",
+      "category": "体育",
+      "topic": "网球",
+      "sourceId": "sports",
+      "summary": "每天三分钟，知晓天下网球事。球迷朋友大家好，今天是2027年1月1日星期五，祝各位球友元旦快乐！在新的一年里平安健康、…",
+      "number": 23
+    },
+    {
+      "title": "张帅光速下班晋级布里斯班资格赛次轮，郑钦文签表网友称又要翻山",
+      "url": "https://www.163.com/dy/article/LFIND6NQ05298CTE.html",
+      "source": "网球之家 · 网易体育",
+      "publishedAt": "2027-01-01T07:39:28.000Z",
+      "category": "体育",
+      "topic": "网球",
+      "sourceId": "sports",
+      "summary": "新赛季今天正式拉开大幕，首站WTA巡回赛布里斯班资格赛也正式开打，在女单焦点大战中，迎来个人职业生涯第25个赛季的中国…",
+      "number": 24
+    },
+    {
       "title": "WTA布里斯班签表：郑钦文首轮轮空，若晋级8强可能连战萨巴莱巴",
       "url": "https://www.163.com/dy/article/LFIBFUBH0549BAP0.html",
       "source": "懂球帝 · 网易体育",
@@ -1284,29 +1285,19 @@
       "topic": "网球",
       "sourceId": "sports",
       "summary": "北京时间1月1日，WTA500布里斯班站签表公布，郑钦文以11号种子出战，她首轮轮空，如果晋级1/4决赛或以后，可能要…",
-      "number": 23
-    },
-    {
-      "title": "赛前找德约练球，阿尔卡拉斯状态逆袭，还透露膝盖最新情况",
-      "url": "https://www.163.com/dy/article/LFI6P76B05298CTE.html",
-      "source": "网球之家 · 网易体育",
-      "publishedAt": "2027-01-01T02:48:58.000Z",
-      "category": "体育",
-      "topic": "网球",
-      "sourceId": "sports",
-      "summary": "阿尔卡拉斯输给了穆塞蒂，尽管他与对手的交手战绩为 7 胜 1 负；但面对兹维列夫，他只用 49 分钟便轻松取胜，而此前…",
-      "number": 24
-    },
-    {
-      "title": "德约父亲受访暗示德约会搬回塞尔维亚",
-      "url": "https://www.163.com/dy/article/LFI6O8CB05298CTE.html",
-      "source": "网球之家 · 网易体育",
-      "publishedAt": "2027-01-01T02:48:24.000Z",
-      "category": "体育",
-      "topic": "网球",
-      "sourceId": "sports",
-      "summary": "在N1电视台新年特别节目《KIDA Show》中，德约科维奇的父亲斯尔詹·德约科维奇敞开心扉，一番发言牵动网坛视线：他…",
       "number": 25
+    },
+    {
+      "category": "金融",
+      "topic": "美股",
+      "title": "两大利好！特斯拉，重大发布",
+      "summary": "当地时间2026年12月31日（周四），特斯拉正式发布第三代人形机器人Optimus Gen 3（V3）的首支官方演示…",
+      "url": "https://finance.eastmoney.com/a/202701013969844052.html",
+      "publishedAt": "2027-01-01T08:00:00.000Z",
+      "source": "东方财富 · 证券时报",
+      "kind": "报道",
+      "sourceId": "eastmoney-us-stock",
+      "number": 26
     },
     {
       "title": "罕见四连阴却逆势收红！标普500指数2026年全年收涨6.14% 创历史独特纪录",
@@ -1318,7 +1309,7 @@
       "topic": "美股",
       "sourceId": "us-stock",
       "kind": "报道",
-      "number": 26
+      "number": 27
     },
     {
       "title": "亚马逊卫星互联网商业化遇阻，新年首次发射仍需借助竞争对手SpaceX",
@@ -1330,7 +1321,7 @@
       "topic": "美股",
       "sourceId": "us-stock",
       "kind": "报道",
-      "number": 27
+      "number": 28
     },
     {
       "title": "从领涨美股到拖累大盘，2026年科技七巨头集体失色",
@@ -1342,7 +1333,7 @@
       "topic": "美股",
       "sourceId": "us-stock",
       "kind": "报道",
-      "number": 28
+      "number": 29
     },
     {
       "title": "美股连续第四年上涨，标普500却遭遇85年来罕见的年末连跌",
@@ -1350,18 +1341,6 @@
       "summary": "当地时间12月31日，美股三大股指在2026年最后一个交易日集体收跌。国际油价大幅上涨、美国国债收益率飙升，以及市场对…",
       "source": "环球市场播报 · 新浪财经",
       "publishedAt": "2027-01-01T06:39:31.000Z",
-      "category": "金融",
-      "topic": "美股",
-      "sourceId": "us-stock",
-      "kind": "报道",
-      "number": 29
-    },
-    {
-      "title": "谷歌、Anthropic接连遭遇网络攻击，网络安全股成为美股年末焦点",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5445624.shtml",
-      "summary": "随着人工智能行业的网络安全问题日益突出，网络安全概念股在2026年最后几个交易日受到资金追捧。谷歌和Anthropic…",
-      "source": "环球市场播报 · 新浪财经",
-      "publishedAt": "2027-01-01T06:02:03.000Z",
       "category": "金融",
       "topic": "美股",
       "sourceId": "us-stock",
@@ -1491,6 +1470,18 @@
     {
       "category": "金融",
       "topic": "宏观财经",
+      "title": "中国机电产品进出口商会回应美方将《2026年网联汽车安全法案》签署成法：严重关切和坚决反对",
+      "summary": "1月1日，中国机电产品进出口商会发布关于美国《2026年网联汽车安全法案》签署成法的立场文件：12月30日，美方将《2…",
+      "url": "https://finance.eastmoney.com/a/202701013969843930.html",
+      "publishedAt": "2027-01-01T08:10:00.000Z",
+      "source": "东方财富 · 界面新闻",
+      "kind": "报道",
+      "sourceId": "eastmoney-macro",
+      "number": 41
+    },
+    {
+      "category": "金融",
+      "topic": "宏观财经",
       "title": "连续两年升值后 人民币对美元汇率2027如何走",
       "summary": "在贸易顺差、企业结汇的支撑下，2026年全年，人民币对美元即期汇率升值超4.5%，人民币对美元中间价升幅达到4.69%…",
       "url": "https://finance.eastmoney.com/a/202701013969808698.html",
@@ -1498,7 +1489,7 @@
       "source": "东方财富 · 澎湃新闻",
       "kind": "报道",
       "sourceId": "eastmoney-macro",
-      "number": 41
+      "number": 42
     },
     {
       "category": "金融",
@@ -1510,7 +1501,7 @@
       "source": "东方财富 · 财联社",
       "kind": "报道",
       "sourceId": "eastmoney-macro",
-      "number": 42
+      "number": 43
     },
     {
       "category": "金融",
@@ -1522,7 +1513,7 @@
       "source": "东方财富 · 券商中国",
       "kind": "报道",
       "sourceId": "eastmoney-macro",
-      "number": 43
+      "number": 44
     },
     {
       "category": "金融",
@@ -1534,7 +1525,7 @@
       "source": "东方财富 · 券商中国",
       "kind": "报道",
       "sourceId": "eastmoney-macro",
-      "number": 44
+      "number": 45
     },
     {
       "title": "特朗普：正努力帮助滞留在古巴的美国公民离开",
@@ -1545,7 +1536,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 45
+      "number": 46
     },
     {
       "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表",
@@ -1556,7 +1547,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 46
+      "number": 47
     },
     {
       "title": "特朗普宣布：任命李·泽尔丁为美国常驻联合国代理代表",
@@ -1567,7 +1558,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 47
+      "number": 48
     },
     {
       "title": "美国30年期贷款利率升至7.25% 创6周来最高值",
@@ -1578,7 +1569,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 48
+      "number": 49
     },
     {
       "title": "打着安全旗号筑技术壁垒 美国AI巨头霸权行径遭遇开源浪潮抵制",
@@ -1589,7 +1580,7 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 49
+      "number": 50
     },
     {
       "title": "捐赠侵华日军罪行相册的美国小伙埃文·凯尔：感谢习近平主席的新年祝福",
@@ -1600,7 +1591,29 @@
       "topic": "美国",
       "source": "中国新闻网",
       "sourceId": "us-politics",
-      "number": 50
+      "number": 51
+    },
+    {
+      "title": "海南算力券政策今起施行：买智能算力补20%",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758480.shtml",
+      "summary": "中新网海口1月1日电 (记者 王晓斌)1月1日，海南省算力券政策正式施行。根据《海南省算力券管理办法(试行)》，企业购…",
+      "publishedAt": "2027-01-01T07:59:39.000Z",
+      "category": "政治",
+      "topic": "中国",
+      "source": "中国新闻网",
+      "sourceId": "cn-politics",
+      "number": 52
+    },
+    {
+      "title": "香港、澳门特区行政长官：习近平主席新年贺词激励港澳更好融入和服务国家发展大局",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758468.shtml",
+      "summary": "中新社香港1月1日电 新年前夕，国家主席习近平在发表的二〇二七年新年贺词中表示，“祖国是港澳长期繁荣稳定的坚实依托”。…",
+      "publishedAt": "2027-01-01T07:46:09.000Z",
+      "category": "政治",
+      "topic": "中国",
+      "source": "中国新闻网",
+      "sourceId": "cn-politics",
+      "number": 53
     },
     {
       "title": "退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》",
@@ -1611,7 +1624,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 51
+      "number": 54
     },
     {
       "title": "（近观中国）从一盏灯到人间烟火，习近平新年贺词里的“好日子”",
@@ -1622,7 +1635,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 52
+      "number": 55
     },
     {
       "title": "美《2026年网联汽车安全法案》成法 中方将适时公布反制措施",
@@ -1633,7 +1646,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 53
+      "number": 56
     },
     {
       "title": "海外侨胞热议习近平新年贺词：感受发展脉动 读出深切牵挂",
@@ -1644,29 +1657,7 @@
       "topic": "中国",
       "source": "中国新闻网",
       "sourceId": "cn-politics",
-      "number": 54
-    },
-    {
-      "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
-      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758366.shtml",
-      "summary": "新华社北京1月1日电 1月1日，国家主席习近平向瑞士新任联邦主席卡西斯致贺电，祝贺他就任瑞士联邦主席。",
-      "publishedAt": "2027-01-01T03:25:08.000Z",
-      "category": "政治",
-      "topic": "中国",
-      "source": "中国新闻网",
-      "sourceId": "cn-politics",
-      "number": 55
-    },
-    {
-      "title": "习言道｜习近平新年贺词中，这一词从未缺席",
-      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758311.shtml",
-      "summary": "中新网1月1日电 题：习近平新年贺词中，这一词从未缺席",
-      "publishedAt": "2027-01-01T01:14:46.000Z",
-      "category": "政治",
-      "topic": "中国",
-      "source": "中国新闻网",
-      "sourceId": "cn-politics",
-      "number": 56
+      "number": 57
     }
   ]
 }
