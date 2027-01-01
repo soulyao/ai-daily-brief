@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2027-01-01T06:57:23.777Z",
+  "collectedAt": "2027-01-01T07:41:35.961Z",
   "topics": {
     "时事": [
       "百度热搜"
@@ -38,21 +38,9 @@
       "name": "百度热搜 · 时事",
       "url": "https://top.baidu.com/board?tab=realtime",
       "status": "ok",
-      "lastAttempt": "2027-01-01T06:57:23.777Z",
-      "lastSuccess": "2027-01-01T06:57:23.777Z",
+      "lastAttempt": "2027-01-01T07:41:35.961Z",
+      "lastSuccess": "2027-01-01T07:41:35.961Z",
       "items": [
-        {
-          "category": "时事",
-          "topic": "百度热搜",
-          "title": "129万抗癌针进医保 降价超100万",
-          "summary": "2027年1月1日，25岁重庆患者张女士在湖北同济医院完成CAR-T治疗前外周血采集，成为该疗法纳入医保的首位获益者。…",
-          "url": "https://www.baidu.com/s?wd=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E8%BF%9B%E5%8C%BB%E4%BF%9D+%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87&sa=fyb_news&rsv_dl=fyb_news",
-          "source": "百度热搜",
-          "publishedAt": "2027-01-01T06:57:23.777Z",
-          "timeLabel": "热搜采集",
-          "linkLabel": "查看相关新闻",
-          "sourceId": "baidu"
-        },
         {
           "category": "时事",
           "topic": "百度热搜",
@@ -60,7 +48,7 @@
           "summary": "12月31日，iVerify等机构的研究人员警告，黑客正加速开发串联两个iOS漏洞的工具包“d0wnp0ur”，用户即…",
           "url": "https://www.baidu.com/s?wd=3.5%E4%BA%BF%E5%8F%B0iPhone%E6%9C%89%E5%8D%B1%E9%99%A9%EF%BC%9F%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98%E8%AD%A6%E5%91%8A&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2027-01-01T06:57:23.777Z",
+          "publishedAt": "2027-01-01T07:41:35.961Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -72,7 +60,7 @@
           "summary": "针对美方12月30日签署的《2026年网联汽车安全法案》，商务部新闻发言人1月1日表示，该法案禁止中国汽车进入美国市场…",
           "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%AF%B9%E7%BE%8E%E6%B1%BD%E8%BD%A6%E6%B3%95%E6%A1%88+%E5%B0%86%E5%8F%8D%E5%88%B6&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2027-01-01T06:57:23.777Z",
+          "publishedAt": "2027-01-01T07:41:35.961Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -84,7 +72,7 @@
           "summary": "2026网络空间热闹的同时，部分虚假信息也伺机冒头。伪造车企召回短信骗局、P图编造骑手封号热搜、社保断缴清零……这些谣…",
           "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B+%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2027-01-01T06:57:23.777Z",
+          "publishedAt": "2027-01-01T07:41:35.961Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -96,7 +84,7 @@
           "summary": "2026年12月30日，四川省纪委监委通报青川县委原书记李方甫摊派费用等问题。其因个人爱好要求全县天天有篮球赛并向企业…",
           "url": "https://www.baidu.com/s?wd=%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E7%9A%84%E7%88%B1%E5%A5%BD%E5%88%AB%E8%AE%A9%E5%85%A8%E5%8E%BF%E4%B9%B0%E5%8D%95&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2027-01-01T06:57:23.777Z",
+          "publishedAt": "2027-01-01T07:41:35.961Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -108,7 +96,19 @@
           "summary": "近日，山东一名小朋友在路上遇到红灯时立即停下脚步，当时离路口还很远，父母看了哭笑不得；网友调侃“你说是红灯，但你没说这…",
           "url": "https://www.baidu.com/s?wd=%E6%9C%80%E9%81%B5%E5%AE%88%E4%BA%A4%E9%80%9A%E8%A7%84%E5%88%99%E7%9A%84%E5%B0%8F%E6%9C%8B%E5%8F%8B%E5%87%BA%E7%8E%B0%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
           "source": "百度热搜",
-          "publishedAt": "2027-01-01T06:57:23.777Z",
+          "publishedAt": "2027-01-01T07:41:35.961Z",
+          "timeLabel": "热搜采集",
+          "linkLabel": "查看相关新闻",
+          "sourceId": "baidu"
+        },
+        {
+          "category": "时事",
+          "topic": "百度热搜",
+          "title": "129万抗癌针进医保 降价超100万",
+          "summary": "2027年1月1日，25岁重庆患者张女士在湖北同济医院完成CAR-T治疗前外周血采集，成为该疗法纳入医保的首位获益者。…",
+          "url": "https://www.baidu.com/s?wd=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E8%BF%9B%E5%8C%BB%E4%BF%9D+%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87&sa=fyb_news&rsv_dl=fyb_news",
+          "source": "百度热搜",
+          "publishedAt": "2027-01-01T07:41:35.961Z",
           "timeLabel": "热搜采集",
           "linkLabel": "查看相关新闻",
           "sourceId": "baidu"
@@ -120,9 +120,31 @@
       "name": "网易体育（署名媒体）",
       "url": "https://sports.163.com/",
       "status": "ok",
-      "lastAttempt": "2027-01-01T06:57:23.777Z",
-      "lastSuccess": "2027-01-01T06:57:23.777Z",
+      "lastAttempt": "2027-01-01T07:41:35.961Z",
+      "lastSuccess": "2027-01-01T07:41:35.961Z",
       "items": [
+        {
+          "title": "卡森-库珀：为里夫斯和东契奇提供掩护能让比赛变得简单",
+          "url": "https://www.163.com/dy/article/LFIMT0UF0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2027-01-01T07:30:32.000Z",
+          "category": "体育",
+          "topic": "NBA",
+          "sourceId": "sports",
+          "summary": "北京时间1月1日，在湖人116-111击败鹈鹕的赛后，迎来NBA生涯首次首发的湖人中锋卡森-库珀接受了媒体采访，此役他…",
+          "number": 1
+        },
+        {
+          "title": "东契奇：每个人都会犯错，我打到第九年了也在犯错",
+          "url": "https://www.163.com/dy/article/LFIM8B0U0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2027-01-01T07:19:14.000Z",
+          "category": "体育",
+          "topic": "NBA",
+          "sourceId": "sports",
+          "summary": "在球队116-111击败鹈鹕、战绩来到26胜8负的赛后，湖人球星卢卡-东契奇出席新闻发布会并接受了媒体采访。",
+          "number": 2
+        },
         {
           "title": "东契奇生涯第105次单场至少30+5+10，有统计以来NBA历史第一",
           "url": "https://www.163.com/dy/article/LFIHCEDT0549BAP0.html",
@@ -132,62 +154,51 @@
           "topic": "NBA",
           "sourceId": "sports",
           "summary": "在洛杉矶湖人美国当地时间2026年的最后一场比赛中，他们客场116-111击败新奥尔良鹈鹕，此战东契奇砍下36分8篮板…",
-          "number": 1
-        },
-        {
-          "title": "布克37+6+9唐斯24+20 太阳胜尼克斯",
-          "url": "https://www.163.com/dy/article/LFIGBB5C0514R9KQ.html",
-          "source": "北青网-北京青年报 · 网易体育",
-          "publishedAt": "2027-01-01T05:36:01.000Z",
-          "category": "体育",
-          "topic": "NBA",
-          "sourceId": "sports",
-          "summary": "北京时间1月1日，NBA常规赛，太阳121-102尼克斯。",
-          "number": 2
-        },
-        {
-          "title": "东契奇36+8+11里夫斯33+7 湖人胜鹈鹕",
-          "url": "https://www.163.com/dy/article/LFIGBBBT0514R9KQ.html",
-          "source": "北青网-北京青年报 · 网易体育",
-          "publishedAt": "2027-01-01T05:36:02.000Z",
-          "category": "体育",
-          "topic": "NBA",
-          "sourceId": "sports",
-          "summary": "北京时间1月1日，NBA常规赛，湖人116-111鹈鹕。",
           "number": 3
         },
         {
-          "title": "马奎尔：我从没把8000万转会费放在心上，加盟曼联是梦想",
-          "url": "https://www.163.com/dy/article/LFIIJHLR0549BAP0.html",
+          "title": "这场还得靠你，近3次英超对阵布莱顿，B费2球1助直接参与3球",
+          "url": "https://www.163.com/dy/article/LFIMT0I30549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2027-01-01T06:15:27.000Z",
+          "publishedAt": "2027-01-01T07:30:32.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "曼联后卫马奎尔在接受天空体育纪录片《Transfer 360》采访时，回顾了2019年以8000万英镑创当时后卫世界纪…",
+          "summary": "北京时间1月2日20:30，2026-27赛季英超第19轮，曼联将客场挑战布莱顿。曼联队长B费近3次英超面对海鸥贡献2…",
           "number": 4
         },
         {
-          "title": "告别曼联谢幕战戴帽，皇马新援JJ-加布里埃尔球探报告",
-          "url": "https://www.163.com/dy/article/LFIFHV7P0549BAP0.html",
+          "title": "视阿扎尔为偶像，切尔西18岁外租小将卡武马-麦奎因崛起",
+          "url": "https://www.163.com/dy/article/LFIM8B440549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2027-01-01T05:22:10.000Z",
+          "publishedAt": "2027-01-01T07:19:15.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "ⓘ 该来源置信度较低，请注意甄别。",
+          "summary": "据GOAL报道，北京时间2026年10月15日，朴茨茅斯在主场3-2击败谢菲尔德联。尽管面对下半场全员少打一人的对手一…",
           "number": 5
         },
         {
-          "title": "哈兰德：我送给贝克汉姆曼城球衣，但他不太喜欢",
-          "url": "https://www.163.com/dy/article/LFIBT4C10549BAP0.html",
+          "title": "胜率仅33%，曼联近9次对阵布莱顿3胜6负",
+          "url": "https://www.163.com/dy/article/LFIM8BG80549BAP0.html",
           "source": "懂球帝 · 网易体育",
-          "publishedAt": "2027-01-01T04:18:21.000Z",
+          "publishedAt": "2027-01-01T07:19:15.000Z",
           "category": "体育",
           "topic": "英超",
           "sourceId": "sports",
-          "summary": "据韩国媒体《进球网》报道，曼城前锋哈兰德近日在个人YouTube频道谈到了自己与曼联名宿贝克汉姆会面时的一段趣事。",
+          "summary": "北京时间1月2日20:30，2026-27赛季英超第19轮，布莱顿坐镇主场迎战曼联，波切蒂诺的球队能否全身而退备受关注。",
           "number": 6
+        },
+        {
+          "title": "意媒：尤文巴黎巴萨争夺克瓦拉茨赫利亚弟弟，巴黎占优",
+          "url": "https://www.163.com/dy/article/LFIM8BSM0549BAP0.html",
+          "source": "懂球帝 · 网易体育",
+          "publishedAt": "2027-01-01T07:19:15.000Z",
+          "category": "体育",
+          "topic": "西甲",
+          "sourceId": "sports",
+          "summary": "据意大利媒体TuttoJuve报道，继伊尔迪兹之后，尤文图斯和巴黎圣日耳曼可能在转会市场上再度展开竞争。这一次，两家俱…",
+          "number": 7
         },
         {
           "title": "10岁匈牙利小将闪耀皇马梯队，首季14球领跑射手榜",
@@ -198,7 +209,7 @@
           "topic": "西甲",
           "sourceId": "sports",
           "summary": "据匈牙利媒体《Blikk》报道，10岁的匈牙利小将西拉吉-本德古兹目前在皇家马德里青训营司职前锋。效力皇马的首个赛季，…",
-          "number": 7
+          "number": 8
         },
         {
           "title": "早知道｜皇马小将恩德里克重伤手术",
@@ -209,17 +220,6 @@
           "topic": "西甲",
           "sourceId": "sports",
           "summary": "2027年1月1日凌晨，皇家马德里官方宣布，医疗部门对球员恩德里克进行检查后，诊断其为左脚第一跖骨基底部骨折。恩德里克…",
-          "number": 8
-        },
-        {
-          "title": "皇马外租小将皮塔奇正式亮相桑坦德竞技，将身披27号球衣",
-          "url": "https://www.163.com/dy/article/LFHOHO3T0549BAP0.html",
-          "source": "懂球帝 · 网易体育",
-          "publishedAt": "2026-12-31T22:40:06.000Z",
-          "category": "体育",
-          "topic": "西甲",
-          "sourceId": "sports",
-          "summary": "据西班牙塞尔电台及《阿斯报》报道，19岁的皇家马德里中场皮塔奇在当地时间2026年12月30日正式亮相桑坦德竞技。在主…",
           "number": 9
         },
         {
@@ -339,8 +339,8 @@
       "name": "东方财富 · 美股",
       "url": "https://stock.eastmoney.com/america.html",
       "status": "ok",
-      "lastAttempt": "2027-01-01T06:57:23.777Z",
-      "lastSuccess": "2027-01-01T06:57:23.777Z",
+      "lastAttempt": "2027-01-01T07:41:35.961Z",
+      "lastSuccess": "2027-01-01T07:41:35.961Z",
       "items": [
         {
           "category": "金融",
@@ -360,8 +360,8 @@
       "name": "东方财富 · A股",
       "url": "https://stock.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2027-01-01T06:57:23.777Z",
-      "lastSuccess": "2027-01-01T06:57:23.777Z",
+      "lastAttempt": "2027-01-01T07:41:35.961Z",
+      "lastSuccess": "2027-01-01T07:41:35.961Z",
       "items": [
         {
           "category": "金融",
@@ -404,28 +404,6 @@
           "url": "https://finance.eastmoney.com/a/202701013969813622.html",
           "publishedAt": "2027-01-01T01:32:00.000Z",
           "source": "东方财富 · 21世纪经济报道",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "存储芯片价格持续刹车！NAND闪存两个月内暴跌21%",
-          "summary": "1月1日，财闻援引首尔经济报消息，受人工智能热潮推动而持续攀升的存储芯片价格已踩下刹车。通用DRAM（DDR4）的固定…",
-          "url": "https://finance.eastmoney.com/a/202701013969814616.html",
-          "publishedAt": "2027-01-01T01:56:00.000Z",
-          "source": "东方财富 · 财闻",
-          "kind": "报道",
-          "sourceId": "eastmoney-cn-stock"
-        },
-        {
-          "category": "金融",
-          "topic": "A股",
-          "title": "榜单出炉！96.93% 杨宗昌一人包揽冠亚军 五年期业绩冠军也是他",
-          "summary": "2026年A股行情正式收官，基金业绩年度榜单也随之出炉。",
-          "url": "https://finance.eastmoney.com/a/202701013969810971.html",
-          "publishedAt": "2027-01-01T01:08:00.000Z",
-          "source": "东方财富 · 中国基金报",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
         },
@@ -527,6 +505,28 @@
           "source": "东方财富 · 上海证券报·中国证券网",
           "kind": "报道",
           "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "开市第五年，北交所改革进一步转向“强功能”",
+          "summary": "2026年，是北京证券交易所开市后的第五年。",
+          "url": "https://finance.eastmoney.com/a/202701013969827113.html",
+          "publishedAt": "2027-01-01T04:01:00.000Z",
+          "source": "东方财富 · 21世纪经济报道",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
+        },
+        {
+          "category": "金融",
+          "topic": "A股",
+          "title": "辰卓科技冲击创业板，拟募资约17.84亿元，三年营收复合增长68.67%，客户集中度超90%",
+          "summary": "深交所官网信息显示，2026年12月30日，深圳市辰卓科技股份有限公司（以下简称“辰卓科技”）创业板IPO获受理。",
+          "url": "https://finance.eastmoney.com/a/202701013969836543.html",
+          "publishedAt": "2027-01-01T03:42:00.000Z",
+          "source": "东方财富 · 深圳商报·读创",
+          "kind": "报道",
+          "sourceId": "eastmoney-cn-stock"
         }
       ]
     },
@@ -535,7 +535,7 @@
       "name": "东方财富 · 中国期货",
       "url": "https://futures.eastmoney.com/",
       "status": "error",
-      "lastAttempt": "2027-01-01T06:57:23.777Z",
+      "lastAttempt": "2027-01-01T07:41:35.961Z",
       "lastSuccess": "2026-12-31T23:37:57.688Z",
       "items": [
         {
@@ -556,8 +556,8 @@
       "name": "东方财富 · 宏观财经",
       "url": "https://finance.eastmoney.com/",
       "status": "ok",
-      "lastAttempt": "2027-01-01T06:57:23.777Z",
-      "lastSuccess": "2027-01-01T06:57:23.777Z",
+      "lastAttempt": "2027-01-01T07:41:35.961Z",
+      "lastSuccess": "2027-01-01T07:41:35.961Z",
       "items": [
         {
           "category": "金融",
@@ -610,9 +610,31 @@
       "name": "新浪财经 · 美股",
       "url": "https://finance.sina.com.cn/stock/usstock/",
       "status": "ok",
-      "lastAttempt": "2027-01-01T06:57:23.777Z",
-      "lastSuccess": "2027-01-01T06:57:23.777Z",
+      "lastAttempt": "2027-01-01T07:41:35.961Z",
+      "lastSuccess": "2027-01-01T07:41:35.961Z",
       "items": [
+        {
+          "title": "罕见四连阴却逆势收红！标普500指数2026年全年收涨6.14% 创历史独特纪录",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5487732.shtml",
+          "summary": "尽管美国股市在2026年最后四个月陷入了持续的回调低迷，且在年末最后一个交易日全线收跌，但凭借前三季度的强劲积累，标普…",
+          "source": "环球市场播报 · 新浪财经",
+          "publishedAt": "2027-01-01T07:12:07.000Z",
+          "category": "金融",
+          "topic": "美股",
+          "sourceId": "us-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "亚马逊卫星互联网商业化遇阻，新年首次发射仍需借助竞争对手SpaceX",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyk0425743.shtml",
+          "summary": "亚马逊曾计划于2026年推出与马斯克旗下星链（Starlink）竞争的卫星互联网服务Amazon Leo，但随着202…",
+          "source": "环球市场播报 · 新浪财经",
+          "publishedAt": "2027-01-01T06:58:24.000Z",
+          "category": "金融",
+          "topic": "美股",
+          "sourceId": "us-stock",
+          "kind": "报道"
+        },
         {
           "title": "从领涨美股到拖累大盘，2026年科技七巨头集体失色",
           "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnye4217894.shtml",
@@ -678,39 +700,6 @@
           "topic": "美股",
           "sourceId": "us-stock",
           "kind": "报道"
-        },
-        {
-          "title": "特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4401908.shtml",
-          "summary": "特斯拉周四在X上发布了一段时长2分39秒的视频，展示了第三代“擎天柱”机器人踢足球、双机协同搬运沙发、分拣商品、拧螺栓…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2027-01-01T00:45:06.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "2026年美股收官，存储芯片巨头全年涨超138%",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawak8555853.shtml",
-          "summary": "【隔夜要闻】美股以四连跌结束2026年交易 油价大涨 特朗普称尚未决定是否打击伊朗 美国30年期贷款利率升至7.25%…",
-          "source": "中国证券报-中证网 · 新浪财经",
-          "publishedAt": "2027-01-01T00:39:14.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
-        },
-        {
-          "title": "特斯拉2026年股价下跌逾13%，为上市以来第二差一年",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4387733.shtml",
-          "summary": "特斯拉股价2026年累计下跌逾13%，这是该公司自2010年上市以来表现第二差的一年，仅次于2022年，当时受电动汽车…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2027-01-01T00:27:07.000Z",
-          "category": "金融",
-          "topic": "美股",
-          "sourceId": "us-stock",
-          "kind": "报道"
         }
       ]
     },
@@ -718,27 +707,60 @@
       "id": "cn-stock",
       "name": "新浪财经 · A股",
       "url": "https://finance.sina.com.cn/stock/",
-      "status": "error",
-      "lastAttempt": "2027-01-01T06:57:23.777Z",
-      "lastSuccess": "2026-12-31T23:37:57.688Z",
+      "status": "ok",
+      "lastAttempt": "2027-01-01T07:41:35.961Z",
+      "lastSuccess": "2027-01-01T07:41:35.961Z",
       "items": [
         {
-          "title": "美联储在年末前通过回购工具注入205亿美元",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafey0766939.shtml",
-          "summary": "纽约联储数据显示，周四，美联储通过常设回购工具提供了 205 亿美元现金。银行和投资者为跨越年末资金节点而锁定融资。",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-31T16:51:14.000Z",
+          "title": "2026年，金银史诗级暴跌",
+          "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcnye4231262.shtml",
+          "summary": "2026年黄金和白银在年初创纪录高位后大幅回落，两者以美元计的下跌金额均创纪录。美联储年内两次加息、美元走强、中东战争…",
+          "source": "市场资讯 · 新浪财经",
+          "publishedAt": "2027-01-01T07:20:00.000Z",
           "category": "金融",
           "topic": "A股",
           "sourceId": "cn-stock",
           "kind": "报道"
         },
         {
-          "title": "美光科技股价连续第9个交易日下跌",
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkfzyxa0880508.shtml",
-          "summary": "周四，美光科技股价下跌2.29%，使其有望录得连续第九个交易日下跌，追平了自2015年11月以来的最长连跌纪录。 该股…",
-          "source": "环球市场播报 · 新浪财经",
-          "publishedAt": "2026-12-31T16:13:21.000Z",
+          "title": "2027年资本市场：关注“预期差”",
+          "url": "https://finance.sina.com.cn/stock/roll/2027-01-01/doc-inkhcnyf9828049.shtml",
+          "summary": "来源：李迅雷金融与投资 作者：徐驰 张文宇 引言 2026年的全球资本市场，最鲜明的特点在于资产走势反复打破传统定价规…",
+          "source": "新浪财经",
+          "publishedAt": "2027-01-01T06:20:54.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "东莞银行终止深交所主板IPO 保荐机构为招商证券",
+          "url": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhcnym5460666.shtml",
+          "summary": "来源：中国经济网 中国经济网北京1月1日讯 深交所网站昨日发布关于终止对东莞银行股份有限公司（以下简称“东莞银行”）首…",
+          "source": "滚动播报 · 新浪财经",
+          "publishedAt": "2027-01-01T06:16:00.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "上市公司寄语2027：创新驱动突围，把握产业新机遇",
+          "url": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhcnyk0392956.shtml",
+          "summary": "记者：杨洁 龚梦泽 刘杨 董添 王佳飞 郑萃颖 傅苏颖 程雪儿 吴科任 美编：罗杰",
+          "source": "中国证券报-中证网 · 新浪财经",
+          "publishedAt": "2027-01-01T05:59:21.000Z",
+          "category": "金融",
+          "topic": "A股",
+          "sourceId": "cn-stock",
+          "kind": "报道"
+        },
+        {
+          "title": "2026年A股收官：40股翻倍，九州一轨成“涨幅王”，贵州茅台仍是唯一千元股",
+          "url": "https://finance.sina.com.cn/stock/relnews/cn/2027-01-01/doc-inkhchsi9924658.shtml",
+          "summary": "红星资本局1月1日消息，2026年A股收官，全年总成交额达561.82万亿元，历史首次突破500万亿元；日均成交2.3…",
+          "source": "新浪财经",
+          "publishedAt": "2027-01-01T05:09:00.000Z",
           "category": "金融",
           "topic": "A股",
           "sourceId": "cn-stock",
@@ -751,8 +773,8 @@
       "name": "新浪财经 · 期货订阅 1",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2027-01-01T06:57:23.777Z",
-      "lastSuccess": "2027-01-01T06:57:23.777Z",
+      "lastAttempt": "2027-01-01T07:41:35.961Z",
+      "lastSuccess": "2027-01-01T07:41:35.961Z",
       "items": []
     },
     {
@@ -760,8 +782,8 @@
       "name": "新浪财经 · 期货订阅 2",
       "url": "https://finance.sina.com.cn/",
       "status": "ok",
-      "lastAttempt": "2027-01-01T06:57:23.777Z",
-      "lastSuccess": "2027-01-01T06:57:23.777Z",
+      "lastAttempt": "2027-01-01T07:41:35.961Z",
+      "lastSuccess": "2027-01-01T07:41:35.961Z",
       "items": [
         {
           "title": "全球主要金融市场元旦假期休市安排一览",
@@ -780,9 +802,9 @@
       "id": "futures-3",
       "name": "新浪财经 · 期货订阅 3",
       "url": "https://finance.sina.com.cn/",
-      "status": "error",
-      "lastAttempt": "2027-01-01T06:57:23.777Z",
-      "lastSuccess": "2026-12-31T23:37:57.688Z",
+      "status": "ok",
+      "lastAttempt": "2027-01-01T07:41:35.961Z",
+      "lastSuccess": "2027-01-01T07:41:35.961Z",
       "items": []
     },
     {
@@ -790,8 +812,8 @@
       "name": "中新网 · 国际",
       "url": "https://www.chinanews.com.cn/rss/world.xml",
       "status": "ok",
-      "lastAttempt": "2027-01-01T06:57:23.777Z",
-      "lastSuccess": "2027-01-01T06:57:23.777Z",
+      "lastAttempt": "2027-01-01T07:41:35.961Z",
+      "lastSuccess": "2027-01-01T07:41:35.961Z",
       "items": [
         {
           "title": "特朗普：正努力帮助滞留在古巴的美国公民离开",
@@ -860,8 +882,8 @@
       "name": "中新网 · 国内",
       "url": "https://www.chinanews.com.cn/rss/china.xml",
       "status": "ok",
-      "lastAttempt": "2027-01-01T06:57:23.777Z",
-      "lastSuccess": "2027-01-01T06:57:23.777Z",
+      "lastAttempt": "2027-01-01T07:41:35.961Z",
+      "lastSuccess": "2027-01-01T07:41:35.961Z",
       "items": [
         {
           "title": "退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》",
@@ -972,16 +994,6 @@
           "topic": "中国",
           "source": "中国新闻网",
           "sourceId": "cn-politics"
-        },
-        {
-          "title": "中国修改中国人民银行法 充实中央银行维护金融稳定职能",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758199.shtml",
-          "summary": "中新社北京12月31日电 (记者 周昕 谢雁冰)十四届全国人大常委会第二十六次会议2026年12月31日表决通过关于修…",
-          "publishedAt": "2026-12-31T12:59:54.000Z",
-          "category": "政治",
-          "topic": "中国",
-          "source": "中国新闻网",
-          "sourceId": "cn-politics"
         }
       ]
     },
@@ -990,7 +1002,7 @@
       "name": "AI HOT",
       "url": "https://aihot.news/",
       "status": "error",
-      "lastAttempt": "2027-01-01T06:57:23.777Z",
+      "lastAttempt": "2027-01-01T07:41:35.961Z",
       "lastSuccess": "2026-11-29T16:57:00.598Z",
       "items": [
         {
@@ -1012,11 +1024,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "129万抗癌针进医保 降价超100万",
-      "summary": "2027年1月1日，25岁重庆患者张女士在湖北同济医院完成CAR-T治疗前外周血采集，成为该疗法纳入医保的首位获益者。…",
-      "url": "https://www.baidu.com/s?wd=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E8%BF%9B%E5%8C%BB%E4%BF%9D+%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "3.5亿台iPhone有危险？研究人员警告",
+      "summary": "12月31日，iVerify等机构的研究人员警告，黑客正加速开发串联两个iOS漏洞的工具包“d0wnp0ur”，用户即…",
+      "url": "https://www.baidu.com/s?wd=3.5%E4%BA%BF%E5%8F%B0iPhone%E6%9C%89%E5%8D%B1%E9%99%A9%EF%BC%9F%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98%E8%AD%A6%E5%91%8A&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2027-01-01T06:57:23.777Z",
+      "publishedAt": "2027-01-01T07:41:35.961Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1025,11 +1037,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "3.5亿台iPhone有危险？研究人员警告",
-      "summary": "12月31日，iVerify等机构的研究人员警告，黑客正加速开发串联两个iOS漏洞的工具包“d0wnp0ur”，用户即…",
-      "url": "https://www.baidu.com/s?wd=3.5%E4%BA%BF%E5%8F%B0iPhone%E6%9C%89%E5%8D%B1%E9%99%A9%EF%BC%9F%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98%E8%AD%A6%E5%91%8A&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "中方：坚决反对美汽车法案 将反制",
+      "summary": "针对美方12月30日签署的《2026年网联汽车安全法案》，商务部新闻发言人1月1日表示，该法案禁止中国汽车进入美国市场…",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%AF%B9%E7%BE%8E%E6%B1%BD%E8%BD%A6%E6%B3%95%E6%A1%88+%E5%B0%86%E5%8F%8D%E5%88%B6&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2027-01-01T06:57:23.777Z",
+      "publishedAt": "2027-01-01T07:41:35.961Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1038,11 +1050,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "中方：坚决反对美汽车法案 将反制",
-      "summary": "针对美方12月30日签署的《2026年网联汽车安全法案》，商务部新闻发言人1月1日表示，该法案禁止中国汽车进入美国市场…",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%AF%B9%E7%BE%8E%E6%B1%BD%E8%BD%A6%E6%B3%95%E6%A1%88+%E5%B0%86%E5%8F%8D%E5%88%B6&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "新年启新程 开篇先清朗",
+      "summary": "2026网络空间热闹的同时，部分虚假信息也伺机冒头。伪造车企召回短信骗局、P图编造骑手封号热搜、社保断缴清零……这些谣…",
+      "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B+%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2027-01-01T06:57:23.777Z",
+      "publishedAt": "2027-01-01T07:41:35.961Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1051,11 +1063,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "新年启新程 开篇先清朗",
-      "summary": "2026网络空间热闹的同时，部分虚假信息也伺机冒头。伪造车企召回短信骗局、P图编造骑手封号热搜、社保断缴清零……这些谣…",
-      "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B+%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "县委书记的爱好别让全县买单",
+      "summary": "2026年12月30日，四川省纪委监委通报青川县委原书记李方甫摊派费用等问题。其因个人爱好要求全县天天有篮球赛并向企业…",
+      "url": "https://www.baidu.com/s?wd=%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E7%9A%84%E7%88%B1%E5%A5%BD%E5%88%AB%E8%AE%A9%E5%85%A8%E5%8E%BF%E4%B9%B0%E5%8D%95&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2027-01-01T06:57:23.777Z",
+      "publishedAt": "2027-01-01T07:41:35.961Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1064,11 +1076,11 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "县委书记的爱好别让全县买单",
-      "summary": "2026年12月30日，四川省纪委监委通报青川县委原书记李方甫摊派费用等问题。其因个人爱好要求全县天天有篮球赛并向企业…",
-      "url": "https://www.baidu.com/s?wd=%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E7%9A%84%E7%88%B1%E5%A5%BD%E5%88%AB%E8%AE%A9%E5%85%A8%E5%8E%BF%E4%B9%B0%E5%8D%95&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "最遵守交通规则的小朋友出现了",
+      "summary": "近日，山东一名小朋友在路上遇到红灯时立即停下脚步，当时离路口还很远，父母看了哭笑不得；网友调侃“你说是红灯，但你没说这…",
+      "url": "https://www.baidu.com/s?wd=%E6%9C%80%E9%81%B5%E5%AE%88%E4%BA%A4%E9%80%9A%E8%A7%84%E5%88%99%E7%9A%84%E5%B0%8F%E6%9C%8B%E5%8F%8B%E5%87%BA%E7%8E%B0%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2027-01-01T06:57:23.777Z",
+      "publishedAt": "2027-01-01T07:41:35.961Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
@@ -1077,15 +1089,37 @@
     {
       "category": "时事",
       "topic": "百度热搜",
-      "title": "最遵守交通规则的小朋友出现了",
-      "summary": "近日，山东一名小朋友在路上遇到红灯时立即停下脚步，当时离路口还很远，父母看了哭笑不得；网友调侃“你说是红灯，但你没说这…",
-      "url": "https://www.baidu.com/s?wd=%E6%9C%80%E9%81%B5%E5%AE%88%E4%BA%A4%E9%80%9A%E8%A7%84%E5%88%99%E7%9A%84%E5%B0%8F%E6%9C%8B%E5%8F%8B%E5%87%BA%E7%8E%B0%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "129万抗癌针进医保 降价超100万",
+      "summary": "2027年1月1日，25岁重庆患者张女士在湖北同济医院完成CAR-T治疗前外周血采集，成为该疗法纳入医保的首位获益者。…",
+      "url": "https://www.baidu.com/s?wd=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E8%BF%9B%E5%8C%BB%E4%BF%9D+%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87&sa=fyb_news&rsv_dl=fyb_news",
       "source": "百度热搜",
-      "publishedAt": "2027-01-01T06:57:23.777Z",
+      "publishedAt": "2027-01-01T07:41:35.961Z",
       "timeLabel": "热搜采集",
       "linkLabel": "查看相关新闻",
       "sourceId": "baidu",
       "number": 6
+    },
+    {
+      "title": "卡森-库珀：为里夫斯和东契奇提供掩护能让比赛变得简单",
+      "url": "https://www.163.com/dy/article/LFIMT0UF0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2027-01-01T07:30:32.000Z",
+      "category": "体育",
+      "topic": "NBA",
+      "sourceId": "sports",
+      "summary": "北京时间1月1日，在湖人116-111击败鹈鹕的赛后，迎来NBA生涯首次首发的湖人中锋卡森-库珀接受了媒体采访，此役他…",
+      "number": 7
+    },
+    {
+      "title": "东契奇：每个人都会犯错，我打到第九年了也在犯错",
+      "url": "https://www.163.com/dy/article/LFIM8B0U0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2027-01-01T07:19:14.000Z",
+      "category": "体育",
+      "topic": "NBA",
+      "sourceId": "sports",
+      "summary": "在球队116-111击败鹈鹕、战绩来到26胜8负的赛后，湖人球星卢卡-东契奇出席新闻发布会并接受了媒体采访。",
+      "number": 8
     },
     {
       "title": "东契奇生涯第105次单场至少30+5+10，有统计以来NBA历史第一",
@@ -1096,62 +1130,51 @@
       "topic": "NBA",
       "sourceId": "sports",
       "summary": "在洛杉矶湖人美国当地时间2026年的最后一场比赛中，他们客场116-111击败新奥尔良鹈鹕，此战东契奇砍下36分8篮板…",
-      "number": 7
-    },
-    {
-      "title": "东契奇36+8+11里夫斯33+7 湖人胜鹈鹕",
-      "url": "https://www.163.com/dy/article/LFIGBBBT0514R9KQ.html",
-      "source": "北青网-北京青年报 · 网易体育",
-      "publishedAt": "2027-01-01T05:36:02.000Z",
-      "category": "体育",
-      "topic": "NBA",
-      "sourceId": "sports",
-      "summary": "北京时间1月1日，NBA常规赛，湖人116-111鹈鹕。",
-      "number": 8
-    },
-    {
-      "title": "布克37+6+9唐斯24+20 太阳胜尼克斯",
-      "url": "https://www.163.com/dy/article/LFIGBB5C0514R9KQ.html",
-      "source": "北青网-北京青年报 · 网易体育",
-      "publishedAt": "2027-01-01T05:36:01.000Z",
-      "category": "体育",
-      "topic": "NBA",
-      "sourceId": "sports",
-      "summary": "北京时间1月1日，NBA常规赛，太阳121-102尼克斯。",
       "number": 9
     },
     {
-      "title": "马奎尔：我从没把8000万转会费放在心上，加盟曼联是梦想",
-      "url": "https://www.163.com/dy/article/LFIIJHLR0549BAP0.html",
+      "title": "这场还得靠你，近3次英超对阵布莱顿，B费2球1助直接参与3球",
+      "url": "https://www.163.com/dy/article/LFIMT0I30549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2027-01-01T06:15:27.000Z",
+      "publishedAt": "2027-01-01T07:30:32.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "曼联后卫马奎尔在接受天空体育纪录片《Transfer 360》采访时，回顾了2019年以8000万英镑创当时后卫世界纪…",
+      "summary": "北京时间1月2日20:30，2026-27赛季英超第19轮，曼联将客场挑战布莱顿。曼联队长B费近3次英超面对海鸥贡献2…",
       "number": 10
     },
     {
-      "title": "告别曼联谢幕战戴帽，皇马新援JJ-加布里埃尔球探报告",
-      "url": "https://www.163.com/dy/article/LFIFHV7P0549BAP0.html",
+      "title": "视阿扎尔为偶像，切尔西18岁外租小将卡武马-麦奎因崛起",
+      "url": "https://www.163.com/dy/article/LFIM8B440549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2027-01-01T05:22:10.000Z",
+      "publishedAt": "2027-01-01T07:19:15.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "ⓘ 该来源置信度较低，请注意甄别。",
+      "summary": "据GOAL报道，北京时间2026年10月15日，朴茨茅斯在主场3-2击败谢菲尔德联。尽管面对下半场全员少打一人的对手一…",
       "number": 11
     },
     {
-      "title": "哈兰德：我送给贝克汉姆曼城球衣，但他不太喜欢",
-      "url": "https://www.163.com/dy/article/LFIBT4C10549BAP0.html",
+      "title": "胜率仅33%，曼联近9次对阵布莱顿3胜6负",
+      "url": "https://www.163.com/dy/article/LFIM8BG80549BAP0.html",
       "source": "懂球帝 · 网易体育",
-      "publishedAt": "2027-01-01T04:18:21.000Z",
+      "publishedAt": "2027-01-01T07:19:15.000Z",
       "category": "体育",
       "topic": "英超",
       "sourceId": "sports",
-      "summary": "据韩国媒体《进球网》报道，曼城前锋哈兰德近日在个人YouTube频道谈到了自己与曼联名宿贝克汉姆会面时的一段趣事。",
+      "summary": "北京时间1月2日20:30，2026-27赛季英超第19轮，布莱顿坐镇主场迎战曼联，波切蒂诺的球队能否全身而退备受关注。",
       "number": 12
+    },
+    {
+      "title": "意媒：尤文巴黎巴萨争夺克瓦拉茨赫利亚弟弟，巴黎占优",
+      "url": "https://www.163.com/dy/article/LFIM8BSM0549BAP0.html",
+      "source": "懂球帝 · 网易体育",
+      "publishedAt": "2027-01-01T07:19:15.000Z",
+      "category": "体育",
+      "topic": "西甲",
+      "sourceId": "sports",
+      "summary": "据意大利媒体TuttoJuve报道，继伊尔迪兹之后，尤文图斯和巴黎圣日耳曼可能在转会市场上再度展开竞争。这一次，两家俱…",
+      "number": 13
     },
     {
       "title": "10岁匈牙利小将闪耀皇马梯队，首季14球领跑射手榜",
@@ -1162,7 +1185,7 @@
       "topic": "西甲",
       "sourceId": "sports",
       "summary": "据匈牙利媒体《Blikk》报道，10岁的匈牙利小将西拉吉-本德古兹目前在皇家马德里青训营司职前锋。效力皇马的首个赛季，…",
-      "number": 13
+      "number": 14
     },
     {
       "title": "早知道｜皇马小将恩德里克重伤手术",
@@ -1173,17 +1196,6 @@
       "topic": "西甲",
       "sourceId": "sports",
       "summary": "2027年1月1日凌晨，皇家马德里官方宣布，医疗部门对球员恩德里克进行检查后，诊断其为左脚第一跖骨基底部骨折。恩德里克…",
-      "number": 14
-    },
-    {
-      "title": "皇马外租小将皮塔奇正式亮相桑坦德竞技，将身披27号球衣",
-      "url": "https://www.163.com/dy/article/LFHOHO3T0549BAP0.html",
-      "source": "懂球帝 · 网易体育",
-      "publishedAt": "2026-12-31T22:40:06.000Z",
-      "category": "体育",
-      "topic": "西甲",
-      "sourceId": "sports",
-      "summary": "据西班牙塞尔电台及《阿斯报》报道，19岁的皇家马德里中场皮塔奇在当地时间2026年12月30日正式亮相桑坦德竞技。在主…",
       "number": 15
     },
     {
@@ -1297,6 +1309,30 @@
       "number": 25
     },
     {
+      "title": "罕见四连阴却逆势收红！标普500指数2026年全年收涨6.14% 创历史独特纪录",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5487732.shtml",
+      "summary": "尽管美国股市在2026年最后四个月陷入了持续的回调低迷，且在年末最后一个交易日全线收跌，但凭借前三季度的强劲积累，标普…",
+      "source": "环球市场播报 · 新浪财经",
+      "publishedAt": "2027-01-01T07:12:07.000Z",
+      "category": "金融",
+      "topic": "美股",
+      "sourceId": "us-stock",
+      "kind": "报道",
+      "number": 26
+    },
+    {
+      "title": "亚马逊卫星互联网商业化遇阻，新年首次发射仍需借助竞争对手SpaceX",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyk0425743.shtml",
+      "summary": "亚马逊曾计划于2026年推出与马斯克旗下星链（Starlink）竞争的卫星互联网服务Amazon Leo，但随着202…",
+      "source": "环球市场播报 · 新浪财经",
+      "publishedAt": "2027-01-01T06:58:24.000Z",
+      "category": "金融",
+      "topic": "美股",
+      "sourceId": "us-stock",
+      "kind": "报道",
+      "number": 27
+    },
+    {
       "title": "从领涨美股到拖累大盘，2026年科技七巨头集体失色",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnye4217894.shtml",
       "summary": "如果一名投资者在2026年初分别拿出1000美元买入美股科技七巨头，并在整个年度内不进行任何调仓，那么在这一年结束时，…",
@@ -1306,7 +1342,7 @@
       "topic": "美股",
       "sourceId": "us-stock",
       "kind": "报道",
-      "number": 26
+      "number": 28
     },
     {
       "title": "美股连续第四年上涨，标普500却遭遇85年来罕见的年末连跌",
@@ -1318,7 +1354,7 @@
       "topic": "美股",
       "sourceId": "us-stock",
       "kind": "报道",
-      "number": 27
+      "number": 29
     },
     {
       "title": "谷歌、Anthropic接连遭遇网络攻击，网络安全股成为美股年末焦点",
@@ -1326,30 +1362,6 @@
       "summary": "随着人工智能行业的网络安全问题日益突出，网络安全概念股在2026年最后几个交易日受到资金追捧。谷歌和Anthropic…",
       "source": "环球市场播报 · 新浪财经",
       "publishedAt": "2027-01-01T06:02:03.000Z",
-      "category": "金融",
-      "topic": "美股",
-      "sourceId": "us-stock",
-      "kind": "报道",
-      "number": 28
-    },
-    {
-      "title": "年末收官变天！油价全年狂飙48%，纳指距高点回撤超11%",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhchsp5503981.shtml",
-      "summary": "在2026年最后一个交易日，美国总统特朗普考虑对伊朗发动新一轮打击的消息给市场带来了新的不确定性，为华尔街动荡的一年画…",
-      "source": "环球市场播报 · 新浪财经",
-      "publishedAt": "2027-01-01T03:42:21.000Z",
-      "category": "金融",
-      "topic": "美股",
-      "sourceId": "us-stock",
-      "kind": "报道",
-      "number": 29
-    },
-    {
-      "title": "10年期美债收益率年末飙升至5.2%创26年纪录，美股“四连跌”黯然收官2026",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakq0557094.shtml",
-      "summary": "在通胀幽灵重现与地缘政治阴云的双重夹击下，美国金融市场以剧烈的“股债双杀”为2026年画上了句号。 12月31日，基准…",
-      "source": "环球市场播报 · 新浪财经",
-      "publishedAt": "2027-01-01T02:57:27.000Z",
       "category": "金融",
       "topic": "美股",
       "sourceId": "us-stock",
@@ -1369,6 +1381,18 @@
       "number": 31
     },
     {
+      "title": "2026年，金银史诗级暴跌",
+      "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcnye4231262.shtml",
+      "summary": "2026年黄金和白银在年初创纪录高位后大幅回落，两者以美元计的下跌金额均创纪录。美联储年内两次加息、美元走强、中东战争…",
+      "source": "市场资讯 · 新浪财经",
+      "publishedAt": "2027-01-01T07:20:00.000Z",
+      "category": "金融",
+      "topic": "A股",
+      "sourceId": "cn-stock",
+      "kind": "报道",
+      "number": 32
+    },
+    {
       "category": "金融",
       "topic": "A股",
       "title": "2026年公募基金业绩“出炉” 2027年市场怎么看？",
@@ -1378,7 +1402,43 @@
       "source": "东方财富 · 央广财经",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
-      "number": 32
+      "number": 33
+    },
+    {
+      "title": "2027年资本市场：关注“预期差”",
+      "url": "https://finance.sina.com.cn/stock/roll/2027-01-01/doc-inkhcnyf9828049.shtml",
+      "summary": "来源：李迅雷金融与投资 作者：徐驰 张文宇 引言 2026年的全球资本市场，最鲜明的特点在于资产走势反复打破传统定价规…",
+      "source": "新浪财经",
+      "publishedAt": "2027-01-01T06:20:54.000Z",
+      "category": "金融",
+      "topic": "A股",
+      "sourceId": "cn-stock",
+      "kind": "报道",
+      "number": 34
+    },
+    {
+      "title": "东莞银行终止深交所主板IPO 保荐机构为招商证券",
+      "url": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhcnym5460666.shtml",
+      "summary": "来源：中国经济网 中国经济网北京1月1日讯 深交所网站昨日发布关于终止对东莞银行股份有限公司（以下简称“东莞银行”）首…",
+      "source": "滚动播报 · 新浪财经",
+      "publishedAt": "2027-01-01T06:16:00.000Z",
+      "category": "金融",
+      "topic": "A股",
+      "sourceId": "cn-stock",
+      "kind": "报道",
+      "number": 35
+    },
+    {
+      "title": "上市公司寄语2027：创新驱动突围，把握产业新机遇",
+      "url": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhcnyk0392956.shtml",
+      "summary": "记者：杨洁 龚梦泽 刘杨 董添 王佳飞 郑萃颖 傅苏颖 程雪儿 吴科任 美编：罗杰",
+      "source": "中国证券报-中证网 · 新浪财经",
+      "publishedAt": "2027-01-01T05:59:21.000Z",
+      "category": "金融",
+      "topic": "A股",
+      "sourceId": "cn-stock",
+      "kind": "报道",
+      "number": 36
     },
     {
       "category": "金融",
@@ -1388,54 +1448,6 @@
       "url": "https://finance.eastmoney.com/a/202701013969833392.html",
       "publishedAt": "2027-01-01T05:56:00.000Z",
       "source": "东方财富 · 第一财经",
-      "kind": "报道",
-      "sourceId": "eastmoney-cn-stock",
-      "number": 33
-    },
-    {
-      "category": "金融",
-      "topic": "A股",
-      "title": "2026年A股收官：40股翻倍，九州一轨成“涨幅王”，贵州茅台仍是唯一千元股",
-      "summary": "红星资本局1月1日消息，2026年A股收官，全年总成交额达561.82万亿元，历史首次突破500万亿元；日均成交2.3…",
-      "url": "https://finance.eastmoney.com/a/202701013969830971.html",
-      "publishedAt": "2027-01-01T05:09:00.000Z",
-      "source": "东方财富 · 红星资本局",
-      "kind": "报道",
-      "sourceId": "eastmoney-cn-stock",
-      "number": 34
-    },
-    {
-      "category": "金融",
-      "topic": "A股",
-      "title": "北交所打新规则拟调整：网上申购需1万元市值，中签后再缴款",
-      "summary": "上证报中国证券网讯（记者张雪）据北交所官网消息，为落实中国证监会关于促进北交所新三板一体化高质量发展的决策部署，进一步…",
-      "url": "https://finance.eastmoney.com/a/202701013969833964.html",
-      "publishedAt": "2027-01-01T04:33:00.000Z",
-      "source": "东方财富 · 上海证券报·中国证券网",
-      "kind": "报道",
-      "sourceId": "eastmoney-cn-stock",
-      "number": 35
-    },
-    {
-      "category": "金融",
-      "topic": "A股",
-      "title": "“几百万资金抢一手”模式退场 北交所打新迈入市值配售新阶段！业内：将引入百亿级增量资金",
-      "summary": "2026年12月31日晚间，北交所发布公告，对《北京证券交易所证券发行与承销管理细则》和《北京证券交易所股票向不特定合…",
-      "url": "https://finance.eastmoney.com/a/202701013969826539.html",
-      "publishedAt": "2027-01-01T04:08:00.000Z",
-      "source": "东方财富 · 每日经济新闻",
-      "kind": "报道",
-      "sourceId": "eastmoney-cn-stock",
-      "number": 36
-    },
-    {
-      "category": "金融",
-      "topic": "A股",
-      "title": "2026年A股回购全景盘点：超千家上市公司抛出回购方案 实际回购金额突破1800亿元",
-      "summary": "回购是上市公司向市场传递信心最直接的“真金白银”。2026年，A股回购浪潮再度刷新历史纪录：超千家上市公司抛出回购预案…",
-      "url": "https://finance.eastmoney.com/a/202701013969823937.html",
-      "publishedAt": "2027-01-01T03:17:00.000Z",
-      "source": "东方财富 · 每日经济新闻",
       "kind": "报道",
       "sourceId": "eastmoney-cn-stock",
       "number": 37
